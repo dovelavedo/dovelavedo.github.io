@@ -1,193 +1,6 @@
 {
-"updated": "2026-12-02",
+"updated": "2026-12-03",
 "events": [
-{
-"s": "Calcio",
-"c": "Premier League",
-"n": "Chelsea–Crystal Palace",
-"o": [
-"sky_sport",
-"now_sport"
-],
-"d": "2026-12-02",
-"t": "20:30",
-"x": "13ª giornata: giorno e orario vengono fissati qualche settimana prima. Tutta la Premier League è su Sky Sport e NOW."
-},
-{
-"s": "Calcio",
-"c": "Premier League",
-"n": "Hull City–Nottingham Forest",
-"o": [
-"sky_sport",
-"now_sport"
-],
-"d": "2026-12-02",
-"t": "20:30",
-"x": "13ª giornata: giorno e orario vengono fissati qualche settimana prima. Tutta la Premier League è su Sky Sport e NOW."
-},
-{
-"s": "Calcio",
-"c": "Premier League",
-"n": "Liverpool–Sunderland",
-"o": [
-"sky_sport",
-"now_sport"
-],
-"d": "2026-12-02",
-"t": "20:30",
-"x": "13ª giornata: giorno e orario vengono fissati qualche settimana prima. Tutta la Premier League è su Sky Sport e NOW."
-},
-{
-"s": "Calcio",
-"c": "Premier League",
-"n": "Manchester City–Leeds",
-"o": [
-"sky_sport",
-"now_sport"
-],
-"d": "2026-12-02",
-"t": "20:30",
-"x": "13ª giornata: giorno e orario vengono fissati qualche settimana prima. Tutta la Premier League è su Sky Sport e NOW."
-},
-{
-"d": "2026-12-02",
-"t": "21:00",
-"s": "Calcio",
-"c": "Coppa Italia · ottavi",
-"n": "Como–Cremonese",
-"o": [],
-"f": [
-"Mediaset"
-],
-"x": "La Coppa Italia è in chiaro su Mediaset (Canale 5 o Italia 1) e in streaming gratis su Mediaset Infinity."
-},
-{
-"s": "Calcio",
-"c": "Premier League",
-"n": "Aston Villa–Everton",
-"o": [
-"sky_sport",
-"now_sport"
-],
-"d": "2026-12-02",
-"t": "21:15",
-"x": "13ª giornata: giorno e orario vengono fissati qualche settimana prima. Tutta la Premier League è su Sky Sport e NOW."
-},
-{
-"s": "Calcio",
-"c": "Premier League",
-"n": "Bournemouth–Brighton",
-"o": [
-"sky_sport",
-"now_sport"
-],
-"d": "2026-12-02",
-"t": "21:15",
-"x": "13ª giornata: giorno e orario vengono fissati qualche settimana prima. Tutta la Premier League è su Sky Sport e NOW."
-},
-{
-"s": "Calcio",
-"c": "Premier League",
-"n": "Brentford–Arsenal",
-"o": [
-"sky_sport",
-"now_sport"
-],
-"d": "2026-12-02",
-"t": "21:15",
-"x": "13ª giornata: giorno e orario vengono fissati qualche settimana prima. Tutta la Premier League è su Sky Sport e NOW."
-},
-{
-"s": "Calcio",
-"c": "Premier League",
-"n": "Newcastle–Manchester United",
-"o": [
-"sky_sport",
-"now_sport"
-],
-"d": "2026-12-02",
-"t": "21:15",
-"x": "13ª giornata: giorno e orario vengono fissati qualche settimana prima. Tutta la Premier League è su Sky Sport e NOW."
-},
-{
-"d": "2026-12-02",
-"t": "",
-"s": "Pallavolo",
-"c": "SuperLega",
-"n": "Cisterna–Civitanova",
-"o": [
-"vbtv"
-],
-"x": "8ª giornata. Tutta la SuperLega è su VBTV. Orario e partite in chiaro (Rai Sport) o su DAZN vengono comunicati qualche settimana prima."
-},
-{
-"s": "Calcio",
-"c": "Premier League",
-"n": "Coventry–Ipswich",
-"o": [
-"sky_sport",
-"now_sport"
-],
-"d": "2026-12-02",
-"t": "",
-"w": "turno del 2 dicembre",
-"x": "13ª giornata: giorno e orario vengono fissati qualche settimana prima. Tutta la Premier League è su Sky Sport e NOW."
-},
-{
-"d": "2026-12-02",
-"t": "",
-"s": "Pallavolo",
-"c": "SuperLega",
-"n": "Milano–Perugia",
-"o": [
-"vbtv"
-],
-"x": "8ª giornata. Tutta la SuperLega è su VBTV. Orario e partite in chiaro (Rai Sport) o su DAZN vengono comunicati qualche settimana prima."
-},
-{
-"d": "2026-12-02",
-"t": "",
-"s": "Pallavolo",
-"c": "SuperLega",
-"n": "Modena–Cuneo",
-"o": [
-"vbtv"
-],
-"x": "8ª giornata. Tutta la SuperLega è su VBTV. Orario e partite in chiaro (Rai Sport) o su DAZN vengono comunicati qualche settimana prima."
-},
-{
-"d": "2026-12-02",
-"t": "",
-"s": "Pallavolo",
-"c": "SuperLega",
-"n": "Piacenza–Monza",
-"o": [
-"vbtv"
-],
-"x": "8ª giornata. Tutta la SuperLega è su VBTV. Orario e partite in chiaro (Rai Sport) o su DAZN vengono comunicati qualche settimana prima."
-},
-{
-"d": "2026-12-02",
-"t": "",
-"s": "Pallavolo",
-"c": "SuperLega",
-"n": "Trentino–Padova",
-"o": [
-"vbtv"
-],
-"x": "8ª giornata. Tutta la SuperLega è su VBTV. Orario e partite in chiaro (Rai Sport) o su DAZN vengono comunicati qualche settimana prima."
-},
-{
-"d": "2026-12-02",
-"t": "",
-"s": "Pallavolo",
-"c": "SuperLega",
-"n": "Verona–Pordenone",
-"o": [
-"vbtv"
-],
-"x": "8ª giornata. Tutta la SuperLega è su VBTV. Orario e partite in chiaro (Rai Sport) o su DAZN vengono comunicati qualche settimana prima."
-},
 {
 "d": "2026-12-03",
 "t": "20:00",
@@ -815,6 +628,18 @@
 ]
 },
 {
+"s": "Calcio",
+"c": "Premier League",
+"n": "Tottenham–Arsenal",
+"o": [
+"sky_sport",
+"now_sport"
+],
+"d": "2026-12-06",
+"t": "17:30",
+"x": "14ª giornata: giorno e orario vengono fissati qualche settimana prima. Tutta la Premier League è su Sky Sport e NOW."
+},
+{
 "d": "2026-12-06",
 "t": "18:00",
 "s": "Basket",
@@ -1014,19 +839,6 @@
 "t": "",
 "w": "5-6 dicembre",
 "x": "15ª giornata: giorno e orario vengono fissati qualche settimana prima. Tutta LaLiga è su DAZN (anche con il piano DAZN Goal)."
-},
-{
-"s": "Calcio",
-"c": "Premier League",
-"n": "Tottenham–Arsenal",
-"o": [
-"sky_sport",
-"now_sport"
-],
-"d": "2026-12-06",
-"t": "",
-"w": "5-6 dicembre",
-"x": "14ª giornata: giorno e orario vengono fissati qualche settimana prima. Tutta la Premier League è su Sky Sport e NOW."
 },
 {
 "d": "2026-12-07",
