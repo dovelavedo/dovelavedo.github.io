@@ -1,41 +1,6 @@
 {
-"updated": "2026-12-03",
+"updated": "2026-12-04",
 "events": [
-{
-"d": "2026-12-03",
-"t": "20:00",
-"s": "Basket",
-"c": "EuroLeague",
-"n": "Hapoel Tel Aviv–Olimpia Milano",
-"o": [
-"sky_sport",
-"now_sport"
-]
-},
-{
-"d": "2026-12-03",
-"t": "21:00",
-"s": "Calcio",
-"c": "Coppa Italia · ottavi",
-"n": "Juventus–Sassuolo",
-"o": [],
-"f": [
-"Mediaset"
-],
-"x": "La Coppa Italia è in chiaro su Mediaset (Canale 5 o Italia 1) e in streaming gratis su Mediaset Infinity."
-},
-{
-"s": "Calcio",
-"c": "Premier League",
-"n": "Tottenham–Fulham",
-"o": [
-"sky_sport",
-"now_sport"
-],
-"d": "2026-12-03",
-"t": "",
-"x": "13ª giornata: giorno e orario vengono fissati qualche settimana prima. Tutta la Premier League è su Sky Sport e NOW."
-},
 {
 "s": "Calcio",
 "c": "Bundesliga",
@@ -90,6 +55,17 @@
 "d": "2026-12-04",
 "t": "20:45",
 "x": "13ª giornata: giorno e orario vengono fissati qualche settimana prima. In Italia la Ligue 1 si vede su Ligue 1+, la piattaforma della lega francese."
+},
+{
+"s": "Calcio",
+"c": "LaLiga",
+"n": "Alaves–Espanyol",
+"o": [
+"liga_dazn"
+],
+"d": "2026-12-04",
+"t": "21:00",
+"x": "15ª giornata: giorno e orario vengono fissati qualche settimana prima. Tutta LaLiga è su DAZN (anche con il piano DAZN Goal)."
 },
 {
 "s": "Calcio",
@@ -518,6 +494,18 @@
 "x": "Tutta la Serie B è su DAZN. Anche su LaB Channel, canale a pagamento dentro Prime Video."
 },
 {
+"s": "Calcio",
+"c": "Premier League",
+"n": "Everton–Fulham",
+"o": [
+"sky_sport",
+"now_sport"
+],
+"d": "2026-12-06",
+"t": "15:00",
+"x": "14ª giornata: giorno e orario vengono fissati qualche settimana prima. Tutta la Premier League è su Sky Sport e NOW."
+},
+{
 "d": "2026-12-06",
 "t": "15:00",
 "s": "Calcio",
@@ -526,6 +514,18 @@
 "o": [
 "seriea_dazn"
 ]
+},
+{
+"s": "Calcio",
+"c": "Premier League",
+"n": "Newcastle–Sunderland",
+"o": [
+"sky_sport",
+"now_sport"
+],
+"d": "2026-12-06",
+"t": "15:00",
+"x": "14ª giornata: giorno e orario vengono fissati qualche settimana prima. Tutta la Premier League è su Sky Sport e NOW."
 },
 {
 "s": "Calcio",
@@ -726,18 +726,6 @@
 "x": "15ª giornata: giorno e orario vengono fissati qualche settimana prima. Tutta LaLiga è su DAZN (anche con il piano DAZN Goal)."
 },
 {
-"s": "Calcio",
-"c": "LaLiga",
-"n": "Alaves–Espanyol",
-"o": [
-"liga_dazn"
-],
-"d": "2026-12-06",
-"t": "",
-"w": "5-6 dicembre",
-"x": "15ª giornata: giorno e orario vengono fissati qualche settimana prima. Tutta LaLiga è su DAZN (anche con il piano DAZN Goal)."
-},
-{
 "d": "2026-12-06",
 "t": "",
 "s": "Pallavolo",
@@ -760,18 +748,6 @@
 "x": "9ª giornata. Tutta la SuperLega è su VBTV. Orario e partite in chiaro (Rai Sport) o su DAZN vengono comunicati qualche settimana prima."
 },
 {
-"s": "Calcio",
-"c": "Premier League",
-"n": "Everton–Fulham",
-"o": [
-"sky_sport",
-"now_sport"
-],
-"d": "2026-12-06",
-"t": "",
-"x": "14ª giornata: giorno e orario vengono fissati qualche settimana prima. Tutta la Premier League è su Sky Sport e NOW."
-},
-{
 "d": "2026-12-06",
 "t": "",
 "s": "Pallavolo",
@@ -781,19 +757,6 @@
 "vbtv"
 ],
 "x": "9ª giornata. Tutta la SuperLega è su VBTV. Orario e partite in chiaro (Rai Sport) o su DAZN vengono comunicati qualche settimana prima."
-},
-{
-"s": "Calcio",
-"c": "Premier League",
-"n": "Newcastle–Sunderland",
-"o": [
-"sky_sport",
-"now_sport"
-],
-"d": "2026-12-06",
-"t": "",
-"w": "5-6 dicembre",
-"x": "14ª giornata: giorno e orario vengono fissati qualche settimana prima. Tutta la Premier League è su Sky Sport e NOW."
 },
 {
 "d": "2026-12-06",
@@ -829,18 +792,6 @@
 "x": "9ª giornata. Tutta la SuperLega è su VBTV. Orario e partite in chiaro (Rai Sport) o su DAZN vengono comunicati qualche settimana prima."
 },
 {
-"s": "Calcio",
-"c": "LaLiga",
-"n": "Siviglia–Malaga",
-"o": [
-"liga_dazn"
-],
-"d": "2026-12-06",
-"t": "",
-"w": "5-6 dicembre",
-"x": "15ª giornata: giorno e orario vengono fissati qualche settimana prima. Tutta LaLiga è su DAZN (anche con il piano DAZN Goal)."
-},
-{
 "d": "2026-12-07",
 "t": "18:30",
 "s": "Calcio",
@@ -871,6 +822,17 @@
 "seriea_sky",
 "seriea_now"
 ]
+},
+{
+"s": "Calcio",
+"c": "LaLiga",
+"n": "Siviglia–Malaga",
+"o": [
+"liga_dazn"
+],
+"d": "2026-12-07",
+"t": "21:00",
+"x": "15ª giornata: giorno e orario vengono fissati qualche settimana prima. Tutta LaLiga è su DAZN (anche con il piano DAZN Goal)."
 },
 {
 "d": "2026-12-08",
