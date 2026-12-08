@@ -1,49 +1,6 @@
 {
-"updated": "2026-12-07",
+"updated": "2026-12-08",
 "events": [
-{
-"d": "2026-12-07",
-"t": "18:30",
-"s": "Calcio",
-"c": "Serie A",
-"n": "Venezia–Sassuolo",
-"o": [
-"seriea_dazn"
-]
-},
-{
-"d": "2026-12-07",
-"t": "20:00",
-"s": "Basket",
-"c": "Serie A basket",
-"n": "Treviso–Virtus Bologna",
-"o": [
-"lbatv"
-]
-},
-{
-"d": "2026-12-07",
-"t": "20:45",
-"s": "Calcio",
-"c": "Serie A",
-"n": "Fiorentina–Cagliari",
-"o": [
-"seriea_dazn",
-"seriea_sky",
-"seriea_now"
-]
-},
-{
-"s": "Calcio",
-"c": "LaLiga",
-"n": "Siviglia–Malaga",
-"o": [
-"liga_dazn"
-],
-"d": "2026-12-07",
-"t": "21:00",
-"x": "15ª giornata: giorno e orario vengono fissati qualche settimana prima. Tutta LaLiga è su DAZN (anche con il piano DAZN Goal)."
-},
 {
 "d": "2026-12-08",
 "t": "12:30",
@@ -549,6 +506,41 @@
 ]
 },
 {
+"s": "Calcio",
+"c": "LaLiga",
+"n": "Atletico Madrid–Valencia",
+"o": [
+"liga_dazn"
+],
+"d": "2026-12-13",
+"t": "14:00",
+"x": "16ª giornata: giorno e orario vengono fissati qualche settimana prima. Tutta LaLiga è su DAZN (anche con il piano DAZN Goal)."
+},
+{
+"s": "Calcio",
+"c": "Premier League",
+"n": "Arsenal–Bournemouth",
+"o": [
+"sky_sport",
+"now_sport"
+],
+"d": "2026-12-13",
+"t": "15:00",
+"x": "15ª giornata: giorno e orario vengono fissati qualche settimana prima. Tutta la Premier League è su Sky Sport e NOW."
+},
+{
+"s": "Calcio",
+"c": "Premier League",
+"n": "Brighton–Everton",
+"o": [
+"sky_sport",
+"now_sport"
+],
+"d": "2026-12-13",
+"t": "15:00",
+"x": "15ª giornata: giorno e orario vengono fissati qualche settimana prima. Tutta la Premier League è su Sky Sport e NOW."
+},
+{
 "d": "2026-12-13",
 "t": "15:00",
 "s": "Calcio",
@@ -615,6 +607,17 @@
 "x": "13ª giornata: giorno e orario vengono fissati qualche settimana prima. Tutta la Bundesliga è su Sky Sport e NOW."
 },
 {
+"s": "Calcio",
+"c": "LaLiga",
+"n": "Deportivo La Coruña–Athletic Bilbao",
+"o": [
+"liga_dazn"
+],
+"d": "2026-12-13",
+"t": "16:15",
+"x": "16ª giornata: giorno e orario vengono fissati qualche settimana prima. Tutta LaLiga è su DAZN (anche con il piano DAZN Goal)."
+},
+{
 "d": "2026-12-13",
 "t": "17:15",
 "s": "Calcio",
@@ -659,6 +662,17 @@
 "seriea_sky",
 "seriea_now"
 ]
+},
+{
+"s": "Calcio",
+"c": "LaLiga",
+"n": "Real Sociedad–Getafe",
+"o": [
+"liga_dazn"
+],
+"d": "2026-12-13",
+"t": "18:30",
+"x": "16ª giornata: giorno e orario vengono fissati qualche settimana prima. Tutta LaLiga è su DAZN (anche con il piano DAZN Goal)."
 },
 {
 "d": "2026-12-13",
@@ -717,31 +731,6 @@
 },
 {
 "s": "Calcio",
-"c": "Premier League",
-"n": "Arsenal–Bournemouth",
-"o": [
-"sky_sport",
-"now_sport"
-],
-"d": "2026-12-13",
-"t": "",
-"w": "12-13 dicembre",
-"x": "15ª giornata: giorno e orario vengono fissati qualche settimana prima. Tutta la Premier League è su Sky Sport e NOW."
-},
-{
-"s": "Calcio",
-"c": "LaLiga",
-"n": "Atletico Madrid–Valencia",
-"o": [
-"liga_dazn"
-],
-"d": "2026-12-13",
-"t": "",
-"w": "12-13 dicembre",
-"x": "16ª giornata: giorno e orario vengono fissati qualche settimana prima. Tutta LaLiga è su DAZN (anche con il piano DAZN Goal)."
-},
-{
-"s": "Calcio",
 "c": "LaLiga",
 "n": "Betis–Racing Santander",
 "o": [
@@ -751,19 +740,6 @@
 "t": "",
 "w": "12-13 dicembre",
 "x": "16ª giornata: giorno e orario vengono fissati qualche settimana prima. Tutta LaLiga è su DAZN (anche con il piano DAZN Goal)."
-},
-{
-"s": "Calcio",
-"c": "Premier League",
-"n": "Brighton–Everton",
-"o": [
-"sky_sport",
-"now_sport"
-],
-"d": "2026-12-13",
-"t": "",
-"w": "12-13 dicembre",
-"x": "15ª giornata: giorno e orario vengono fissati qualche settimana prima. Tutta la Premier League è su Sky Sport e NOW."
 },
 {
 "d": "2026-12-13",
@@ -805,31 +781,7 @@
 {
 "s": "Calcio",
 "c": "LaLiga",
-"n": "Deportivo La Coruña–Athletic Bilbao",
-"o": [
-"liga_dazn"
-],
-"d": "2026-12-13",
-"t": "",
-"w": "12-13 dicembre",
-"x": "16ª giornata: giorno e orario vengono fissati qualche settimana prima. Tutta LaLiga è su DAZN (anche con il piano DAZN Goal)."
-},
-{
-"s": "Calcio",
-"c": "LaLiga",
 "n": "Elche–Siviglia",
-"o": [
-"liga_dazn"
-],
-"d": "2026-12-13",
-"t": "",
-"w": "12-13 dicembre",
-"x": "16ª giornata: giorno e orario vengono fissati qualche settimana prima. Tutta LaLiga è su DAZN (anche con il piano DAZN Goal)."
-},
-{
-"s": "Calcio",
-"c": "LaLiga",
-"n": "Espanyol–Celta Vigo",
 "o": [
 "liga_dazn"
 ],
@@ -910,18 +862,6 @@
 },
 {
 "s": "Calcio",
-"c": "LaLiga",
-"n": "Real Sociedad–Getafe",
-"o": [
-"liga_dazn"
-],
-"d": "2026-12-13",
-"t": "",
-"w": "12-13 dicembre",
-"x": "16ª giornata: giorno e orario vengono fissati qualche settimana prima. Tutta LaLiga è su DAZN (anche con il piano DAZN Goal)."
-},
-{
-"s": "Calcio",
 "c": "Premier League",
 "n": "Sunderland–Nottingham Forest",
 "o": [
@@ -988,6 +928,17 @@
 "seriea_sky",
 "seriea_now"
 ]
+},
+{
+"s": "Calcio",
+"c": "LaLiga",
+"n": "Espanyol–Celta Vigo",
+"o": [
+"liga_dazn"
+],
+"d": "2026-12-14",
+"t": "",
+"x": "16ª giornata: giorno e orario vengono fissati qualche settimana prima. Tutta LaLiga è su DAZN (anche con il piano DAZN Goal)."
 },
 {
 "d": "2026-12-15",
