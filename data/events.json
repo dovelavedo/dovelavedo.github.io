@@ -1,52 +1,6 @@
 {
-"updated": "2026-12-10",
+"updated": "2026-12-11",
 "events": [
-{
-"d": "2026-12-10",
-"t": "18:45",
-"s": "Calcio",
-"c": "Europa League",
-"n": "Hapoel Beer-Sheva–Juventus",
-"o": [
-"sky_sport",
-"now_sport"
-],
-"x": "TV8 trasmette in chiaro una partita di Europa League a giornata: da verificare quale."
-},
-{
-"d": "2026-12-10",
-"t": "18:45",
-"s": "Calcio",
-"c": "Conference League",
-"n": "Riga–Atalanta",
-"o": [
-"sky_sport",
-"now_sport"
-]
-},
-{
-"d": "2026-12-10",
-"t": "20:30",
-"s": "Basket",
-"c": "EuroLeague",
-"n": "Olimpia Milano–Bayern Monaco",
-"o": [
-"sky_sport",
-"now_sport"
-]
-},
-{
-"d": "2026-12-10",
-"t": "21:00",
-"s": "Calcio",
-"c": "Europa League",
-"n": "Milan–Sunderland",
-"o": [
-"sky_sport",
-"now_sport"
-],
-"x": "TV8 trasmette in chiaro una partita di Europa League a giornata: da verificare quale."
-},
 {
 "s": "Calcio",
 "c": "Bundesliga",
@@ -756,6 +710,17 @@
 },
 {
 "s": "Calcio",
+"c": "LaLiga",
+"n": "Espanyol–Celta Vigo",
+"o": [
+"liga_dazn"
+],
+"d": "2026-12-14",
+"t": "21:00",
+"x": "16ª giornata: giorno e orario vengono fissati qualche settimana prima. Tutta LaLiga è su DAZN (anche con il piano DAZN Goal)."
+},
+{
+"s": "Calcio",
 "c": "Premier League",
 "n": "Hull City–Tottenham",
 "o": [
@@ -765,17 +730,6 @@
 "d": "2026-12-14",
 "t": "21:00",
 "x": "15ª giornata: giorno e orario vengono fissati qualche settimana prima. Tutta la Premier League è su Sky Sport e NOW."
-},
-{
-"s": "Calcio",
-"c": "LaLiga",
-"n": "Espanyol–Celta Vigo",
-"o": [
-"liga_dazn"
-],
-"d": "2026-12-14",
-"t": "",
-"x": "16ª giornata: giorno e orario vengono fissati qualche settimana prima. Tutta LaLiga è su DAZN (anche con il piano DAZN Goal)."
 },
 {
 "d": "2026-12-15",
