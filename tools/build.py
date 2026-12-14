@@ -206,6 +206,7 @@ COMPS = {
     "EuroLeague": ("eurolega", "L'EuroLeague di basket è su Sky e NOW."),
     "Serie A basket": ("serie-a-basket", "Tutte le partite della Serie A di basket sono su LBA TV. Alcune partite per giornata si vedono anche su Sky e NOW."),
     "SuperLega": ("superlega-volley", "Tutta la SuperLega è su VBTV. Alcune partite per giornata vanno anche in chiaro su Rai Sport o su DAZN."),
+    "Mondiale di freccette": ("mondiale-freccette", "Il Mondiale di freccette PDC è in esclusiva su DAZN, con commento in italiano. Fino al 30 dicembre tutte le sessioni sono gratis su DAZN anche senza abbonamento; quarti, semifinali e finale sono per gli abbonati."),
 }
 TEAMSPORTS = {"Calcio": "calcio", "Basket": "basket", "Pallavolo": "volley"}
 

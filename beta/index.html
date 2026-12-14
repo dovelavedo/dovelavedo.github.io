@@ -412,18 +412,20 @@ const FAVG=[
   {s:"Tennis",l:"Tennis",i:["Italia","Sinner","Cobolli","Musetti","Paolini","Alcaraz","Zverev","Shelton","Medvedev"]},
   {s:"Motori",l:"Formula 1 · scuderie e piloti",i:["Ferrari","Mercedes","Leclerc","Hamilton","Antonelli"]},{s:"Motori",l:"MotoGP · moto e piloti",i:["Ducati","Aprilia","Bagnaia","Marquez","Bezzecchi"]},
   {s:"Basket",l:"Basket",i:["Olimpia Milano","Virtus Bologna"]},
-  {s:"Pallavolo",l:"Pallavolo · SuperLega",i:["Cisterna","Civitanova","Cuneo","Milano","Modena","Monza","Padova","Perugia","Piacenza","Pordenone","Trentino","Verona"]}
+  {s:"Pallavolo",l:"Pallavolo · SuperLega",i:["Cisterna","Civitanova","Cuneo","Milano","Modena","Monza","Padova","Perugia","Piacenza","Pordenone","Trentino","Verona"]},
+  {s:"Freccette",l:"Freccette",i:["Littler","Humphries","van Gerwen","Price","van Veen","Aspinall","Cross","Wright","Bunting","Rock","van Barneveld","Sherrock"]}
 ];
-const SPORTS=["Calcio","Tennis","Motori","Basket","Pallavolo"];
+const SPORTS=["Calcio","Tennis","Motori","Basket","Pallavolo","Freccette"];
 const CUPS={Inter:"CL",Roma:"CL",Napoli:"CL",Como:"CL",Juventus:"EL",Milan:"EL",Atalanta:"ECL"};
 // Costo mensile indicativo dei pacchetti, per il conto degli abbonamenti (LBA TV: 99 € a stagione divisi su 12 mesi)
 const MONTH={dazngoal:19.99,ligue1plus:9.99,daznfull:46.99,daznclub:29.99,skycalcio:14.90,skysport:24.99,nowsport:24.99,prime:4.99,lbatv:8.25,vbtv:0};
-const DUR={Calcio:115,Pallavolo:150,Motori:120,Tennis:180,Basket:120};
+const DUR={Calcio:115,Pallavolo:150,Motori:120,Tennis:180,Basket:120,Freccette:240};
 const WD=["Dom","Lun","Mar","Mer","Gio","Ven","Sab"],WDL=["Domenica","Lunedì","Martedì","Mercoledì","Giovedì","Venerdì","Sabato"],MO=["gennaio","febbraio","marzo","aprile","maggio","giugno","luglio","agosto","settembre","ottobre","novembre","dicembre"];
 
 /* ---------- Stato (salvato solo su questo telefono) ---------- */
 const st={subs:[],club:"Inter",sports:[...SPORTS],fav:[],sport:"Tutti",q:"",day:null,seen:false};
 try{const s=JSON.parse(localStorage.getItem("dlv")||"null");if(s)["subs","club","sports","fav","seen"].forEach(k=>{if(s[k]!==undefined)st[k]=s[k]})}catch(e){}
+try{if(!localStorage.getItem("dlv_sp_freccette")){if(!st.sports.includes("Freccette"))st.sports.push("Freccette");localStorage.setItem("dlv_sp_freccette","1")}}catch(e){}
 const save=()=>{try{localStorage.setItem("dlv",JSON.stringify({subs:st.subs,club:st.club,sports:st.sports,fav:st.fav,seen:st.seen}))}catch(e){}};
 let EV=[],DATES=[],UPDATED="";
 
@@ -490,11 +492,11 @@ function rowHTML(e,showDate){
     ${pill}</button>`;
 }
 const OPENG={};
-const GORDER=["Nations League","Champions League","Serie A","Coppa Italia","Europa League","Conference League","Formula 1","MotoGP","ATP Finals","Coppa Davis","Premier League","LaLiga","Bundesliga","Ligue 1","Serie B","EuroLeague","Serie A basket","SuperLega"];
+const GORDER=["Nations League","Champions League","Serie A","Coppa Italia","Europa League","Conference League","Formula 1","MotoGP","ATP Finals","Coppa Davis","Premier League","LaLiga","Bundesliga","Ligue 1","Serie B","EuroLeague","Serie A basket","SuperLega","Mondiale di freccette"];
 const grpName=e=>e.c.split(" · ")[0];
 const gRank=g=>{const i=GORDER.indexOf(g);return i<0?99:i};
 const isOpen=(x,auto)=>x.g in OPENG?OPENG[x.g]:(auto||x.fav||x.live);
-const icon=e=>e.s==="Motori"?(/MotoGP/.test(e.c)?"🏍️":"🏎️"):({Calcio:"⚽",Tennis:"🎾",Basket:"🏀",Pallavolo:"🏐"}[e.s]||"•");
+const icon=e=>e.s==="Motori"?(/MotoGP/.test(e.c)?"🏍️":"🏎️"):({Calcio:"⚽",Tennis:"🎾",Basket:"🏀",Pallavolo:"🏐",Freccette:"🎯"}[e.s]||"•");
 function bindRows(root){root.querySelectorAll(".row,.tix").forEach(b=>b.onclick=()=>openSheet(EV.find(e=>key(e)===b.dataset.k)))}
 /* ---------- Biglietti e stemmi ---------- */
 const TCOL={Inter:"#0a3d91",Milan:"#c8102e",Juventus:"#1b1b1b",Napoli:"#1d8fd1",Roma:"#8e1f2f",Lazio:"#5aa6d8",Atalanta:"#1a3c8c",Fiorentina:"#5b2d8e",Bologna:"#a3122a",Torino:"#7b1c2c",Genoa:"#a3122a",Como:"#1f4e9c",Udinese:"#333",Parma:"#c9a227",Cagliari:"#a3122a",Lecce:"#d4a017",Sassuolo:"#0b7a3e",Venezia:"#e0621b",Frosinone:"#f2c500",Monza:"#c8102e",

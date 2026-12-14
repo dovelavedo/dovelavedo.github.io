@@ -10,7 +10,7 @@ L'app legge tutto da `data/events.json`. Ogni evento ha questi campi:
 | --- | --- | --- |
 | `d` | data (AAAA-MM-GG) | `"2026-11-08"` |
 | `t` | ora italiana, vuota se non confermata | `"18:00"` |
-| `s` | sport: Calcio, Tennis, Motori, Basket, Pallavolo | `"Calcio"` |
+| `s` | sport: Calcio, Tennis, Motori, Basket, Pallavolo, Freccette | `"Calcio"` |
 | `c` | competizione | `"Serie A"` |
 | `n` | evento, squadre separate da "–" | `"Inter–Como"` |
 | `o` | piattaforme a pagamento (codici sotto) | `["seriea_dazn","seriea_sky","seriea_now"]` |
