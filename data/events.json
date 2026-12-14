@@ -1,342 +1,6 @@
 {
-"updated": "2026-12-13",
+"updated": "2026-12-14",
 "events": [
-{
-"d": "2026-12-13",
-"t": "12:30",
-"s": "Calcio",
-"c": "Serie A",
-"n": "Lazio–Roma",
-"o": [
-"seriea_dazn"
-]
-},
-{
-"s": "Calcio",
-"c": "LaLiga",
-"n": "Atletico Madrid–Valencia",
-"o": [
-"liga_dazn"
-],
-"d": "2026-12-13",
-"t": "14:00",
-"x": "16ª giornata: giorno e orario vengono fissati qualche settimana prima. Tutta LaLiga è su DAZN (anche con il piano DAZN Goal)."
-},
-{
-"s": "Calcio",
-"c": "Premier League",
-"n": "Arsenal–Bournemouth",
-"o": [
-"sky_sport",
-"now_sport"
-],
-"d": "2026-12-13",
-"t": "15:00",
-"x": "15ª giornata: giorno e orario vengono fissati qualche settimana prima. Tutta la Premier League è su Sky Sport e NOW."
-},
-{
-"s": "Calcio",
-"c": "Premier League",
-"n": "Brighton–Everton",
-"o": [
-"sky_sport",
-"now_sport"
-],
-"d": "2026-12-13",
-"t": "15:00",
-"x": "15ª giornata: giorno e orario vengono fissati qualche settimana prima. Tutta la Premier League è su Sky Sport e NOW."
-},
-{
-"d": "2026-12-13",
-"t": "15:00",
-"s": "Calcio",
-"c": "Serie B",
-"n": "Cremonese–Carrarese",
-"o": [
-"dazn"
-],
-"x": "Tutta la Serie B è su DAZN. Anche su LaB Channel, canale a pagamento dentro Prime Video."
-},
-{
-"d": "2026-12-13",
-"t": "15:00",
-"s": "Calcio",
-"c": "Serie A",
-"n": "Inter–Torino",
-"o": [
-"seriea_dazn"
-]
-},
-{
-"s": "Calcio",
-"c": "Ligue 1",
-"n": "Lorient–Lille",
-"o": [
-"ligue1plus"
-],
-"d": "2026-12-13",
-"t": "15:00",
-"x": "14ª giornata: giorno e orario vengono fissati qualche settimana prima. In Italia la Ligue 1 si vede su Ligue 1+, la piattaforma della lega francese."
-},
-{
-"d": "2026-12-13",
-"t": "15:00",
-"s": "Calcio",
-"c": "Serie B",
-"n": "Sudtirol–Hellas Verona",
-"o": [
-"dazn"
-],
-"x": "Tutta la Serie B è su DAZN. Anche su LaB Channel, canale a pagamento dentro Prime Video."
-},
-{
-"s": "Calcio",
-"c": "Premier League",
-"n": "Sunderland–Nottingham Forest",
-"o": [
-"sky_sport",
-"now_sport"
-],
-"d": "2026-12-13",
-"t": "15:00",
-"x": "15ª giornata: giorno e orario vengono fissati qualche settimana prima. Tutta la Premier League è su Sky Sport e NOW."
-},
-{
-"d": "2026-12-13",
-"t": "15:00",
-"s": "Calcio",
-"c": "Serie B",
-"n": "Virtus Entella–Arezzo",
-"o": [
-"dazn"
-],
-"x": "Tutta la Serie B è su DAZN. Anche su LaB Channel, canale a pagamento dentro Prime Video."
-},
-{
-"s": "Calcio",
-"c": "Bundesliga",
-"n": "Mainz–Friburgo",
-"o": [
-"sky_sport",
-"now_sport"
-],
-"d": "2026-12-13",
-"t": "15:30",
-"x": "13ª giornata: giorno e orario vengono fissati qualche settimana prima. Tutta la Bundesliga è su Sky Sport e NOW."
-},
-{
-"s": "Calcio",
-"c": "LaLiga",
-"n": "Deportivo La Coruña–Athletic Bilbao",
-"o": [
-"liga_dazn"
-],
-"d": "2026-12-13",
-"t": "16:15",
-"x": "16ª giornata: giorno e orario vengono fissati qualche settimana prima. Tutta LaLiga è su DAZN (anche con il piano DAZN Goal)."
-},
-{
-"d": "2026-12-13",
-"t": "17:15",
-"s": "Calcio",
-"c": "Serie B",
-"n": "Avellino–Empoli",
-"o": [
-"dazn"
-],
-"x": "Tutta la Serie B è su DAZN. Anche su LaB Channel, canale a pagamento dentro Prime Video."
-},
-{
-"s": "Calcio",
-"c": "Ligue 1",
-"n": "Rennes–Monaco",
-"o": [
-"ligue1plus"
-],
-"d": "2026-12-13",
-"t": "17:15",
-"x": "14ª giornata: giorno e orario vengono fissati qualche settimana prima. In Italia la Ligue 1 si vede su Ligue 1+, la piattaforma della lega francese."
-},
-{
-"s": "Calcio",
-"c": "Premier League",
-"n": "Coventry–Aston Villa",
-"o": [
-"sky_sport",
-"now_sport"
-],
-"d": "2026-12-13",
-"t": "17:30",
-"x": "15ª giornata: giorno e orario vengono fissati qualche settimana prima. Tutta la Premier League è su Sky Sport e NOW."
-},
-{
-"s": "Calcio",
-"c": "Bundesliga",
-"n": "Hoffenheim–Bayern Monaco",
-"o": [
-"sky_sport",
-"now_sport"
-],
-"d": "2026-12-13",
-"t": "17:30",
-"x": "13ª giornata: giorno e orario vengono fissati qualche settimana prima. Tutta la Bundesliga è su Sky Sport e NOW."
-},
-{
-"d": "2026-12-13",
-"t": "18:00",
-"s": "Calcio",
-"c": "Serie A",
-"n": "Parma–Fiorentina",
-"o": [
-"seriea_dazn",
-"seriea_sky",
-"seriea_now"
-]
-},
-{
-"s": "Calcio",
-"c": "LaLiga",
-"n": "Real Sociedad–Getafe",
-"o": [
-"liga_dazn"
-],
-"d": "2026-12-13",
-"t": "18:30",
-"x": "16ª giornata: giorno e orario vengono fissati qualche settimana prima. Tutta LaLiga è su DAZN (anche con il piano DAZN Goal)."
-},
-{
-"d": "2026-12-13",
-"t": "19:30",
-"s": "Calcio",
-"c": "Serie B",
-"n": "Modena–Catanzaro",
-"o": [
-"dazn"
-],
-"x": "Tutta la Serie B è su DAZN. Anche su LaB Channel, canale a pagamento dentro Prime Video."
-},
-{
-"s": "Calcio",
-"c": "Bundesliga",
-"n": "Werder Brema–Bayer Leverkusen",
-"o": [
-"sky_sport",
-"now_sport"
-],
-"d": "2026-12-13",
-"t": "19:30",
-"x": "13ª giornata: giorno e orario vengono fissati qualche settimana prima. Tutta la Bundesliga è su Sky Sport e NOW."
-},
-{
-"s": "Calcio",
-"c": "Premier League",
-"n": "Crystal Palace–Manchester United",
-"o": [
-"sky_sport",
-"now_sport"
-],
-"d": "2026-12-13",
-"t": "20:00",
-"x": "15ª giornata: giorno e orario vengono fissati qualche settimana prima. Tutta la Premier League è su Sky Sport e NOW."
-},
-{
-"s": "Calcio",
-"c": "Ligue 1",
-"n": "Lione–Marsiglia",
-"o": [
-"ligue1plus"
-],
-"d": "2026-12-13",
-"t": "20:45",
-"x": "14ª giornata: giorno e orario vengono fissati qualche settimana prima. In Italia la Ligue 1 si vede su Ligue 1+, la piattaforma della lega francese."
-},
-{
-"d": "2026-12-13",
-"t": "20:45",
-"s": "Calcio",
-"c": "Serie A",
-"n": "Napoli–Milan",
-"o": [
-"seriea_dazn"
-]
-},
-{
-"s": "Calcio",
-"c": "LaLiga",
-"n": "Real Madrid–Osasuna",
-"o": [
-"liga_dazn"
-],
-"d": "2026-12-13",
-"t": "21:00",
-"x": "16ª giornata: giorno e orario vengono fissati qualche settimana prima. Tutta LaLiga è su DAZN (anche con il piano DAZN Goal)."
-},
-{
-"d": "2026-12-13",
-"t": "",
-"s": "Pallavolo",
-"c": "SuperLega",
-"n": "Cisterna–Cuneo",
-"o": [
-"vbtv"
-],
-"x": "10ª giornata. Tutta la SuperLega è su VBTV. Orario e partite in chiaro (Rai Sport) o su DAZN vengono comunicati qualche settimana prima."
-},
-{
-"d": "2026-12-13",
-"t": "",
-"s": "Pallavolo",
-"c": "SuperLega",
-"n": "Milano–Piacenza",
-"o": [
-"vbtv"
-],
-"x": "10ª giornata. Tutta la SuperLega è su VBTV. Orario e partite in chiaro (Rai Sport) o su DAZN vengono comunicati qualche settimana prima."
-},
-{
-"d": "2026-12-13",
-"t": "",
-"s": "Pallavolo",
-"c": "SuperLega",
-"n": "Modena–Pordenone",
-"o": [
-"vbtv"
-],
-"x": "10ª giornata. Tutta la SuperLega è su VBTV. Orario e partite in chiaro (Rai Sport) o su DAZN vengono comunicati qualche settimana prima."
-},
-{
-"d": "2026-12-13",
-"t": "",
-"s": "Pallavolo",
-"c": "SuperLega",
-"n": "Perugia–Civitanova",
-"o": [
-"vbtv"
-],
-"x": "10ª giornata. Tutta la SuperLega è su VBTV. Orario e partite in chiaro (Rai Sport) o su DAZN vengono comunicati qualche settimana prima."
-},
-{
-"d": "2026-12-13",
-"t": "",
-"s": "Pallavolo",
-"c": "SuperLega",
-"n": "Trentino–Monza",
-"o": [
-"vbtv"
-],
-"x": "10ª giornata. Tutta la SuperLega è su VBTV. Orario e partite in chiaro (Rai Sport) o su DAZN vengono comunicati qualche settimana prima."
-},
-{
-"d": "2026-12-13",
-"t": "",
-"s": "Pallavolo",
-"c": "SuperLega",
-"n": "Verona–Padova",
-"o": [
-"vbtv"
-],
-"x": "10ª giornata. Tutta la SuperLega è su VBTV. Orario e partite in chiaro (Rai Sport) o su DAZN vengono comunicati qualche settimana prima."
-},
 {
 "d": "2026-12-14",
 "t": "18:30",
@@ -508,6 +172,18 @@
 ]
 },
 {
+"s": "Calcio",
+"c": "Premier League",
+"n": "Brentford–Newcastle",
+"o": [
+"sky_sport",
+"now_sport"
+],
+"d": "2026-12-19",
+"t": "13:30",
+"x": "16ª giornata: giorno e orario vengono fissati qualche settimana prima. Tutta la Premier League è su Sky Sport e NOW."
+},
+{
 "d": "2026-12-19",
 "t": "15:00",
 "s": "Calcio",
@@ -621,6 +297,42 @@
 "x": "14ª giornata: giorno e orario vengono fissati qualche settimana prima. Tutta la Bundesliga è su Sky Sport e NOW."
 },
 {
+"s": "Calcio",
+"c": "Premier League",
+"n": "Bournemouth–Coventry",
+"o": [
+"sky_sport",
+"now_sport"
+],
+"d": "2026-12-19",
+"t": "16:00",
+"x": "16ª giornata: giorno e orario vengono fissati qualche settimana prima. Tutta la Premier League è su Sky Sport e NOW."
+},
+{
+"s": "Calcio",
+"c": "Premier League",
+"n": "Leeds–Fulham",
+"o": [
+"sky_sport",
+"now_sport"
+],
+"d": "2026-12-19",
+"t": "16:00",
+"x": "16ª giornata: giorno e orario vengono fissati qualche settimana prima. Tutta la Premier League è su Sky Sport e NOW."
+},
+{
+"s": "Calcio",
+"c": "Premier League",
+"n": "Manchester City–Hull City",
+"o": [
+"sky_sport",
+"now_sport"
+],
+"d": "2026-12-19",
+"t": "16:00",
+"x": "16ª giornata: giorno e orario vengono fissati qualche settimana prima. Tutta la Premier League è su Sky Sport e NOW."
+},
+{
 "d": "2026-12-19",
 "t": "17:15",
 "s": "Calcio",
@@ -697,6 +409,17 @@
 "o": [
 "seriea_dazn"
 ]
+},
+{
+"s": "Calcio",
+"c": "LaLiga",
+"n": "Rayo Vallecano–Malaga",
+"o": [
+"liga_dazn"
+],
+"d": "2026-12-20",
+"t": "14:00",
+"x": "17ª giornata: giorno e orario vengono fissati qualche settimana prima. Tutta LaLiga è su DAZN (anche con il piano DAZN Goal)."
 },
 {
 "s": "Calcio",
@@ -778,6 +501,17 @@
 "x": "14ª giornata: giorno e orario vengono fissati qualche settimana prima. Tutta la Bundesliga è su Sky Sport e NOW."
 },
 {
+"s": "Calcio",
+"c": "LaLiga",
+"n": "Celta Vigo–Atletico Madrid",
+"o": [
+"liga_dazn"
+],
+"d": "2026-12-20",
+"t": "16:15",
+"x": "17ª giornata: giorno e orario vengono fissati qualche settimana prima. Tutta LaLiga è su DAZN (anche con il piano DAZN Goal)."
+},
+{
 "d": "2026-12-20",
 "t": "17:15",
 "s": "Calcio",
@@ -826,6 +560,28 @@
 },
 {
 "s": "Calcio",
+"c": "LaLiga",
+"n": "Alaves–Elche",
+"o": [
+"liga_dazn"
+],
+"d": "2026-12-20",
+"t": "18:30",
+"x": "17ª giornata: giorno e orario vengono fissati qualche settimana prima. Tutta LaLiga è su DAZN (anche con il piano DAZN Goal)."
+},
+{
+"s": "Calcio",
+"c": "LaLiga",
+"n": "Getafe–Levante",
+"o": [
+"liga_dazn"
+],
+"d": "2026-12-20",
+"t": "18:30",
+"x": "17ª giornata: giorno e orario vengono fissati qualche settimana prima. Tutta LaLiga è su DAZN (anche con il piano DAZN Goal)."
+},
+{
+"s": "Calcio",
 "c": "Bundesliga",
 "n": "Schalke 04–Borussia Mönchengladbach",
 "o": [
@@ -849,25 +605,12 @@
 {
 "s": "Calcio",
 "c": "LaLiga",
-"n": "Alaves–Elche",
+"n": "Deportivo La Coruña–Real Madrid",
 "o": [
 "liga_dazn"
 ],
 "d": "2026-12-20",
-"t": "",
-"w": "19-20 dicembre",
-"x": "17ª giornata: giorno e orario vengono fissati qualche settimana prima. Tutta LaLiga è su DAZN (anche con il piano DAZN Goal)."
-},
-{
-"s": "Calcio",
-"c": "LaLiga",
-"n": "Athletic Bilbao–Betis",
-"o": [
-"liga_dazn"
-],
-"d": "2026-12-20",
-"t": "",
-"w": "19-20 dicembre",
+"t": "21:00",
 "x": "17ª giornata: giorno e orario vengono fissati qualche settimana prima. Tutta LaLiga è su DAZN (anche con il piano DAZN Goal)."
 },
 {
@@ -881,94 +624,6 @@
 "t": "",
 "w": "19-20 dicembre",
 "x": "17ª giornata: giorno e orario vengono fissati qualche settimana prima. Tutta LaLiga è su DAZN (anche con il piano DAZN Goal)."
-},
-{
-"s": "Calcio",
-"c": "Premier League",
-"n": "Bournemouth–Coventry",
-"o": [
-"sky_sport",
-"now_sport"
-],
-"d": "2026-12-20",
-"t": "",
-"w": "19-20 dicembre",
-"x": "16ª giornata: giorno e orario vengono fissati qualche settimana prima. Tutta la Premier League è su Sky Sport e NOW."
-},
-{
-"s": "Calcio",
-"c": "Premier League",
-"n": "Brentford–Newcastle",
-"o": [
-"sky_sport",
-"now_sport"
-],
-"d": "2026-12-20",
-"t": "",
-"w": "19-20 dicembre",
-"x": "16ª giornata: giorno e orario vengono fissati qualche settimana prima. Tutta la Premier League è su Sky Sport e NOW."
-},
-{
-"s": "Calcio",
-"c": "LaLiga",
-"n": "Celta Vigo–Atletico Madrid",
-"o": [
-"liga_dazn"
-],
-"d": "2026-12-20",
-"t": "",
-"w": "19-20 dicembre",
-"x": "17ª giornata: giorno e orario vengono fissati qualche settimana prima. Tutta LaLiga è su DAZN (anche con il piano DAZN Goal)."
-},
-{
-"s": "Calcio",
-"c": "LaLiga",
-"n": "Deportivo La Coruña–Real Madrid",
-"o": [
-"liga_dazn"
-],
-"d": "2026-12-20",
-"t": "",
-"w": "19-20 dicembre",
-"x": "17ª giornata: giorno e orario vengono fissati qualche settimana prima. Tutta LaLiga è su DAZN (anche con il piano DAZN Goal)."
-},
-{
-"s": "Calcio",
-"c": "LaLiga",
-"n": "Getafe–Levante",
-"o": [
-"liga_dazn"
-],
-"d": "2026-12-20",
-"t": "",
-"w": "19-20 dicembre",
-"x": "17ª giornata: giorno e orario vengono fissati qualche settimana prima. Tutta LaLiga è su DAZN (anche con il piano DAZN Goal)."
-},
-{
-"s": "Calcio",
-"c": "Premier League",
-"n": "Leeds–Fulham",
-"o": [
-"sky_sport",
-"now_sport"
-],
-"d": "2026-12-20",
-"t": "",
-"w": "19-20 dicembre",
-"x": "16ª giornata: giorno e orario vengono fissati qualche settimana prima. Tutta la Premier League è su Sky Sport e NOW."
-},
-{
-"s": "Calcio",
-"c": "Premier League",
-"n": "Manchester City–Hull City",
-"o": [
-"sky_sport",
-"now_sport"
-],
-"d": "2026-12-20",
-"t": "",
-"w": "19-20 dicembre",
-"x": "16ª giornata: giorno e orario vengono fissati qualche settimana prima. Tutta la Premier League è su Sky Sport e NOW."
 },
 {
 "d": "2026-12-20",
@@ -1029,18 +684,6 @@
 {
 "s": "Calcio",
 "c": "LaLiga",
-"n": "Rayo Vallecano–Malaga",
-"o": [
-"liga_dazn"
-],
-"d": "2026-12-20",
-"t": "",
-"w": "19-20 dicembre",
-"x": "17ª giornata: giorno e orario vengono fissati qualche settimana prima. Tutta LaLiga è su DAZN (anche con il piano DAZN Goal)."
-},
-{
-"s": "Calcio",
-"c": "LaLiga",
 "n": "Siviglia–Racing Santander",
 "o": [
 "liga_dazn"
@@ -1083,6 +726,17 @@
 "vbtv"
 ],
 "x": "11ª giornata. Tutta la SuperLega è su VBTV. Orario e partite in chiaro (Rai Sport) o su DAZN vengono comunicati qualche settimana prima."
+},
+{
+"s": "Calcio",
+"c": "LaLiga",
+"n": "Athletic Bilbao–Betis",
+"o": [
+"liga_dazn"
+],
+"d": "2026-12-21",
+"t": "",
+"x": "17ª giornata: giorno e orario vengono fissati qualche settimana prima. Tutta LaLiga è su DAZN (anche con il piano DAZN Goal)."
 },
 {
 "s": "Calcio",
