@@ -46,7 +46,11 @@ header img{width:40px;height:40px;border-radius:10px;flex:0 0 auto}
 .brand small{display:block;font-family:var(--body);font-size:12px;font-weight:600;letter-spacing:.02em;text-transform:none;color:var(--muted);margin-top:3px}
 .note{font-size:13px;color:var(--muted);margin:0}
 .search,.sel{width:100%;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:12px;padding:11px 14px;font:inherit}
-.days{display:flex;gap:6px;overflow-x:auto;padding-bottom:4px;scrollbar-width:none}
+.daysbar{display:flex;align-items:center;gap:6px}
+.days{flex:1;min-width:0;display:flex;gap:6px;overflow-x:auto;padding-bottom:4px;scrollbar-width:none;scroll-behavior:smooth}
+.arr{flex:0 0 auto;width:32px;align-self:stretch;margin-bottom:4px;border:0;border-radius:10px;background:var(--accent);color:var(--on-accent);font-size:22px;font-weight:800;cursor:pointer}
+.arr:disabled{opacity:.3;cursor:default}
+@media (max-width:560px){.arr{width:28px}}
 .days::-webkit-scrollbar{display:none}
 .day{flex:0 0 auto;min-width:54px;border:1px solid var(--line);background:var(--surface);color:var(--ink);border-radius:10px;padding:6px 8px;text-align:center;cursor:pointer;font-family:var(--body)}
 .day b{display:block;font-family:var(--display);font-size:22px;line-height:1;font-variant-numeric:tabular-nums}
@@ -190,7 +194,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{ou
       <div class="list livebox" id="livelist"></div>
     </div>
     <div class="stack" id="daywrap">
-      <div class="days" id="days" role="group" aria-label="Scegli il giorno"></div>
+      <div class="daysbar"><button class="arr" type="button" id="dprev" aria-label="Giorni precedenti">‹</button><div class="days" id="days" role="group" aria-label="Scegli il giorno"></div><button class="arr" type="button" id="dnext" aria-label="Giorni successivi">›</button></div>
       <div class="chips" id="chips" role="group" aria-label="Filtra"></div>
     </div>
     <div class="dayhead"><h2 id="dtitle">Caricamento…</h2><span id="dcount"></span></div>
@@ -359,6 +363,7 @@ function access(e){
 function platsLine(e){const ps=[...new Set(offers(e).map(of=>of.p))];return ps.join(" · ")+(e.f&&e.f.length?(ps.length?" · gratis: ":"Gratis: ")+e.f.join(", "):"")}
 
 /* ---------- Palinsesto ---------- */
+function arrows(){const D=$("days");$("dprev").disabled=D.scrollLeft<=2;$("dnext").disabled=D.scrollLeft+D.clientWidth>=D.scrollWidth-2}
 function renderDays(){
   if(!st.day||!DATES.includes(st.day))st.day=DATES[0];
   const MO3=["gen","feb","mar","apr","mag","giu","lug","ago","set","ott","nov","dic"];
@@ -366,6 +371,9 @@ function renderDays(){
     const mo=(i===0||x.getUTCDate()===1||dt(DATES[i-1]).getUTCMonth()!==x.getUTCMonth())?" "+MO3[x.getUTCMonth()]:"";
     return `<button class="day" type="button" data-d="${d}" aria-pressed="${d===st.day}"><small>${d===TODAY()?"Oggi":WD[x.getUTCDay()]}${mo}</small><b>${x.getUTCDate()}</b><span class="dot${f?" fav":""}"></span></button>`}).join("");
   $("days").querySelectorAll(".day").forEach(b=>b.onclick=()=>{st.day=b.dataset.d;renderList();renderDays()});
+  const sel=$("days").querySelector('[aria-pressed="true"]');
+  if(sel){const D=$("days"),l=sel.offsetLeft-D.offsetLeft;if(l<D.scrollLeft||l+sel.offsetWidth>D.scrollLeft+D.clientWidth)D.scrollLeft=l-D.clientWidth/2+sel.offsetWidth/2}
+  arrows();
 }
 function renderChips(){
   const opts=["Tutti","★ Le mie","Gratis",...SPORTS.filter(s=>st.sports.includes(s))];
@@ -661,6 +669,11 @@ document.querySelectorAll("nav button").forEach(b=>b.onclick=()=>go(b.dataset.v)
 $("replay").onclick=()=>onboard(0);
 $("gobest").onclick=()=>{go("mie");$("bill").scrollIntoView({block:"start"})};
 $("editfav").onclick=()=>{go("profilo");$("favcard").scrollIntoView({block:"start"})};
+$("dprev").onclick=()=>{$("days").scrollLeft-=$("days").clientWidth*.8};
+$("dnext").onclick=()=>{$("days").scrollLeft+=$("days").clientWidth*.8};
+$("days").addEventListener("scroll",()=>arrows(),{passive:true});
+$("days").addEventListener("wheel",e=>{if(Math.abs(e.deltaY)>Math.abs(e.deltaX)){$("days").scrollLeft+=e.deltaY;e.preventDefault()}},{passive:false});
+window.addEventListener("resize",()=>arrows());
 $("q").oninput=()=>{st.q=$("q").value;renderList()};
 document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!$("sheet").hidden)closeSheet()});
 
