@@ -43,6 +43,7 @@ select:focus,input:focus{outline:2px solid var(--gold);outline-offset:1px}
 .btn.ghost{background:transparent;color:var(--gold);border:1px solid var(--gold)}
 #map{height:300px;border-radius:16px;overflow:hidden;border:1px solid var(--line);background:var(--surface)}
 .leaflet-container{background:#1b1e18;font-family:var(--body)}
+.dark-tiles{filter:invert(1) hue-rotate(180deg) brightness(.85) contrast(.9) saturate(.4)}
 .count{font-family:var(--display);font-weight:700;font-size:20px}
 .count span{color:var(--gold)}
 .list{display:flex;flex-direction:column;gap:10px}
@@ -180,8 +181,8 @@ function drawMap(list){
   if (!window.L) return;
   if (!map){
     map = L.map("map", {zoomControl: true, attributionControl: true}).setView([43.77, 11.25], 12);
-    L.tileLayer("https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png",
-      {maxZoom: 19, attribution: '&copy; OpenStreetMap &copy; CARTO'}).addTo(map);
+    L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+      {maxZoom: 19, className: "dark-tiles", attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'}).addTo(map);
     layer = L.layerGroup().addTo(map);
   }
   layer.clearLayers();
