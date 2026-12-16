@@ -1,0 +1,71 @@
+{
+  "updated": "2026-12-16",
+  "note": "Dati DI ESEMPIO per la prova: locali inventati. Da sostituire con locali veri iscritti o verificati.",
+  "locali": [
+    {
+      "id": "esempio-1",
+      "nome": "Pub di prova · Santa Croce",
+      "tipo": "Pub",
+      "citta": "Firenze",
+      "indirizzo": "Indirizzo di esempio",
+      "lat": 43.7686, "lng": 11.2620,
+      "abbonamenti": ["dazn", "sky", "now"],
+      "schermi": 4,
+      "prenotazione": true,
+      "conferme": ["2026-12-19|Roma–Juventus"],
+      "demo": true
+    },
+    {
+      "id": "esempio-2",
+      "nome": "Pizzeria di prova · Novoli",
+      "tipo": "Pizzeria",
+      "citta": "Firenze",
+      "indirizzo": "Indirizzo di esempio",
+      "lat": 43.7930, "lng": 11.2240,
+      "abbonamenti": ["dazn"],
+      "schermi": 2,
+      "prenotazione": false,
+      "conferme": [],
+      "demo": true
+    },
+    {
+      "id": "esempio-3",
+      "nome": "Bar di prova · Campo di Marte",
+      "tipo": "Bar",
+      "citta": "Firenze",
+      "indirizzo": "Indirizzo di esempio",
+      "lat": 43.7790, "lng": 11.2810,
+      "abbonamenti": ["sky", "now"],
+      "schermi": 1,
+      "prenotazione": false,
+      "conferme": [],
+      "demo": true
+    },
+    {
+      "id": "esempio-4",
+      "nome": "Pub di prova · Oltrarno",
+      "tipo": "Pub",
+      "citta": "Firenze",
+      "indirizzo": "Indirizzo di esempio",
+      "lat": 43.7660, "lng": 11.2480,
+      "abbonamenti": ["dazn", "sky", "now", "prime"],
+      "schermi": 6,
+      "prenotazione": true,
+      "conferme": ["2026-12-20|Fiorentina–Bologna"],
+      "demo": true
+    },
+    {
+      "id": "esempio-5",
+      "nome": "Pub di prova · Trastevere",
+      "tipo": "Pub",
+      "citta": "Roma",
+      "indirizzo": "Indirizzo di esempio",
+      "lat": 41.8890, "lng": 12.4700,
+      "abbonamenti": ["dazn", "sky"],
+      "schermi": 3,
+      "prenotazione": true,
+      "conferme": [],
+      "demo": true
+    }
+  ]
+}

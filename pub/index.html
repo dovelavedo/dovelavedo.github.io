@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Dovelavedo al pub</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0d0f0c">
+<link rel="icon" href="../icons/icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<style>
+/* Dovelavedo al pub: stessa app, colori invertiti (nero, giallo, verde) */
+:root{
+  --bg:#0d0f0c; --surface:#171a15; --surface2:#1f231c; --ink:#f3f1e6; --muted:#a7ab9c; --line:#2c3127;
+  --gold:#f5c518; --on-gold:#151200; --green:#3ccf7f; --green-soft:#14301f; --warn:#f2b55a;
+  --display:"Barlow Condensed","Arial Narrow",Arial,sans-serif;
+  --body:"Barlow",system-ui,-apple-system,"Segoe UI",Arial,sans-serif;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:15px;line-height:1.45;
+  padding:env(safe-area-inset-top,0) max(16px,env(safe-area-inset-right,0)) 40px max(16px,env(safe-area-inset-left,0))}
+[hidden]{display:none!important}
+.app{max-width:520px;margin:0 auto;display:flex;flex-direction:column;gap:14px;padding-top:14px}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand{font-family:var(--display);font-weight:800;font-size:30px;letter-spacing:.2px;line-height:1}
+.brand b{color:var(--gold)} .brand small{display:block;font-size:15px;color:var(--green);letter-spacing:1.5px;text-transform:uppercase;margin-top:4px}
+.back{color:var(--muted);text-decoration:none;font-size:14px;border:1px solid var(--line);padding:8px 12px;border-radius:999px}
+.demo{background:#2a2410;border:1px solid #5a4a12;color:var(--gold);border-radius:12px;padding:10px 12px;font-size:13.5px}
+.tabs{display:grid;grid-template-columns:1fr 1fr;background:var(--surface);border-radius:14px;padding:4px;gap:4px}
+.tabs button{all:unset;cursor:pointer;text-align:center;padding:10px 6px;border-radius:10px;font-family:var(--display);font-weight:700;font-size:18px;color:var(--muted)}
+.tabs button[aria-selected="true"]{background:var(--gold);color:var(--on-gold)}
+.panel{display:flex;flex-direction:column;gap:10px}
+label{font-size:13px;color:var(--muted);font-weight:600;letter-spacing:.3px;text-transform:uppercase}
+select,input{width:100%;font:inherit;font-size:16px;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:12px}
+select:focus,input:focus{outline:2px solid var(--gold);outline-offset:1px}
+.row{display:flex;gap:8px}
+.btn{all:unset;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--gold);color:var(--on-gold);
+  font-weight:700;border-radius:12px;padding:12px 16px;white-space:nowrap}
+.btn.ghost{background:transparent;color:var(--gold);border:1px solid var(--gold)}
+#map{height:300px;border-radius:16px;overflow:hidden;border:1px solid var(--line);background:var(--surface)}
+.leaflet-container{background:#1b1e18;font-family:var(--body)}
+.count{font-family:var(--display);font-weight:700;font-size:20px}
+.count span{color:var(--gold)}
+.list{display:flex;flex-direction:column;gap:10px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:14px;display:flex;flex-direction:column;gap:8px}
+.card h3{margin:0;font-family:var(--display);font-size:22px;line-height:1.1}
+.meta{color:var(--muted);font-size:14px}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tag{font-size:12.5px;font-weight:700;border-radius:999px;padding:4px 10px;background:var(--surface2);color:var(--ink)}
+.tag.ok{background:var(--green-soft);color:var(--green)}
+.tag.maybe{background:#352612;color:var(--warn)}
+.tag.gold{background:var(--gold);color:var(--on-gold)}
+.empty{color:var(--muted);text-align:center;padding:24px 10px;background:var(--surface);border-radius:16px;border:1px dashed var(--line)}
+.join{background:var(--green-soft);border:1px solid #1f5a39;border-radius:16px;padding:16px;display:flex;flex-direction:column;gap:8px}
+.join h3{margin:0;font-family:var(--display);font-size:22px;color:var(--green)}
+.dot{width:16px;height:16px;border-radius:50%;background:var(--gold);border:3px solid #0d0f0c;box-shadow:0 0 0 2px var(--gold)}
+.dot.me{background:var(--green);box-shadow:0 0 0 2px var(--green)}
+</style>
+</head>
+<body>
+<div class="app">
+  <header>
+    <div class="brand"><b>Dovelavedo</b> al pub<small>dove guardarla insieme</small></div>
+    <a class="back" href="../">← Partite</a>
+  </header>
+
+  <div class="demo" id="demoNote" hidden>Versione di prova: i locali mostrati sono inventati, servono solo a vedere come funziona.</div>
+
+  <div class="tabs" role="tablist">
+    <button role="tab" aria-selected="true" data-tab="match">Cerca per partita</button>
+    <button role="tab" aria-selected="false" data-tab="near">Vicino a me</button>
+  </div>
+
+  <section class="panel" id="p-match">
+    <label for="selMatch">Partita</label>
+    <select id="selMatch"></select>
+    <label for="selCity">Città</label>
+    <select id="selCity"></select>
+  </section>
+
+  <section class="panel" id="p-near" hidden>
+    <div class="row">
+      <button class="btn" id="btnLocate">📍 Usa la mia posizione</button>
+      <select id="selMatchNear" aria-label="Partita (facoltativa)"></select>
+    </div>
+    <div class="meta" id="locMsg">Ti mostriamo i locali più vicini a te. Scegli una partita per vedere solo chi la trasmette.</div>
+  </section>
+
+  <div id="map" role="region" aria-label="Mappa dei locali"></div>
+  <div class="count" id="count"></div>
+  <div class="list" id="list"></div>
+
+  <div class="join">
+    <h3>Hai un pub, un bar o una pizzeria?</h3>
+    <div>Fai sapere ai tifosi della tua zona quali partite trasmetti. È gratis.</div>
+    <div><a class="btn" id="btnJoin" href="#">Iscrivi il tuo locale</a></div>
+  </div>
+</div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script>
+// Abbonamento che serve al locale per ciascun codice piattaforma dell'app
+const NEED = {seriea_dazn:"dazn", dazn:"dazn", liga_dazn:"dazn", seriea_sky:"sky", sky_sport:"sky",
+  seriea_now:"now", now_sport:"now", prime:"prime", eurosport:"eurosport", vbtv:"vbtv", lbatv:"lbatv", ligue1plus:"ligue1plus"};
+const LABEL = {dazn:"DAZN", sky:"Sky", now:"NOW", prime:"Prime Video", eurosport:"Eurosport", vbtv:"VBTV", lbatv:"LBA TV", ligue1plus:"Ligue 1+"};
+const DAYS = ["dom","lun","mar","mer","gio","ven","sab"];
+const $ = s => document.querySelector(s);
+
+let events = [], venues = [], map, layer, me = null, tab = "match";
+
+const key = e => e.d + "|" + e.n;
+function fmtDate(d){ const x = new Date(d + "T12:00:00"); return DAYS[x.getDay()] + " " + x.getDate() + "/" + (x.getMonth()+1); }
+function today(){ const n = new Date(); return new Date(n.getTime() - n.getTimezoneOffset()*60000).toISOString().slice(0,10); }
+function km(a, b){ const R=6371, r=Math.PI/180, dLa=(b.lat-a.lat)*r, dLo=(b.lng-a.lng)*r;
+  const h=Math.sin(dLa/2)**2+Math.cos(a.lat*r)*Math.cos(b.lat*r)*Math.sin(dLo/2)**2; return 2*R*Math.asin(Math.sqrt(h)); }
+function esc(s){ return String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c])); }
+
+// Il locale trasmette la partita? "confermata" se l'ha detto il locale, "probabile" se ha l'abbonamento giusto
+function status(v, e){
+  if (!e) return null;
+  if ((v.conferme || []).includes(key(e))) return "ok";
+  if ((e.f || []).length) return "maybe";                       // in chiaro: basta una TV
+  const needs = (e.o || []).map(c => NEED[c]).filter(Boolean);
+  return needs.some(n => (v.abbonamenti || []).includes(n)) ? "maybe" : null;
+}
+
+function upcoming(){
+  const t = today();
+  return events.filter(e => e.d >= t && e.t && /Calcio/i.test(e.s || "") ).slice(0, 80);
+}
+
+function fillMatches(sel, withAny){
+  const opts = upcoming().map((e, i) => `<option value="${i}">${esc(fmtDate(e.d))} ${esc(e.t)} · ${esc(e.n)} (${esc(e.c)})</option>`);
+  sel.innerHTML = (withAny ? `<option value="">Tutte le partite</option>` : "") + opts.join("");
+}
+
+function currentMatch(){
+  const sel = tab === "match" ? $("#selMatch") : $("#selMatchNear");
+  return sel.value === "" ? null : upcoming()[+sel.value];
+}
+
+function render(){
+  const e = currentMatch();
+  let list = venues.map(v => ({v, st: status(v, e), d: me ? km(me, v) : null}));
+  if (e) list = list.filter(x => x.st);
+  if (tab === "match"){
+    const city = $("#selCity").value;
+    if (city) list = list.filter(x => x.v.citta === city);
+    list.sort((a, b) => (a.st === "ok" ? 0 : 1) - (b.st === "ok" ? 0 : 1) || a.v.nome.localeCompare(b.v.nome));
+  } else {
+    if (me) list.sort((a, b) => a.d - b.d);
+  }
+
+  $("#count").innerHTML = e
+    ? `<span>${list.length}</span> ${list.length === 1 ? "locale" : "locali"} per ${esc(e.n)}`
+    : `<span>${list.length}</span> ${list.length === 1 ? "locale" : "locali"}`;
+
+  $("#list").innerHTML = list.length ? list.map(({v, st, d}) => `
+    <article class="card">
+      <h3>${esc(v.nome)}</h3>
+      <div class="meta">${esc(v.tipo)} · ${esc(v.indirizzo)}, ${esc(v.citta)}${d != null ? ` · ${d < 1 ? Math.round(d*1000) + " m" : d.toFixed(1) + " km"}` : ""}</div>
+      <div class="tags">
+        ${st === "ok" ? `<span class="tag ok">✓ Confermata dal locale</span>` : st === "maybe" ? `<span class="tag maybe">Probabile: ha l'abbonamento</span>` : ""}
+        ${(v.abbonamenti || []).map(a => `<span class="tag">${esc(LABEL[a] || a)}</span>`).join("")}
+        ${v.schermi ? `<span class="tag">${v.schermi} ${v.schermi === 1 ? "schermo" : "schermi"}</span>` : ""}
+        ${v.prenotazione ? `<span class="tag gold">Si prenota</span>` : ""}
+      </div>
+      <div><a class="btn ghost" target="_blank" rel="noopener" href="https://www.google.com/maps/dir/?api=1&destination=${v.lat},${v.lng}">Portami lì</a></div>
+    </article>`).join("")
+    : `<div class="empty">Nessun locale trovato${e ? " per questa partita" : ""}. Conosci un posto che la trasmette? Segnalacelo.</div>`;
+
+  drawMap(list);
+}
+
+function drawMap(list){
+  if (!window.L) return;
+  if (!map){
+    map = L.map("map", {zoomControl: true, attributionControl: true}).setView([43.77, 11.25], 12);
+    L.tileLayer("https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png",
+      {maxZoom: 19, attribution: '&copy; OpenStreetMap &copy; CARTO'}).addTo(map);
+    layer = L.layerGroup().addTo(map);
+  }
+  layer.clearLayers();
+  const pts = [];
+  list.forEach(({v}) => {
+    L.marker([v.lat, v.lng], {icon: L.divIcon({className: "", html: '<div class="dot"></div>', iconSize: [16, 16]})})
+      .bindPopup(`<b>${esc(v.nome)}</b><br>${esc(v.tipo)} · ${esc(v.citta)}`).addTo(layer);
+    pts.push([v.lat, v.lng]);
+  });
+  if (me){
+    L.marker([me.lat, me.lng], {icon: L.divIcon({className: "", html: '<div class="dot me"></div>', iconSize: [16, 16]})})
+      .bindPopup("Sei qui").addTo(layer);
+    pts.push([me.lat, me.lng]);
+  }
+  if (pts.length === 1) map.setView(pts[0], 14);
+  else if (pts.length) map.fitBounds(pts, {padding: [30, 30], maxZoom: 15});
+}
+
+function setTab(t){
+  tab = t;
+  document.querySelectorAll(".tabs button").forEach(b => b.setAttribute("aria-selected", b.dataset.tab === t));
+  $("#p-match").hidden = t !== "match";
+  $("#p-near").hidden = t !== "near";
+  render();
+}
+
+function locate(){
+  if (!navigator.geolocation){ $("#locMsg").textContent = "Il tuo telefono non permette di leggere la posizione."; return; }
+  $("#locMsg").textContent = "Cerco la tua posizione…";
+  navigator.geolocation.getCurrentPosition(p => {
+    me = {lat: p.coords.latitude, lng: p.coords.longitude};
+    $("#locMsg").textContent = "Ecco i locali in ordine di distanza.";
+    render();
+  }, () => { $("#locMsg").textContent = "Posizione non disponibile: controlla i permessi del browser."; }, {enableHighAccuracy: false, timeout: 10000});
+}
+
+async function init(){
+  const [ev, lo] = await Promise.all([
+    fetch("../data/events.json", {cache: "no-store"}).then(r => r.json()),
+    fetch("../data/locali.json", {cache: "no-store"}).then(r => r.json())
+  ]);
+  events = (ev.events || ev).sort((a, b) => (a.d + (a.t || "")).localeCompare(b.d + (b.t || "")));
+  venues = lo.locali || [];
+  $("#demoNote").hidden = !venues.some(v => v.demo);
+  fillMatches($("#selMatch"), false);
+  fillMatches($("#selMatchNear"), true);
+  const cities = [...new Set(venues.map(v => v.citta))].sort();
+  $("#selCity").innerHTML = `<option value="">Tutte le città</option>` + cities.map(c => `<option>${esc(c)}</option>`).join("");
+  document.querySelectorAll(".tabs button").forEach(b => b.onclick = () => setTab(b.dataset.tab));
+  ["#selMatch", "#selCity", "#selMatchNear"].forEach(s => $(s).onchange = render);
+  $("#btnLocate").onclick = locate;
+  $("#btnJoin").onclick = ev => { ev.preventDefault(); ev.target.textContent = "Iscrizioni in arrivo"; };
+  render();
+}
+init().catch(() => { $("#list").innerHTML = '<div class="empty">Non riesco a caricare i dati. Riprova tra poco.</div>'; });
+</script>
+</body>
+</html>
