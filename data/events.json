@@ -1,66 +1,6 @@
 {
-"updated": "2026-12-17",
+"updated": "2026-12-18",
 "events": [
-{
-"d": "2026-12-17",
-"t": "13:30",
-"s": "Freccette",
-"c": "Mondiale di freccette · 1° turno",
-"n": "1° turno · pomeriggio",
-"o": [
-"dazn"
-],
-"f": [
-"DAZN"
-],
-"x": "In pedana: Bunting–Sakai, Suljovic–Kosters, Edhouse–Labanauskas, van Duijvenbode–van Staden. Gratis su DAZN anche senza abbonamento fino al 30 dicembre",
-"who": [
-"Bunting",
-"Sakai",
-"Suljovic",
-"Kosters",
-"Edhouse",
-"Labanauskas",
-"van Duijvenbode",
-"van Staden"
-]
-},
-{
-"d": "2026-12-17",
-"t": "20:00",
-"s": "Freccette",
-"c": "Mondiale di freccette · 1° turno",
-"n": "1° turno · sera",
-"o": [
-"dazn"
-],
-"f": [
-"DAZN"
-],
-"x": "In pedana: Price–R. Smith, Evans–Pilgrim, Brooks–Krohne, Wattimena–Salate. Gratis su DAZN anche senza abbonamento fino al 30 dicembre",
-"who": [
-"Price",
-"R. Smith",
-"Evans",
-"Pilgrim",
-"Brooks",
-"Krohne",
-"Wattimena",
-"Salate"
-]
-},
-{
-"d": "2026-12-17",
-"t": "21:00",
-"s": "Calcio",
-"c": "Conference League",
-"n": "Atalanta–Mjällby",
-"o": [
-"sky_sport",
-"now_sport"
-],
-"x": "Ultima giornata della fase campionato."
-},
 {
 "d": "2026-12-18",
 "t": "13:30",
@@ -834,6 +774,17 @@
 },
 {
 "s": "Calcio",
+"c": "LaLiga",
+"n": "Athletic Bilbao–Betis",
+"o": [
+"liga_dazn"
+],
+"d": "2026-12-21",
+"t": "21:00",
+"x": "17ª giornata: giorno e orario vengono fissati qualche settimana prima. Tutta LaLiga è su DAZN (anche con il piano DAZN Goal)."
+},
+{
+"s": "Calcio",
 "c": "Premier League",
 "n": "Chelsea–Aston Villa",
 "o": [
@@ -843,17 +794,6 @@
 "d": "2026-12-21",
 "t": "21:00",
 "x": "16ª giornata: giorno e orario vengono fissati qualche settimana prima. Tutta la Premier League è su Sky Sport e NOW."
-},
-{
-"s": "Calcio",
-"c": "LaLiga",
-"n": "Athletic Bilbao–Betis",
-"o": [
-"liga_dazn"
-],
-"d": "2026-12-21",
-"t": "",
-"x": "17ª giornata: giorno e orario vengono fissati qualche settimana prima. Tutta LaLiga è su DAZN (anche con il piano DAZN Goal)."
 },
 {
 "d": "2026-12-22",
