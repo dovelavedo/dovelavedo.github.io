@@ -1,57 +1,6 @@
 {
-"updated": "2026-12-21",
+"updated": "2026-12-22",
 "events": [
-{
-"d": "2026-12-21",
-"t": "13:30",
-"s": "Freccette",
-"c": "Mondiale di freccette · 2° turno",
-"n": "2° turno · pomeriggio",
-"o": [
-"dazn"
-],
-"f": [
-"DAZN"
-],
-"x": "Ordine di gioco non ancora pubblicato. Gratis su DAZN anche senza abbonamento fino al 30 dicembre"
-},
-{
-"d": "2026-12-21",
-"t": "20:00",
-"s": "Freccette",
-"c": "Mondiale di freccette · 2° turno",
-"n": "2° turno · sera",
-"o": [
-"dazn"
-],
-"f": [
-"DAZN"
-],
-"x": "Ordine di gioco non ancora pubblicato. Gratis su DAZN anche senza abbonamento fino al 30 dicembre"
-},
-{
-"s": "Calcio",
-"c": "LaLiga",
-"n": "Athletic Bilbao–Betis",
-"o": [
-"liga_dazn"
-],
-"d": "2026-12-21",
-"t": "21:00",
-"x": "17ª giornata: giorno e orario vengono fissati qualche settimana prima. Tutta LaLiga è su DAZN (anche con il piano DAZN Goal)."
-},
-{
-"s": "Calcio",
-"c": "Premier League",
-"n": "Chelsea–Aston Villa",
-"o": [
-"sky_sport",
-"now_sport"
-],
-"d": "2026-12-21",
-"t": "21:00",
-"x": "16ª giornata: giorno e orario vengono fissati qualche settimana prima. Tutta la Premier League è su Sky Sport e NOW."
-},
 {
 "d": "2026-12-22",
 "t": "13:30",
