@@ -436,6 +436,17 @@
 "x": "Tutta la Premier League è su Sky Sport e NOW."
 },
 {
+"s": "Calcio",
+"c": "LaLiga",
+"n": "Rayo Vallecano–Atletico Madrid",
+"o": [
+"liga_dazn"
+],
+"d": "2027-01-02",
+"t": "14:00",
+"x": "18ª giornata: giorno e orario vengono fissati qualche settimana prima. Tutta LaLiga è su DAZN (anche con il piano DAZN Goal)."
+},
+{
 "d": "2027-01-02",
 "t": "15:00",
 "s": "Calcio",
@@ -518,6 +529,28 @@
 "x": "Tutta la Premier League è su Sky Sport e NOW."
 },
 {
+"s": "Calcio",
+"c": "LaLiga",
+"n": "Levante–Valencia",
+"o": [
+"liga_dazn"
+],
+"d": "2027-01-02",
+"t": "16:15",
+"x": "18ª giornata: giorno e orario vengono fissati qualche settimana prima. Tutta LaLiga è su DAZN (anche con il piano DAZN Goal)."
+},
+{
+"s": "Calcio",
+"c": "Ligue 1",
+"n": "Brest–Marsiglia",
+"o": [
+"ligue1plus"
+],
+"d": "2027-01-02",
+"t": "17:00",
+"x": "15ª giornata: giorno e orario vengono fissati qualche settimana prima. In Italia la Ligue 1 si vede su Ligue 1+, la piattaforma della lega francese."
+},
+{
 "d": "2027-01-02",
 "t": "18:00",
 "s": "Calcio",
@@ -538,6 +571,17 @@
 "d": "2027-01-02",
 "t": "18:30",
 "x": "Tutta la Premier League è su Sky Sport e NOW."
+},
+{
+"s": "Calcio",
+"c": "LaLiga",
+"n": "Real Sociedad–Osasuna",
+"o": [
+"liga_dazn"
+],
+"d": "2027-01-02",
+"t": "18:30",
+"x": "18ª giornata: giorno e orario vengono fissati qualche settimana prima. Tutta LaLiga è su DAZN (anche con il piano DAZN Goal)."
 },
 {
 "d": "2027-01-02",
@@ -563,6 +607,72 @@
 ]
 },
 {
+"s": "Calcio",
+"c": "LaLiga",
+"n": "Espanyol–Barcellona",
+"o": [
+"liga_dazn"
+],
+"d": "2027-01-02",
+"t": "21:00",
+"x": "18ª giornata: giorno e orario vengono fissati qualche settimana prima. Tutta LaLiga è su DAZN (anche con il piano DAZN Goal)."
+},
+{
+"s": "Calcio",
+"c": "Ligue 1",
+"n": "Lorient–Auxerre",
+"o": [
+"ligue1plus"
+],
+"d": "2027-01-02",
+"t": "21:00",
+"x": "15ª giornata: giorno e orario vengono fissati qualche settimana prima. In Italia la Ligue 1 si vede su Ligue 1+, la piattaforma della lega francese."
+},
+{
+"s": "Calcio",
+"c": "Ligue 1",
+"n": "Monaco–Nizza",
+"o": [
+"ligue1plus"
+],
+"d": "2027-01-02",
+"t": "21:00",
+"x": "15ª giornata: giorno e orario vengono fissati qualche settimana prima. In Italia la Ligue 1 si vede su Ligue 1+, la piattaforma della lega francese."
+},
+{
+"s": "Calcio",
+"c": "Ligue 1",
+"n": "Paris FC–Le Havre",
+"o": [
+"ligue1plus"
+],
+"d": "2027-01-02",
+"t": "21:00",
+"x": "15ª giornata: giorno e orario vengono fissati qualche settimana prima. In Italia la Ligue 1 si vede su Ligue 1+, la piattaforma della lega francese."
+},
+{
+"s": "Calcio",
+"c": "Ligue 1",
+"n": "Tolosa–Angers",
+"o": [
+"ligue1plus"
+],
+"d": "2027-01-02",
+"t": "21:00",
+"x": "15ª giornata: giorno e orario vengono fissati qualche settimana prima. In Italia la Ligue 1 si vede su Ligue 1+, la piattaforma della lega francese."
+},
+{
+"s": "Calcio",
+"c": "Ligue 1",
+"n": "Troyes–Rennes",
+"o": [
+"ligue1plus"
+],
+"d": "2027-01-02",
+"t": "21:00",
+"x": "15ª giornata: giorno e orario vengono fissati qualche settimana prima. In Italia la Ligue 1 si vede su Ligue 1+, la piattaforma della lega francese."
+},
+{
 "d": "2027-01-03",
 "t": "12:30",
 "s": "Calcio",
@@ -571,6 +681,17 @@
 "o": [
 "seriea_dazn"
 ]
+},
+{
+"s": "Calcio",
+"c": "LaLiga",
+"n": "Villarreal–Siviglia",
+"o": [
+"liga_dazn"
+],
+"d": "2027-01-03",
+"t": "14:00",
+"x": "18ª giornata: giorno e orario vengono fissati qualche settimana prima. Tutta LaLiga è su DAZN (anche con il piano DAZN Goal)."
 },
 {
 "s": "Calcio",
@@ -595,6 +716,17 @@
 ]
 },
 {
+"s": "Calcio",
+"c": "Ligue 1",
+"n": "Le Mans–Lione",
+"o": [
+"ligue1plus"
+],
+"d": "2027-01-03",
+"t": "15:00",
+"x": "15ª giornata: giorno e orario vengono fissati qualche settimana prima. In Italia la Ligue 1 si vede su Ligue 1+, la piattaforma della lega francese."
+},
+{
 "d": "2027-01-03",
 "t": "15:00",
 "s": "Calcio",
@@ -603,6 +735,28 @@
 "o": [
 "seriea_dazn"
 ]
+},
+{
+"s": "Calcio",
+"c": "LaLiga",
+"n": "Real Madrid–Getafe",
+"o": [
+"liga_dazn"
+],
+"d": "2027-01-03",
+"t": "16:15",
+"x": "18ª giornata: giorno e orario vengono fissati qualche settimana prima. Tutta LaLiga è su DAZN (anche con il piano DAZN Goal)."
+},
+{
+"s": "Calcio",
+"c": "Ligue 1",
+"n": "Lille–Strasburgo",
+"o": [
+"ligue1plus"
+],
+"d": "2027-01-03",
+"t": "17:15",
+"x": "15ª giornata: giorno e orario vengono fissati qualche settimana prima. In Italia la Ligue 1 si vede su Ligue 1+, la piattaforma della lega francese."
 },
 {
 "s": "Calcio",
@@ -629,6 +783,28 @@
 ]
 },
 {
+"s": "Calcio",
+"c": "LaLiga",
+"n": "Malaga–Elche",
+"o": [
+"liga_dazn"
+],
+"d": "2027-01-03",
+"t": "18:30",
+"x": "18ª giornata: giorno e orario vengono fissati qualche settimana prima. Tutta LaLiga è su DAZN (anche con il piano DAZN Goal)."
+},
+{
+"s": "Calcio",
+"c": "LaLiga",
+"n": "Racing Santander–Athletic Bilbao",
+"o": [
+"liga_dazn"
+],
+"d": "2027-01-03",
+"t": "18:30",
+"x": "18ª giornata: giorno e orario vengono fissati qualche settimana prima. Tutta LaLiga è su DAZN (anche con il piano DAZN Goal)."
+},
+{
 "d": "2027-01-03",
 "t": "20:45",
 "s": "Calcio",
@@ -637,6 +813,28 @@
 "o": [
 "seriea_dazn"
 ]
+},
+{
+"s": "Calcio",
+"c": "Ligue 1",
+"n": "Lens–PSG",
+"o": [
+"ligue1plus"
+],
+"d": "2027-01-03",
+"t": "20:45",
+"x": "15ª giornata: giorno e orario vengono fissati qualche settimana prima. In Italia la Ligue 1 si vede su Ligue 1+, la piattaforma della lega francese."
+},
+{
+"s": "Calcio",
+"c": "LaLiga",
+"n": "Celta Vigo–Deportivo La Coruña",
+"o": [
+"liga_dazn"
+],
+"d": "2027-01-03",
+"t": "21:00",
+"x": "18ª giornata: giorno e orario vengono fissati qualche settimana prima. Tutta LaLiga è su DAZN (anche con il piano DAZN Goal)."
 },
 {
 "d": "2027-01-03",
@@ -650,42 +848,6 @@
 "x": "Alexandra Palace, Londra"
 },
 {
-"s": "Calcio",
-"c": "LaLiga",
-"n": "Betis–Alaves",
-"o": [
-"liga_dazn"
-],
-"d": "2027-01-03",
-"t": "",
-"w": "2-3 gennaio",
-"x": "18ª giornata: giorno e orario vengono fissati qualche settimana prima. Tutta LaLiga è su DAZN (anche con il piano DAZN Goal)."
-},
-{
-"s": "Calcio",
-"c": "Ligue 1",
-"n": "Brest–Marsiglia",
-"o": [
-"ligue1plus"
-],
-"d": "2027-01-03",
-"t": "",
-"w": "2-3 gennaio",
-"x": "15ª giornata: giorno e orario vengono fissati qualche settimana prima. In Italia la Ligue 1 si vede su Ligue 1+, la piattaforma della lega francese."
-},
-{
-"s": "Calcio",
-"c": "LaLiga",
-"n": "Celta Vigo–Deportivo La Coruña",
-"o": [
-"liga_dazn"
-],
-"d": "2027-01-03",
-"t": "",
-"w": "2-3 gennaio",
-"x": "18ª giornata: giorno e orario vengono fissati qualche settimana prima. Tutta LaLiga è su DAZN (anche con il piano DAZN Goal)."
-},
-{
 "d": "2027-01-03",
 "t": "",
 "s": "Pallavolo",
@@ -697,90 +859,6 @@
 "x": "13ª giornata. Tutta la SuperLega è su VBTV. Orario e partite in chiaro (Rai Sport) o su DAZN vengono comunicati qualche settimana prima."
 },
 {
-"s": "Calcio",
-"c": "LaLiga",
-"n": "Espanyol–Barcellona",
-"o": [
-"liga_dazn"
-],
-"d": "2027-01-03",
-"t": "",
-"w": "2-3 gennaio",
-"x": "18ª giornata: giorno e orario vengono fissati qualche settimana prima. Tutta LaLiga è su DAZN (anche con il piano DAZN Goal)."
-},
-{
-"s": "Calcio",
-"c": "Ligue 1",
-"n": "Le Mans–Lione",
-"o": [
-"ligue1plus"
-],
-"d": "2027-01-03",
-"t": "",
-"w": "2-3 gennaio",
-"x": "15ª giornata: giorno e orario vengono fissati qualche settimana prima. In Italia la Ligue 1 si vede su Ligue 1+, la piattaforma della lega francese."
-},
-{
-"s": "Calcio",
-"c": "Ligue 1",
-"n": "Lens–PSG",
-"o": [
-"ligue1plus"
-],
-"d": "2027-01-03",
-"t": "",
-"w": "2-3 gennaio",
-"x": "15ª giornata: giorno e orario vengono fissati qualche settimana prima. In Italia la Ligue 1 si vede su Ligue 1+, la piattaforma della lega francese."
-},
-{
-"s": "Calcio",
-"c": "LaLiga",
-"n": "Levante–Valencia",
-"o": [
-"liga_dazn"
-],
-"d": "2027-01-03",
-"t": "",
-"w": "2-3 gennaio",
-"x": "18ª giornata: giorno e orario vengono fissati qualche settimana prima. Tutta LaLiga è su DAZN (anche con il piano DAZN Goal)."
-},
-{
-"s": "Calcio",
-"c": "Ligue 1",
-"n": "Lille–Strasburgo",
-"o": [
-"ligue1plus"
-],
-"d": "2027-01-03",
-"t": "",
-"w": "2-3 gennaio",
-"x": "15ª giornata: giorno e orario vengono fissati qualche settimana prima. In Italia la Ligue 1 si vede su Ligue 1+, la piattaforma della lega francese."
-},
-{
-"s": "Calcio",
-"c": "Ligue 1",
-"n": "Lorient–Auxerre",
-"o": [
-"ligue1plus"
-],
-"d": "2027-01-03",
-"t": "",
-"w": "2-3 gennaio",
-"x": "15ª giornata: giorno e orario vengono fissati qualche settimana prima. In Italia la Ligue 1 si vede su Ligue 1+, la piattaforma della lega francese."
-},
-{
-"s": "Calcio",
-"c": "LaLiga",
-"n": "Malaga–Elche",
-"o": [
-"liga_dazn"
-],
-"d": "2027-01-03",
-"t": "",
-"w": "2-3 gennaio",
-"x": "18ª giornata: giorno e orario vengono fissati qualche settimana prima. Tutta LaLiga è su DAZN (anche con il piano DAZN Goal)."
-},
-{
 "d": "2027-01-03",
 "t": "",
 "s": "Pallavolo",
@@ -790,18 +868,6 @@
 "vbtv"
 ],
 "x": "13ª giornata. Tutta la SuperLega è su VBTV. Orario e partite in chiaro (Rai Sport) o su DAZN vengono comunicati qualche settimana prima."
-},
-{
-"s": "Calcio",
-"c": "Ligue 1",
-"n": "Monaco–Nizza",
-"o": [
-"ligue1plus"
-],
-"d": "2027-01-03",
-"t": "",
-"w": "2-3 gennaio",
-"x": "15ª giornata: giorno e orario vengono fissati qualche settimana prima. In Italia la Ligue 1 si vede su Ligue 1+, la piattaforma della lega francese."
 },
 {
 "d": "2027-01-03",
@@ -826,18 +892,6 @@
 "x": "13ª giornata. Tutta la SuperLega è su VBTV. Orario e partite in chiaro (Rai Sport) o su DAZN vengono comunicati qualche settimana prima."
 },
 {
-"s": "Calcio",
-"c": "Ligue 1",
-"n": "Paris FC–Le Havre",
-"o": [
-"ligue1plus"
-],
-"d": "2027-01-03",
-"t": "",
-"w": "2-3 gennaio",
-"x": "15ª giornata: giorno e orario vengono fissati qualche settimana prima. In Italia la Ligue 1 si vede su Ligue 1+, la piattaforma della lega francese."
-},
-{
 "d": "2027-01-03",
 "t": "",
 "s": "Pallavolo",
@@ -847,66 +901,6 @@
 "vbtv"
 ],
 "x": "13ª giornata. Tutta la SuperLega è su VBTV. Orario e partite in chiaro (Rai Sport) o su DAZN vengono comunicati qualche settimana prima."
-},
-{
-"s": "Calcio",
-"c": "LaLiga",
-"n": "Racing Santander–Athletic Bilbao",
-"o": [
-"liga_dazn"
-],
-"d": "2027-01-03",
-"t": "",
-"w": "2-3 gennaio",
-"x": "18ª giornata: giorno e orario vengono fissati qualche settimana prima. Tutta LaLiga è su DAZN (anche con il piano DAZN Goal)."
-},
-{
-"s": "Calcio",
-"c": "LaLiga",
-"n": "Rayo Vallecano–Atletico Madrid",
-"o": [
-"liga_dazn"
-],
-"d": "2027-01-03",
-"t": "",
-"w": "2-3 gennaio",
-"x": "18ª giornata: giorno e orario vengono fissati qualche settimana prima. Tutta LaLiga è su DAZN (anche con il piano DAZN Goal)."
-},
-{
-"s": "Calcio",
-"c": "LaLiga",
-"n": "Real Madrid–Getafe",
-"o": [
-"liga_dazn"
-],
-"d": "2027-01-03",
-"t": "",
-"w": "2-3 gennaio",
-"x": "18ª giornata: giorno e orario vengono fissati qualche settimana prima. Tutta LaLiga è su DAZN (anche con il piano DAZN Goal)."
-},
-{
-"s": "Calcio",
-"c": "LaLiga",
-"n": "Real Sociedad–Osasuna",
-"o": [
-"liga_dazn"
-],
-"d": "2027-01-03",
-"t": "",
-"w": "2-3 gennaio",
-"x": "18ª giornata: giorno e orario vengono fissati qualche settimana prima. Tutta LaLiga è su DAZN (anche con il piano DAZN Goal)."
-},
-{
-"s": "Calcio",
-"c": "Ligue 1",
-"n": "Tolosa–Angers",
-"o": [
-"ligue1plus"
-],
-"d": "2027-01-03",
-"t": "",
-"w": "2-3 gennaio",
-"x": "15ª giornata: giorno e orario vengono fissati qualche settimana prima. In Italia la Ligue 1 si vede su Ligue 1+, la piattaforma della lega francese."
 },
 {
 "d": "2027-01-03",
@@ -921,26 +915,13 @@
 },
 {
 "s": "Calcio",
-"c": "Ligue 1",
-"n": "Troyes–Rennes",
-"o": [
-"ligue1plus"
-],
-"d": "2027-01-03",
-"t": "",
-"w": "2-3 gennaio",
-"x": "15ª giornata: giorno e orario vengono fissati qualche settimana prima. In Italia la Ligue 1 si vede su Ligue 1+, la piattaforma della lega francese."
-},
-{
-"s": "Calcio",
 "c": "LaLiga",
-"n": "Villarreal–Siviglia",
+"n": "Betis–Alaves",
 "o": [
 "liga_dazn"
 ],
-"d": "2027-01-03",
-"t": "",
-"w": "2-3 gennaio",
+"d": "2027-01-04",
+"t": "21:00",
 "x": "18ª giornata: giorno e orario vengono fissati qualche settimana prima. Tutta LaLiga è su DAZN (anche con il piano DAZN Goal)."
 },
 {
