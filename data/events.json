@@ -165,6 +165,17 @@
 "x": "Tutta la Premier League è su Sky Sport e NOW."
 },
 {
+"d": "2026-12-27",
+"t": "21:30",
+"s": "Basket",
+"c": "NBA",
+"n": "Houston Rockets–Oklahoma City Thunder",
+"o": [
+"prime"
+],
+"x": "Su Prime Video con telecronaca in italiano, incluso nell'abbonamento Prime. Tutte le partite NBA si vedono anche con NBA League Pass, abbonamento a parte."
+},
+{
 "d": "2026-12-28",
 "t": "13:30",
 "s": "Freccette",
@@ -191,6 +202,30 @@
 "DAZN"
 ],
 "x": "Ordine di gioco non ancora pubblicato. Gratis su DAZN anche senza abbonamento fino al 30 dicembre"
+},
+{
+"d": "2026-12-29",
+"t": "02:00",
+"s": "Basket",
+"c": "NBA",
+"n": "Boston Celtics–Cleveland Cavaliers",
+"o": [
+"sky_sport",
+"now_sport"
+],
+"x": "Nella notte tra lunedì 28 e martedì 29. Su Sky Sport Basket (canale 205) e in streaming su NOW, con commento originale. Tutte le partite NBA si vedono anche con NBA League Pass, abbonamento a parte."
+},
+{
+"d": "2026-12-29",
+"t": "04:30",
+"s": "Basket",
+"c": "NBA",
+"n": "Denver Nuggets–Minnesota Timberwolves",
+"o": [
+"sky_sport",
+"now_sport"
+],
+"x": "Nella notte tra lunedì 28 e martedì 29. Su Sky Sport Basket (canale 205) e in streaming su NOW, con commento originale. Repliche martedì 29 alle 11:30, 16:30 e 23:30 con commento in italiano. Tutte le partite NBA si vedono anche con NBA League Pass, abbonamento a parte."
 },
 {
 "d": "2026-12-29",
@@ -255,6 +290,30 @@
 "d": "2026-12-29",
 "t": "21:15",
 "x": "Tutta la Premier League è su Sky Sport e NOW."
+},
+{
+"d": "2026-12-30",
+"t": "02:00",
+"s": "Basket",
+"c": "NBA",
+"n": "Dallas Mavericks–Miami Heat",
+"o": [
+"sky_sport",
+"now_sport"
+],
+"x": "Nella notte tra martedì 29 e mercoledì 30. Su Sky Sport Basket (canale 205) e in streaming su NOW, con commento originale. Tutte le partite NBA si vedono anche con NBA League Pass, abbonamento a parte."
+},
+{
+"d": "2026-12-30",
+"t": "04:30",
+"s": "Basket",
+"c": "NBA",
+"n": "Los Angeles Lakers–Houston Rockets",
+"o": [
+"sky_sport",
+"now_sport"
+],
+"x": "Nella notte tra martedì 29 e mercoledì 30. Su Sky Sport Basket (canale 205) e in streaming su NOW, con commento originale. Repliche mercoledì 30 alle 11:30, 17:15 e 22:45. Tutte le partite NBA si vedono anche con NBA League Pass, abbonamento a parte."
 },
 {
 "d": "2026-12-30",
@@ -412,6 +471,18 @@
 "d": "2027-01-01",
 "t": "21:00",
 "x": "Tutta la Premier League è su Sky Sport e NOW."
+},
+{
+"d": "2027-01-02",
+"t": "02:30",
+"s": "Basket",
+"c": "NBA",
+"n": "Houston Rockets–Dallas Mavericks",
+"o": [
+"sky_sport",
+"now_sport"
+],
+"x": "Nella notte tra venerdì 1 e sabato 2. Su Sky Sport Basket (canale 205) e in streaming su NOW, con commento originale. Repliche sabato 2 gennaio alle 11:30, 16:30 e 21:00 con commento in italiano. Tutte le partite NBA si vedono anche con NBA League Pass, abbonamento a parte."
 },
 {
 "d": "2027-01-02",
@@ -846,6 +917,18 @@
 "dazn"
 ],
 "x": "Alexandra Palace, Londra"
+},
+{
+"d": "2027-01-03",
+"t": "23:00",
+"s": "Basket",
+"c": "NBA",
+"n": "Denver Nuggets–Detroit Pistons",
+"o": [
+"sky_sport",
+"now_sport"
+],
+"x": "Su Sky Sport Basket (canale 205) e in streaming su NOW, con commento in italiano. Tutte le partite NBA si vedono anche con NBA League Pass, abbonamento a parte."
 },
 {
 "d": "2027-01-03",
@@ -1365,6 +1448,17 @@
 "o": [
 "seriea_dazn"
 ]
+},
+{
+"d": "2027-01-10",
+"t": "21:00",
+"s": "Basket",
+"c": "NBA",
+"n": "Atlanta Hawks–San Antonio Spurs",
+"o": [
+"prime"
+],
+"x": "Su Prime Video con telecronaca in italiano, incluso nell'abbonamento Prime. Tutte le partite NBA si vedono anche con NBA League Pass, abbonamento a parte."
 },
 {
 "s": "Calcio",
@@ -1922,6 +2016,18 @@
 },
 {
 "d": "2027-01-14",
+"t": "20:00",
+"s": "Basket",
+"c": "NBA",
+"n": "San Antonio Spurs–New Orleans Pelicans",
+"o": [],
+"f": [
+"Prime Video"
+],
+"x": "NBA Paris Game all'Accor Arena di Parigi. Gratis su Prime Video anche senza abbonamento Prime: basta un account Amazon. Telecronaca in italiano, pre-partita dalle 19:45. Tutte le partite NBA si vedono anche con NBA League Pass, abbonamento a parte."
+},
+{
+"d": "2027-01-14",
 "t": "20:30",
 "s": "Basket",
 "c": "EuroLeague",
@@ -2061,6 +2167,18 @@
 ],
 "w": "weekend del 16 gennaio",
 "x": "21ª giornata, weekend del 16 gennaio: giorno e orario vengono decisi più avanti. Tutta la Serie B è su DAZN. Anche su LaB Channel, canale a pagamento dentro Prime Video."
+},
+{
+"d": "2027-01-17",
+"t": "16:30",
+"s": "Basket",
+"c": "NBA",
+"n": "San Antonio Spurs–New Orleans Pelicans",
+"o": [],
+"f": [
+"Prime Video"
+],
+"x": "NBA Manchester Game al Co-op Live di Manchester. Gratis su Prime Video anche senza abbonamento Prime: basta un account Amazon. Telecronaca in italiano, diretta dalle 16:15. Tutte le partite NBA si vedono anche con NBA League Pass, abbonamento a parte."
 },
 {
 "s": "Calcio",
@@ -2938,6 +3056,17 @@
 "x": "22ª giornata, weekend del 23 gennaio: giorno e orario vengono decisi più avanti. Tutta la Serie B è su DAZN. Anche su LaB Channel, canale a pagamento dentro Prime Video."
 },
 {
+"d": "2027-01-24",
+"t": "21:30",
+"s": "Basket",
+"c": "NBA",
+"n": "San Antonio Spurs–Portland Trail Blazers",
+"o": [
+"prime"
+],
+"x": "Su Prime Video con telecronaca in italiano, incluso nell'abbonamento Prime. Tutte le partite NBA si vedono anche con NBA League Pass, abbonamento a parte."
+},
+{
 "s": "Calcio",
 "c": "LaLiga",
 "n": "Alaves–Barcellona",
@@ -3703,6 +3832,17 @@
 "sky_sport",
 "now_sport"
 ]
+},
+{
+"d": "2027-01-30",
+"t": "18:30",
+"s": "Basket",
+"c": "NBA",
+"n": "Miami Heat–Philadelphia 76ers",
+"o": [
+"prime"
+],
+"x": "Su Prime Video con telecronaca in italiano, incluso nell'abbonamento Prime. Tutte le partite NBA si vedono anche con NBA League Pass, abbonamento a parte."
 },
 {
 "d": "2027-01-30",
@@ -7018,6 +7158,17 @@
 "x": "27ª giornata, weekend del 27 febbraio: giorno e orario vengono decisi più avanti. Tutta la Serie B è su DAZN. Anche su LaB Channel, canale a pagamento dentro Prime Video."
 },
 {
+"d": "2027-02-28",
+"t": "19:00",
+"s": "Basket",
+"c": "NBA",
+"n": "San Antonio Spurs–Denver Nuggets",
+"o": [
+"prime"
+],
+"x": "Su Prime Video con telecronaca in italiano, incluso nell'abbonamento Prime. Tutte le partite NBA si vedono anche con NBA League Pass, abbonamento a parte."
+},
+{
 "s": "Calcio",
 "c": "Premier League",
 "n": "Aston Villa–Chelsea",
@@ -8188,6 +8339,17 @@
 "x": "29ª giornata, weekend del 6 marzo: giorno e orario vengono decisi più avanti. Tutta la Serie B è su DAZN. Anche su LaB Channel, canale a pagamento dentro Prime Video."
 },
 {
+"d": "2027-03-07",
+"t": "19:00",
+"s": "Basket",
+"c": "NBA",
+"n": "Boston Celtics–Philadelphia 76ers",
+"o": [
+"prime"
+],
+"x": "Su Prime Video con telecronaca in italiano, incluso nell'abbonamento Prime. Tutte le partite NBA si vedono anche con NBA League Pass, abbonamento a parte."
+},
+{
 "s": "Calcio",
 "c": "LaLiga",
 "n": "Alaves–Athletic Bilbao",
@@ -8834,6 +8996,28 @@
 ],
 "w": "weekend del 13 marzo",
 "x": "30ª giornata, weekend del 13 marzo: giorno e orario vengono decisi più avanti. Tutta la Serie B è su DAZN. Anche su LaB Channel, canale a pagamento dentro Prime Video."
+},
+{
+"d": "2027-03-14",
+"t": "17:00",
+"s": "Basket",
+"c": "NBA",
+"n": "New York Knicks–Boston Celtics",
+"o": [
+"prime"
+],
+"x": "Su Prime Video con telecronaca in italiano, incluso nell'abbonamento Prime. Tutte le partite NBA si vedono anche con NBA League Pass, abbonamento a parte."
+},
+{
+"d": "2027-03-14",
+"t": "19:30",
+"s": "Basket",
+"c": "NBA",
+"n": "Oklahoma City Thunder–San Antonio Spurs",
+"o": [
+"prime"
+],
+"x": "Su Prime Video con telecronaca in italiano, incluso nell'abbonamento Prime. Tutte le partite NBA si vedono anche con NBA League Pass, abbonamento a parte."
 },
 {
 "s": "Calcio",
@@ -9489,6 +9673,17 @@
 "sky_sport",
 "now_sport"
 ]
+},
+{
+"d": "2027-03-20",
+"t": "18:00",
+"s": "Basket",
+"c": "NBA",
+"n": "New York Knicks–Washington Wizards",
+"o": [
+"prime"
+],
+"x": "Su Prime Video con telecronaca in italiano, incluso nell'abbonamento Prime. Tutte le partite NBA si vedono anche con NBA League Pass, abbonamento a parte."
 },
 {
 "d": "2027-03-20",
@@ -10269,6 +10464,17 @@
 ]
 },
 {
+"d": "2027-03-28",
+"t": "21:00",
+"s": "Basket",
+"c": "NBA",
+"n": "Houston Rockets–Los Angeles Lakers",
+"o": [
+"prime"
+],
+"x": "Su Prime Video con telecronaca in italiano, incluso nell'abbonamento Prime. Tutte le partite NBA si vedono anche con NBA League Pass, abbonamento a parte."
+},
+{
 "d": "2027-03-31",
 "t": "20:30",
 "s": "Basket",
@@ -10409,6 +10615,17 @@
 ],
 "w": "weekend del 3 aprile",
 "x": "32ª giornata, weekend del 3 aprile: giorno e orario vengono decisi più avanti. Tutta la Serie B è su DAZN. Anche su LaB Channel, canale a pagamento dentro Prime Video."
+},
+{
+"d": "2027-04-04",
+"t": "19:00",
+"s": "Basket",
+"c": "NBA",
+"n": "Philadelphia 76ers–Atlanta Hawks",
+"o": [
+"prime"
+],
+"x": "Su Prime Video con telecronaca in italiano, incluso nell'abbonamento Prime. Tutte le partite NBA si vedono anche con NBA League Pass, abbonamento a parte."
 },
 {
 "s": "Calcio",

@@ -204,6 +204,7 @@ COMPS = {
     "ATP Finals": ("atp-finals", "Le ATP Finals di Torino sono tutte su Sky e NOW. In chiaro le partite migliori, finale compresa, vanno su Mediaset."),
     "Coppa Davis": ("coppa-davis", "La Coppa Davis è in chiaro su SuperTennis. Le partite dell'Italia in semifinale e finale vanno anche sulla Rai."),
     "EuroLeague": ("eurolega", "L'EuroLeague di basket è su Sky e NOW."),
+    "NBA": ("nba", "L'NBA in Italia è su Sky Sport (canale Sky Sport Basket, 205) e in streaming su NOW. Una parte delle partite, molte in prima serata, è su Prime Video senza costi aggiuntivi per gli abbonati Prime. Tutte le partite si vedono anche con NBA League Pass, abbonamento a parte."),
     "Serie A basket": ("serie-a-basket", "Tutte le partite della Serie A di basket sono su LBA TV. Alcune partite per giornata si vedono anche su Sky e NOW."),
     "SuperLega": ("superlega-volley", "Tutta la SuperLega è su VBTV. Alcune partite per giornata vanno anche in chiaro su Rai Sport o su DAZN."),
     "Mondiale di freccette": ("mondiale-freccette", "Il Mondiale di freccette PDC è in esclusiva su DAZN, con commento in italiano. Fino al 30 dicembre tutte le sessioni sono gratis su DAZN anche senza abbonamento; quarti, semifinali e finale sono per gli abbonati."),

@@ -42,7 +42,7 @@ Crea l'immagine con gli eventi principali del giorno (serve la libreria Pillow).
 
 ## Cosa copriamo
 
-Serie A (con le partite anche su Sky/NOW), Serie B, Champions, Europa e Conference League delle italiane, Nazionale, Formula 1 e MotoGP (qualifiche, Sprint, gare), tennis (tornei principali e italiani, Coppa Davis), EuroLeague di Milano e Virtus, Serie A basket, SuperLega.
+Serie A (con le partite anche su Sky/NOW), Serie B, Champions, Europa e Conference League delle italiane, Nazionale, Formula 1 e MotoGP (qualifiche, Sprint, gare), tennis (tornei principali e italiani, Coppa Davis), EuroLeague di Milano e Virtus, Serie A basket, NBA, SuperLega.
 
 Se cambiano pacchetti, prezzi o codici, vanno aggiornati sia in `index.html` (PK, OFFERS, PLAT, MONTH) sia in `tools/common.py`.
 
@@ -57,3 +57,10 @@ Serie A e Serie B fino all'ultima giornata, Champions/Europa/Conference fino all
 ## Campionati esteri
 
 Premier League (`sky_sport`, `now_sport`), LaLiga (`liga_dazn`: DAZN Full o DAZN Goal; Clásico e derby di Madrid anche gratis su Mediaset), Bundesliga (`sky_sport`, `now_sport`), Ligue 1 (`ligue1plus`: piattaforma Ligue 1+). I calendari completi vengono da openfootball (https://github.com/openfootball/football.json, cartella 2026-27): le giornate senza orari ufficiali sono messe con `w` (weekend) e vanno completate man mano, come la Serie A. Ogni giorno controlla gli orari ufficiali dei prossimi 7 giorni anche per questi campionati (Premier e Liga in particolare, che spalmano le partite tra venerdì e lunedì).
+
+## NBA
+
+`c` = `"NBA"`, sport Basket, nome `"Squadra di casa–Squadra ospite"` con i nomi completi (es. `"Houston Rockets–Oklahoma City Thunder"`), ora italiana: le partite nella notte vanno al giorno in cui iniziano davvero (es. 02:00 di martedì) e la nota `x` dice "Nella notte tra lunedì e martedì". Mettiamo solo le partite trasmesse in Italia:
+- Sky: `["sky_sport","now_sport"]`. Sky pubblica ogni settimana l'elenco su https://sport.sky.it/nba/nba-2026-2027-partite-tv-streaming-sky-now: una volta a settimana aggiungi le partite della settimana successiva.
+- Prime Video: `["prime"]` (partite in prima serata italiana, annunciate a blocchi da Prime Video). Le partite gratis anche senza Prime vanno con `"o": []` e `"f": ["Prime Video"]`.
+- Nota fissa in `x`: "Tutte le partite NBA si vedono anche con NBA League Pass, abbonamento a parte."

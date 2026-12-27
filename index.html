@@ -309,11 +309,11 @@ const OFFERS={
 };
 const SERIEA=["Atalanta","Bologna","Cagliari","Como","Fiorentina","Frosinone","Genoa","Inter","Juventus","Lazio","Lecce","Milan","Monza","Napoli","Parma","Roma","Sassuolo","Torino","Udinese","Venezia"];
 const FAVG=[
-  {s:"Calcio",l:"Calcio · Serie A",i:SERIEA},{s:"Calcio",l:"Calcio · Nazionale",i:["Italia"]},
+  {s:"Calcio",l:"Calcio · Serie A",i:SERIEA},{s:"Calcio",l:"Calcio · Serie B",i:["Arezzo","Ascoli","Avellino","Benevento","Carrarese","Catanzaro","Cesena","Cremonese","Empoli","Hellas Verona","Juve Stabia","Mantova","Modena","Padova","Palermo","Pisa","Sampdoria","Sudtirol","Vicenza","Virtus Entella"]},{s:"Calcio",l:"Calcio · Nazionale",i:["Italia"]},
   {s:"Calcio",l:"Calcio · estero",i:["Real Madrid","Barcellona","Atletico Madrid","Bayern Monaco","Borussia Dortmund","Bayer Leverkusen","PSG","Marsiglia","Manchester City","Liverpool","Arsenal","Manchester United","Chelsea","Tottenham"]},
   {s:"Tennis",l:"Tennis",i:["Italia","Sinner","Cobolli","Musetti","Paolini","Alcaraz","Zverev","Shelton","Medvedev"]},
   {s:"Motori",l:"Formula 1 · scuderie e piloti",i:["Ferrari","Mercedes","Leclerc","Hamilton","Antonelli"]},{s:"Motori",l:"MotoGP · moto e piloti",i:["Ducati","Aprilia","Bagnaia","Marquez","Bezzecchi"]},
-  {s:"Basket",l:"Basket",i:["Olimpia Milano","Virtus Bologna"]},
+  {s:"Basket",l:"Basket · Italia",i:["Olimpia Milano","Virtus Bologna"]},{s:"Basket",l:"Basket · NBA",i:["Atlanta Hawks", "Boston Celtics", "Brooklyn Nets", "Charlotte Hornets", "Chicago Bulls", "Cleveland Cavaliers", "Dallas Mavericks", "Denver Nuggets", "Detroit Pistons", "Golden State Warriors", "Houston Rockets", "Indiana Pacers", "Los Angeles Clippers", "Los Angeles Lakers", "Memphis Grizzlies", "Miami Heat", "Milwaukee Bucks", "Minnesota Timberwolves", "New Orleans Pelicans", "New York Knicks", "Oklahoma City Thunder", "Orlando Magic", "Philadelphia 76ers", "Phoenix Suns", "Portland Trail Blazers", "Sacramento Kings", "San Antonio Spurs", "Toronto Raptors", "Utah Jazz", "Washington Wizards"]},
   {s:"Pallavolo",l:"Pallavolo · SuperLega",i:["Cisterna","Civitanova","Cuneo","Milano","Modena","Monza","Padova","Perugia","Piacenza","Pordenone","Trentino","Verona"]},
   {s:"Freccette",l:"Freccette",i:["Littler","Humphries","van Gerwen","Price","van Veen","Aspinall","Cross","Wright","Bunting","Rock","van Barneveld","Sherrock"]}
 ];
@@ -394,7 +394,7 @@ function rowHTML(e,showDate){
     ${pill}</button>`;
 }
 const OPENG={};
-const GORDER=["Nations League","Champions League","Serie A","Coppa Italia","Europa League","Conference League","Formula 1","MotoGP","ATP Finals","Coppa Davis","Premier League","LaLiga","Bundesliga","Ligue 1","Serie B","EuroLeague","Serie A basket","SuperLega","Mondiale di freccette"];
+const GORDER=["Nations League","Champions League","Serie A","Coppa Italia","Europa League","Conference League","Formula 1","MotoGP","ATP Finals","Coppa Davis","Premier League","LaLiga","Bundesliga","Ligue 1","Serie B","EuroLeague","NBA","Serie A basket","SuperLega","Mondiale di freccette"];
 const grpName=e=>e.c.split(" · ")[0];
 const gRank=g=>{const i=GORDER.indexOf(g);return i<0?99:i};
 const isOpen=(x,auto)=>x.g in OPENG?OPENG[x.g]:(auto||x.fav||x.live);

@@ -92,6 +92,13 @@
 "n": "Athletic Bilbao",
 "s": "Calcio"
 },
+"atlanta-hawks-basket": {
+"c": [
+"NBA"
+],
+"n": "Atlanta Hawks",
+"s": "Basket"
+},
 "atletico-madrid-calcio": {
 "c": [
 "LaLiga"
@@ -228,6 +235,13 @@
 "n": "Borussia Mönchengladbach",
 "s": "Calcio"
 },
+"boston-celtics-basket": {
+"c": [
+"NBA"
+],
+"n": "Boston Celtics",
+"s": "Basket"
+},
 "bournemouth-calcio": {
 "c": [
 "Premier League"
@@ -319,6 +333,13 @@
 "n": "Civitanova",
 "s": "Pallavolo"
 },
+"cleveland-cavaliers-basket": {
+"c": [
+"NBA"
+],
+"n": "Cleveland Cavaliers",
+"s": "Basket"
+},
 "club-brugge-calcio": {
 "c": [
 "Champions League"
@@ -371,12 +392,33 @@
 "n": "Cuneo",
 "s": "Pallavolo"
 },
+"dallas-mavericks-basket": {
+"c": [
+"NBA"
+],
+"n": "Dallas Mavericks",
+"s": "Basket"
+},
+"denver-nuggets-basket": {
+"c": [
+"NBA"
+],
+"n": "Denver Nuggets",
+"s": "Basket"
+},
 "deportivo-la-coruna-calcio": {
 "c": [
 "LaLiga"
 ],
 "n": "Deportivo La Coruña",
 "s": "Calcio"
+},
+"detroit-pistons-basket": {
+"c": [
+"NBA"
+],
+"n": "Detroit Pistons",
+"s": "Basket"
 },
 "dubai-basketball-basket": {
 "c": [
@@ -521,6 +563,13 @@
 "n": "Hoffenheim",
 "s": "Calcio"
 },
+"houston-rockets-basket": {
+"c": [
+"NBA"
+],
+"n": "Houston Rockets",
+"s": "Basket"
+},
 "hull-city-calcio": {
 "c": [
 "Premier League"
@@ -660,6 +709,13 @@
 "n": "Lorient",
 "s": "Calcio"
 },
+"los-angeles-lakers-basket": {
+"c": [
+"NBA"
+],
+"n": "Los Angeles Lakers",
+"s": "Basket"
+},
 "maccabi-tel-aviv-basket": {
 "c": [
 "EuroLeague"
@@ -717,6 +773,13 @@
 "n": "Maxima Roma",
 "s": "Basket"
 },
+"miami-heat-basket": {
+"c": [
+"NBA"
+],
+"n": "Miami Heat",
+"s": "Basket"
+},
 "milan-calcio": {
 "c": [
 "Serie A",
@@ -732,6 +795,13 @@
 ],
 "n": "Milano",
 "s": "Pallavolo"
+},
+"minnesota-timberwolves-basket": {
+"c": [
+"NBA"
+],
+"n": "Minnesota Timberwolves",
+"s": "Basket"
 },
 "mjallby-calcio": {
 "c": [
@@ -792,6 +862,20 @@
 "n": "Napoli",
 "s": "Calcio"
 },
+"new-orleans-pelicans-basket": {
+"c": [
+"NBA"
+],
+"n": "New Orleans Pelicans",
+"s": "Basket"
+},
+"new-york-knicks-basket": {
+"c": [
+"NBA"
+],
+"n": "New York Knicks",
+"s": "Basket"
+},
 "newcastle-calcio": {
 "c": [
 "Premier League"
@@ -812,6 +896,13 @@
 ],
 "n": "Nottingham Forest",
 "s": "Calcio"
+},
+"oklahoma-city-thunder-basket": {
+"c": [
+"NBA"
+],
+"n": "Oklahoma City Thunder",
+"s": "Basket"
 },
 "olimpia-milano-basket": {
 "c": [
@@ -920,6 +1011,13 @@
 "n": "Perugia",
 "s": "Pallavolo"
 },
+"philadelphia-76ers-basket": {
+"c": [
+"NBA"
+],
+"n": "Philadelphia 76ers",
+"s": "Basket"
+},
 "piacenza-volley": {
 "c": [
 "SuperLega"
@@ -940,6 +1038,13 @@
 ],
 "n": "Pordenone",
 "s": "Pallavolo"
+},
+"portland-trail-blazers-basket": {
+"c": [
+"NBA"
+],
+"n": "Portland Trail Blazers",
+"s": "Basket"
 },
 "psg-calcio": {
 "c": [
@@ -1035,6 +1140,13 @@
 ],
 "n": "Sampdoria",
 "s": "Calcio"
+},
+"san-antonio-spurs-basket": {
+"c": [
+"NBA"
+],
+"n": "San Antonio Spurs",
+"s": "Basket"
 },
 "sassuolo-calcio": {
 "c": [
@@ -1285,6 +1397,13 @@
 ],
 "n": "Virtus Entella",
 "s": "Calcio"
+},
+"washington-wizards-basket": {
+"c": [
+"NBA"
+],
+"n": "Washington Wizards",
+"s": "Basket"
 },
 "werder-brema-calcio": {
 "c": [
