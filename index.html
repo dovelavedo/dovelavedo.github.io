@@ -231,6 +231,12 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{ou
       <div class="toggles" id="sports"></div>
     </div>
     <div class="card">
+      <h3>Consiglia Dovelavedo</h3>
+      <p class="note">Conosci qualcuno che cerca sempre dove si vede la partita? Mandagli l'app: è gratis e non serve registrarsi. Il link è quello generale, senza le tue scelte.</p>
+      <div class="actions"><button class="btn small" type="button" id="shareapp">Condividi l'app</button><a class="btn ghost small" id="shareapp-wa" href="#" target="_blank" rel="noopener">Invia su WhatsApp</a></div>
+      <p class="note" id="shareapptxt" hidden></p>
+    </div>
+    <div class="card">
       <h3>Il tuo link personale</h3>
       <p class="note">Le scelte restano salvate su questo telefono. Per ritrovarle su un altro dispositivo o browser, apri questo link lì.</p>
       <div class="actions"><button class="btn small" type="button" id="mylink">Copia il link personale</button></div>
@@ -690,6 +696,15 @@ function b64d(t){t=t.replace(/-/g,"+").replace(/_/g,"/");return JSON.parse(decod
   if(DONATE_URL){$("donatecard").hidden=false;$("donatefoot").hidden=false;$("donatebtn").href=DONATE_URL;$("donatelink").href=DONATE_URL}
   if(GOATCOUNTER){const sc=document.createElement("script");sc.async=true;sc.src="https://gc.zgo.at/count.js";sc.dataset.goatcounter="https://"+GOATCOUNTER+".goatcounter.com/count";document.head.appendChild(sc)}
 })();
+const APPURL="https://dovelavedo.github.io/?utm_campaign=amici";
+const APPTXT="Dovelavedo: lo sport in TV di oggi e dove vederlo, con i tuoi abbonamenti. Gratis, senza registrazione.";
+$("shareapp-wa").href="https://wa.me/?text="+encodeURIComponent(APPTXT+" "+APPURL);
+$("shareapp").onclick=()=>{
+  const fb=()=>{const p=$("shareapptxt");p.hidden=false;p.textContent=APPURL;const r=document.createRange();r.selectNodeContents(p);const s=getSelection();s.removeAllRanges();s.addRange(r);toast("Link selezionato: copialo")};
+  const copy=()=>{try{navigator.clipboard.writeText(APPURL).then(()=>toast("Link dell'app copiato"),fb)}catch(err){fb()}};
+  if(navigator.share)navigator.share({title:"Dovelavedo",text:APPTXT,url:APPURL}).catch(err=>{if(err&&err.name!=="AbortError")copy()});
+  else copy();
+};
 $("mylink").onclick=()=>{
   const url=location.origin+location.pathname+"#p="+b64e({subs:st.subs,club:st.club,sports:st.sports,fav:st.fav});
   const fb=()=>{const p=$("mylinktxt");p.hidden=false;p.textContent=url;const r=document.createRange();r.selectNodeContents(p);const s=getSelection();s.removeAllRanges();s.addRange(r);toast("Link selezionato: copialo")};
