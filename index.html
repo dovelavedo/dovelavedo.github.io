@@ -290,7 +290,7 @@ const PLAT={
   "Eurosport":"https://www.eurosport.it","LBA TV":"https://www.legabasket.it","VBTV":"https://volleyballworld.tv",
   "Rai 1":"https://www.raiplay.it/dirette/rai1","Rai 2":"https://www.raiplay.it/dirette/rai2","Rai Sport":"https://www.raiplay.it/dirette/raisport","Rai":"https://www.raiplay.it/dirette","RaiPlay":"https://www.raiplay.it/dirette","Mediaset":"https://mediasetinfinity.mediaset.it/dirette",
   "TV8":"https://www.tv8.it/streaming","SuperTennis":"https://www.supertennis.tv","Canale 5":"https://www.mediasetinfinity.mediaset.it","Italia 1":"https://www.mediasetinfinity.mediaset.it",
-  "Ligue 1+":"https://ligue1.com/offres-ligue1plus"
+  "Ligue 1+":"https://ligue1.com/offres-ligue1plus","Netflix":"https://www.netflix.com/it/"
 };
 const PK=[
   {id:"daznfull",n:"DAZN Full, Family o Full Mobile",s:"DAZN",p:"DAZN",price:"da 46,99 €/mese o 379 € l'anno"},
@@ -303,7 +303,8 @@ const PK=[
   {id:"eurosport",n:"Eurosport",s:"Eurosport",p:"Eurosport",price:"tramite HBO Max, discovery+, DAZN o TIMVISION"},
   {id:"lbatv",n:"LBA TV",s:"LBA TV",p:"LBA TV",price:"99 € a stagione"},
   {id:"vbtv",n:"VBTV",s:"VBTV",p:"VBTV",price:"piattaforma di Volleyball World"},
-  {id:"ligue1plus",n:"Ligue 1+",s:"Ligue 1+",p:"Ligue 1+",price:"9,99 €/mese, la piattaforma della Ligue 1"}
+  {id:"ligue1plus",n:"Ligue 1+",s:"Ligue 1+",p:"Ligue 1+",price:"9,99 €/mese, la piattaforma della Ligue 1"},
+  {id:"netflix",n:"Netflix",s:"Netflix",p:"Netflix",price:"da 7,99 €/mese con pubblicità"}
 ];
 const PKS=Object.fromEntries(PK.map(k=>[k.id,k]));
 // Codici usati in data/events.json → piattaforma e pacchetti che la sbloccano
@@ -311,13 +312,13 @@ const OFFERS={
   seriea_dazn:{p:"DAZN",k:["daznfull","daznclub"]}, seriea_sky:{p:"Sky",k:["skycalcio"]}, seriea_now:{p:"NOW",k:["nowsport"]},
   dazn:{p:"DAZN",k:["daznfull"]}, sky_sport:{p:"Sky",k:["skysport"]}, now_sport:{p:"NOW",k:["nowsport"]},
   prime:{p:"Prime Video",k:["prime"]}, eurosport:{p:"Eurosport",k:["eurosport"]}, lbatv:{p:"LBA TV",k:["lbatv"]}, vbtv:{p:"VBTV",k:["vbtv"]},
-  liga_dazn:{p:"DAZN",k:["daznfull","dazngoal"]}, ligue1plus:{p:"Ligue 1+",k:["ligue1plus"]}
+  liga_dazn:{p:"DAZN",k:["daznfull","dazngoal"]}, ligue1plus:{p:"Ligue 1+",k:["ligue1plus"]}, netflix:{p:"Netflix",k:["netflix"]}
 };
 const SERIEA=["Atalanta","Bologna","Cagliari","Como","Fiorentina","Frosinone","Genoa","Inter","Juventus","Lazio","Lecce","Milan","Monza","Napoli","Parma","Roma","Sassuolo","Torino","Udinese","Venezia"];
 const FAVG=[
   {s:"Calcio",l:"Calcio · Serie A",i:SERIEA},{s:"Calcio",l:"Calcio · Serie B",i:["Arezzo","Ascoli","Avellino","Benevento","Carrarese","Catanzaro","Cesena","Cremonese","Empoli","Hellas Verona","Juve Stabia","Mantova","Modena","Padova","Palermo","Pisa","Sampdoria","Sudtirol","Vicenza","Virtus Entella"]},{s:"Calcio",l:"Calcio · Nazionale",i:["Italia"]},
   {s:"Calcio",l:"Calcio · estero",i:["Real Madrid","Barcellona","Atletico Madrid","Bayern Monaco","Borussia Dortmund","Bayer Leverkusen","PSG","Marsiglia","Manchester City","Liverpool","Arsenal","Manchester United","Chelsea","Tottenham"]},
-  {s:"Tennis",l:"Tennis",i:["Italia","Sinner","Cobolli","Musetti","Paolini","Alcaraz","Zverev","Shelton","Medvedev"]},
+  {s:"Tennis",l:"Tennis",i:["Italia","Sinner","Cobolli","Musetti","Paolini","Alcaraz","Zverev","Djokovic","Shelton","Medvedev","Sabalenka"]},
   {s:"Motori",l:"Formula 1 · scuderie e piloti",i:["Ferrari","Mercedes","Leclerc","Hamilton","Antonelli"]},{s:"Motori",l:"MotoGP · moto e piloti",i:["Ducati","Aprilia","Bagnaia","Marquez","Bezzecchi"]},
   {s:"Basket",l:"Basket · Italia",i:["Olimpia Milano","Virtus Bologna"]},{s:"Basket",l:"Basket · NBA",i:["Atlanta Hawks", "Boston Celtics", "Brooklyn Nets", "Charlotte Hornets", "Chicago Bulls", "Cleveland Cavaliers", "Dallas Mavericks", "Denver Nuggets", "Detroit Pistons", "Golden State Warriors", "Houston Rockets", "Indiana Pacers", "Los Angeles Clippers", "Los Angeles Lakers", "Memphis Grizzlies", "Miami Heat", "Milwaukee Bucks", "Minnesota Timberwolves", "New Orleans Pelicans", "New York Knicks", "Oklahoma City Thunder", "Orlando Magic", "Philadelphia 76ers", "Phoenix Suns", "Portland Trail Blazers", "Sacramento Kings", "San Antonio Spurs", "Toronto Raptors", "Utah Jazz", "Washington Wizards"]},
   {s:"Pallavolo",l:"Pallavolo · SuperLega",i:["Cisterna","Civitanova","Cuneo","Milano","Modena","Monza","Padova","Perugia","Piacenza","Pordenone","Trentino","Verona"]},
@@ -326,7 +327,7 @@ const FAVG=[
 const SPORTS=["Calcio","Tennis","Motori","Basket","Pallavolo","Freccette"];
 const CUPS={Inter:"CL",Roma:"CL",Napoli:"CL",Como:"CL",Juventus:"EL",Milan:"EL",Atalanta:"ECL"};
 // Costo mensile indicativo dei pacchetti, per il conto degli abbonamenti (LBA TV: 99 € a stagione divisi su 12 mesi)
-const MONTH={dazngoal:19.99,ligue1plus:9.99,daznfull:46.99,daznclub:29.99,skycalcio:14.90,skysport:24.99,nowsport:24.99,prime:4.99,lbatv:8.25,vbtv:0};
+const MONTH={dazngoal:19.99,ligue1plus:9.99,netflix:7.99,daznfull:46.99,daznclub:29.99,skycalcio:14.90,skysport:24.99,nowsport:24.99,prime:4.99,lbatv:8.25,vbtv:0};
 const DUR={Calcio:115,Pallavolo:150,Motori:120,Tennis:180,Basket:120,Freccette:240};
 const WD=["Dom","Lun","Mar","Mer","Gio","Ven","Sab"],WDL=["Domenica","Lunedì","Martedì","Mercoledì","Giovedì","Venerdì","Sabato"],MO=["gennaio","febbraio","marzo","aprile","maggio","giugno","luglio","agosto","settembre","ottobre","novembre","dicembre"];
 

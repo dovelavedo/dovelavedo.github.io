@@ -20,7 +20,7 @@ L'app legge tutto da `data/events.json`. Ogni evento ha questi campi:
 | `l` | link diretti alla partita per piattaforma (facoltativo) | `{"DAZN":"https://www.dazn.com/..."}` |
 | `chg` | cambio di programma (facoltativo) | `"Spostata dalle 15:00 alle 18:00"` |
 
-Codici delle piattaforme: `seriea_dazn` (Serie A su DAZN, incluso MyClubPass), `seriea_sky` (Sky Calcio), `seriea_now` (NOW Sport), `dazn`, `sky_sport`, `now_sport`, `prime`, `eurosport`, `lbatv`, `vbtv`.
+Codici delle piattaforme: `seriea_dazn` (Serie A su DAZN, incluso MyClubPass), `seriea_sky` (Sky Calcio), `seriea_now` (NOW Sport), `dazn`, `sky_sport`, `now_sport`, `prime`, `eurosport`, `lbatv`, `vbtv`, `netflix`.
 
 `chgd` (facoltativo) è la data in cui è stato segnato il cambio: dopo 3 giorni si tolgono `chg` e `chgd`.
 
@@ -42,7 +42,7 @@ Crea l'immagine con gli eventi principali del giorno (serve la libreria Pillow).
 
 ## Cosa copriamo
 
-Serie A (con le partite anche su Sky/NOW), Serie B, Champions, Europa e Conference League delle italiane, Nazionale, Formula 1 e MotoGP (qualifiche, Sprint, gare), tennis (tornei principali e italiani, Coppa Davis), EuroLeague di Milano e Virtus, Serie A basket, NBA, SuperLega.
+Serie A (con le partite anche su Sky/NOW), Serie B, Champions, Europa e Conference League delle italiane, Nazionale, Formula 1 e MotoGP (qualifiche, Sprint, gare), tennis (tornei principali e italiani, Coppa Davis, United Cup, Australian Open, grandi esibizioni come il Six Kings Slam su Netflix), EuroLeague di Milano e Virtus, Serie A basket, NBA, SuperLega.
 
 Se cambiano pacchetti, prezzi o codici, vanno aggiornati sia in `index.html` (PK, OFFERS, PLAT, MONTH) sia in `tools/common.py`.
 

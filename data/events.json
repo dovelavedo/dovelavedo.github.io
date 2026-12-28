@@ -17,6 +17,37 @@
 },
 {
 "d": "2026-12-28",
+"t": "17:30",
+"s": "Tennis",
+"c": "Six Kings Slam · semifinale",
+"n": "Alcaraz–Musetti",
+"o": [
+"netflix"
+],
+"who": [
+"Musetti",
+"Alcaraz",
+"Italia"
+],
+"x": "Esibizione a Riad. Solo in streaming su Netflix (compreso in ogni abbonamento), nessuna diretta TV."
+},
+{
+"d": "2026-12-28",
+"t": "19:00",
+"s": "Tennis",
+"c": "Six Kings Slam · semifinale",
+"n": "Djokovic–Zverev",
+"o": [
+"netflix"
+],
+"who": [
+"Djokovic",
+"Zverev"
+],
+"x": "Non prima delle 19:00. Esibizione a Riad. Solo in streaming su Netflix (compreso in ogni abbonamento), nessuna diretta TV."
+},
+{
+"d": "2026-12-28",
 "t": "20:00",
 "s": "Freccette",
 "c": "Mondiale di freccette · 3° turno",
@@ -154,6 +185,40 @@
 "DAZN"
 ],
 "x": "Ordine di gioco non ancora pubblicato. Gratis su DAZN anche senza abbonamento fino al 30 dicembre"
+},
+{
+"d": "2026-12-30",
+"t": "17:30",
+"s": "Tennis",
+"c": "Six Kings Slam · finale 3° posto",
+"n": "Finale per il 3° posto",
+"o": [
+"netflix"
+],
+"who": [
+"Musetti",
+"Alcaraz",
+"Djokovic",
+"Zverev"
+],
+"x": "Tra i due sconfitti delle semifinali (Musetti gioca comunque o questa o la finale). Esibizione a Riad. Solo in streaming su Netflix (compreso in ogni abbonamento), nessuna diretta TV."
+},
+{
+"d": "2026-12-30",
+"t": "19:00",
+"s": "Tennis",
+"c": "Six Kings Slam · finale",
+"n": "Finale",
+"o": [
+"netflix"
+],
+"who": [
+"Musetti",
+"Alcaraz",
+"Djokovic",
+"Zverev"
+],
+"x": "Non prima delle 19:00, tra i vincitori delle semifinali. Esibizione a Riad. Solo in streaming su Netflix (compreso in ogni abbonamento), nessuna diretta TV."
 },
 {
 "d": "2026-12-30",
@@ -309,6 +374,22 @@
 "now_sport"
 ],
 "x": "Nella notte tra venerdì 1 e sabato 2. Su Sky Sport Basket (canale 205) e in streaming su NOW, con commento originale. Repliche sabato 2 gennaio alle 11:30, 16:30 e 21:00 con commento in italiano. Tutte le partite NBA si vedono anche con NBA League Pass, abbonamento a parte."
+},
+{
+"d": "2027-01-02",
+"t": "03:00",
+"s": "Tennis",
+"c": "United Cup · gruppo C",
+"n": "Italia–Danimarca",
+"o": [],
+"f": [
+"SuperTennis"
+],
+"who": [
+"Italia",
+"Cobolli"
+],
+"x": "A Perth: Cocciaretto–Tauson, poi Cobolli–Rune ed eventuale doppio misto. Torneo a squadre miste, in diretta e in chiaro su SuperTennis (canale 64, 212 di Sky) e in streaming gratis sul sito di SuperTennis."
 },
 {
 "d": "2027-01-02",
@@ -568,6 +649,23 @@
 "d": "2027-01-02",
 "t": "21:00",
 "x": "15ª giornata: giorno e orario vengono fissati qualche settimana prima. In Italia la Ligue 1 si vede su Ligue 1+, la piattaforma della lega francese."
+},
+{
+"d": "2027-01-03",
+"t": "10:00",
+"s": "Tennis",
+"c": "United Cup · gruppo C",
+"n": "Canada–Italia",
+"o": [],
+"f": [
+"SuperTennis"
+],
+"who": [
+"Italia",
+"Cobolli",
+"Auger-Aliassime"
+],
+"x": "A Perth, non prima delle 10:00: Cocciaretto–Mboko, poi Cobolli–Auger-Aliassime ed eventuale doppio misto. Torneo a squadre miste, in diretta e in chiaro su SuperTennis (canale 64, 212 di Sky) e in streaming gratis sul sito di SuperTennis."
 },
 {
 "d": "2027-01-03",
@@ -929,6 +1027,22 @@
 },
 {
 "d": "2027-01-06",
+"t": "10:00",
+"s": "Tennis",
+"c": "United Cup · quarti",
+"n": "Vincente gruppo C–Vincente gruppo E",
+"o": [],
+"f": [
+"SuperTennis"
+],
+"who": [
+"Italia",
+"Cobolli"
+],
+"x": "A Perth. Ci va l'Italia se vince il gruppo C. Torneo a squadre miste, in diretta e in chiaro su SuperTennis (canale 64, 212 di Sky) e in streaming gratis sul sito di SuperTennis."
+},
+{
+"d": "2027-01-06",
 "t": "12:30",
 "s": "Calcio",
 "c": "Serie A",
@@ -1083,6 +1197,21 @@
 },
 {
 "d": "2027-01-09",
+"t": "00:30",
+"s": "Tennis",
+"c": "United Cup · semifinale",
+"n": "Prima semifinale",
+"o": [],
+"f": [
+"SuperTennis"
+],
+"who": [
+"Italia"
+],
+"x": "A Sydney, nella notte tra venerdì 8 e sabato 9. Se passa i quarti, l'Italia gioca qui. Torneo a squadre miste, in diretta e in chiaro su SuperTennis (canale 64, 212 di Sky) e in streaming gratis sul sito di SuperTennis."
+},
+{
+"d": "2027-01-09",
 "t": "15:00",
 "s": "Calcio",
 "c": "Serie B",
@@ -1200,6 +1329,21 @@
 "seriea_sky",
 "seriea_now"
 ]
+},
+{
+"d": "2027-01-10",
+"t": "07:30",
+"s": "Tennis",
+"c": "United Cup · finale",
+"n": "Finale",
+"o": [],
+"f": [
+"SuperTennis"
+],
+"who": [
+"Italia"
+],
+"x": "A Sydney. Torneo a squadre miste, in diretta e in chiaro su SuperTennis (canale 64, 212 di Sky) e in streaming gratis sul sito di SuperTennis."
 },
 {
 "d": "2027-01-10",
@@ -1588,6 +1732,45 @@
 "t": "",
 "w": "9-10 gennaio",
 "x": "15ª giornata: giorno e orario vengono fissati qualche settimana prima. Tutta la Bundesliga è su Sky Sport e NOW."
+},
+{
+"d": "2027-01-10",
+"t": "",
+"s": "Tennis",
+"c": "WTA 500 Brisbane · finale",
+"n": "Finale singolare femminile",
+"o": [],
+"f": [
+"SuperTennis"
+],
+"who": [
+"Sabalenka"
+],
+"x": "Il circuito WTA è in chiaro su SuperTennis. Orario da confermare (di solito la mattina presto in Italia)."
+},
+{
+"d": "2027-01-10",
+"t": "",
+"s": "Tennis",
+"c": "ATP 250 Brisbane · finale",
+"n": "Finale singolare maschile",
+"o": [
+"sky_sport",
+"now_sport"
+],
+"x": "Il circuito ATP è su Sky Sport Tennis e NOW. Orario da confermare (di solito la mattina presto in Italia)."
+},
+{
+"d": "2027-01-10",
+"t": "",
+"s": "Tennis",
+"c": "ATP 250 Hong Kong · finale",
+"n": "Finale singolare maschile",
+"o": [
+"sky_sport",
+"now_sport"
+],
+"x": "Il circuito ATP è su Sky Sport Tennis e NOW. Orario da confermare (di solito la mattina presto in Italia)."
 },
 {
 "d": "2027-01-11",
@@ -1993,6 +2176,61 @@
 ],
 "w": "weekend del 16 gennaio",
 "x": "21ª giornata, weekend del 16 gennaio: giorno e orario vengono decisi più avanti. Tutta la Serie B è su DAZN. Anche su LaB Channel, canale a pagamento dentro Prime Video."
+},
+{
+"d": "2027-01-16",
+"t": "",
+"s": "Tennis",
+"c": "ATP 250 Adelaide · finale",
+"n": "Finale singolare maschile",
+"o": [
+"sky_sport",
+"now_sport"
+],
+"x": "Il circuito ATP è su Sky Sport Tennis e NOW. Orario da confermare (di solito la mattina presto in Italia)."
+},
+{
+"d": "2027-01-16",
+"t": "",
+"s": "Tennis",
+"c": "ATP 250 Auckland · finale",
+"n": "Finale singolare maschile",
+"o": [
+"sky_sport",
+"now_sport"
+],
+"x": "Il circuito ATP è su Sky Sport Tennis e NOW. Orario da confermare (di solito la mattina presto in Italia)."
+},
+{
+"d": "2027-01-16",
+"t": "",
+"s": "Tennis",
+"c": "WTA 500 Adelaide · finale",
+"n": "Finale singolare femminile",
+"o": [],
+"f": [
+"SuperTennis"
+],
+"x": "Il circuito WTA è in chiaro su SuperTennis. Orario da confermare."
+},
+{
+"d": "2027-01-17",
+"t": "01:00",
+"s": "Tennis",
+"c": "Australian Open",
+"n": "Giornata 1 · 1° turno",
+"o": [
+"eurosport"
+],
+"who": [
+"Sinner",
+"Alcaraz",
+"Musetti",
+"Cobolli",
+"Paolini",
+"Italia"
+],
+"x": "A Melbourne si gioca dalla notte (ora italiana) fino alla tarda mattinata; la sessione serale inizia verso le 9:00. Tutto il torneo su HBO Max e discovery+; i match migliori su Eurosport 1 e 2, che si vedono anche con DAZN, Sky, NOW, TIMVISION e Prime Video Channels. Nessuna diretta in chiaro."
 },
 {
 "d": "2027-01-17",
@@ -2668,6 +2906,44 @@
 "x": "17ª giornata: giorno e orario vengono fissati qualche settimana prima. Tutta la Bundesliga è su Sky Sport e NOW."
 },
 {
+"d": "2027-01-18",
+"t": "01:00",
+"s": "Tennis",
+"c": "Australian Open",
+"n": "Giornata 2 · 1° turno",
+"o": [
+"eurosport"
+],
+"who": [
+"Sinner",
+"Alcaraz",
+"Musetti",
+"Cobolli",
+"Paolini",
+"Italia"
+],
+"x": "A Melbourne si gioca dalla notte (ora italiana) fino alla tarda mattinata; la sessione serale inizia verso le 9:00. Tutto il torneo su HBO Max e discovery+; i match migliori su Eurosport 1 e 2, che si vedono anche con DAZN, Sky, NOW, TIMVISION e Prime Video Channels. Nessuna diretta in chiaro."
+},
+{
+"d": "2027-01-19",
+"t": "01:00",
+"s": "Tennis",
+"c": "Australian Open",
+"n": "Giornata 3 · 1° turno",
+"o": [
+"eurosport"
+],
+"who": [
+"Sinner",
+"Alcaraz",
+"Musetti",
+"Cobolli",
+"Paolini",
+"Italia"
+],
+"x": "A Melbourne si gioca dalla notte (ora italiana) fino alla tarda mattinata; la sessione serale inizia verso le 9:00. Tutto il torneo su HBO Max e discovery+; i match migliori su Eurosport 1 e 2, che si vedono anche con DAZN, Sky, NOW, TIMVISION e Prime Video Channels. Nessuna diretta in chiaro."
+},
+{
 "d": "2027-01-19",
 "t": "21:00",
 "s": "Calcio",
@@ -2693,6 +2969,25 @@
 },
 {
 "d": "2027-01-20",
+"t": "01:00",
+"s": "Tennis",
+"c": "Australian Open",
+"n": "Giornata 4 · 2° turno",
+"o": [
+"eurosport"
+],
+"who": [
+"Sinner",
+"Alcaraz",
+"Musetti",
+"Cobolli",
+"Paolini",
+"Italia"
+],
+"x": "A Melbourne si gioca dalla notte (ora italiana) fino alla tarda mattinata; la sessione serale inizia verso le 9:00. Tutto il torneo su HBO Max e discovery+; i match migliori su Eurosport 1 e 2, che si vedono anche con DAZN, Sky, NOW, TIMVISION e Prime Video Channels. Nessuna diretta in chiaro."
+},
+{
+"d": "2027-01-20",
 "t": "18:45",
 "s": "Calcio",
 "c": "Champions League",
@@ -2714,6 +3009,25 @@
 "now_sport"
 ],
 "x": "Una partita per giornata è in esclusiva su Prime Video: se tocca a questa, non sarà su Sky né su NOW. Da confermare."
+},
+{
+"d": "2027-01-21",
+"t": "01:00",
+"s": "Tennis",
+"c": "Australian Open",
+"n": "Giornata 5 · 2° turno",
+"o": [
+"eurosport"
+],
+"who": [
+"Sinner",
+"Alcaraz",
+"Musetti",
+"Cobolli",
+"Paolini",
+"Italia"
+],
+"x": "A Melbourne si gioca dalla notte (ora italiana) fino alla tarda mattinata; la sessione serale inizia verso le 9:00. Tutto il torneo su HBO Max e discovery+; i match migliori su Eurosport 1 e 2, che si vedono anche con DAZN, Sky, NOW, TIMVISION e Prime Video Channels. Nessuna diretta in chiaro."
 },
 {
 "d": "2027-01-21",
@@ -2752,6 +3066,25 @@
 },
 {
 "d": "2027-01-22",
+"t": "01:00",
+"s": "Tennis",
+"c": "Australian Open",
+"n": "Giornata 6 · 3° turno",
+"o": [
+"eurosport"
+],
+"who": [
+"Sinner",
+"Alcaraz",
+"Musetti",
+"Cobolli",
+"Paolini",
+"Italia"
+],
+"x": "A Melbourne si gioca dalla notte (ora italiana) fino alla tarda mattinata; la sessione serale inizia verso le 9:00. Tutto il torneo su HBO Max e discovery+; i match migliori su Eurosport 1 e 2, che si vedono anche con DAZN, Sky, NOW, TIMVISION e Prime Video Channels. Nessuna diretta in chiaro."
+},
+{
+"d": "2027-01-22",
 "t": "20:00",
 "s": "Basket",
 "c": "EuroLeague",
@@ -2760,6 +3093,25 @@
 "sky_sport",
 "now_sport"
 ]
+},
+{
+"d": "2027-01-23",
+"t": "01:00",
+"s": "Tennis",
+"c": "Australian Open",
+"n": "Giornata 7 · 3° turno",
+"o": [
+"eurosport"
+],
+"who": [
+"Sinner",
+"Alcaraz",
+"Musetti",
+"Cobolli",
+"Paolini",
+"Italia"
+],
+"x": "A Melbourne si gioca dalla notte (ora italiana) fino alla tarda mattinata; la sessione serale inizia verso le 9:00. Tutto il torneo su HBO Max e discovery+; i match migliori su Eurosport 1 e 2, che si vedono anche con DAZN, Sky, NOW, TIMVISION e Prime Video Channels. Nessuna diretta in chiaro."
 },
 {
 "d": "2027-01-23",
@@ -2880,6 +3232,25 @@
 ],
 "w": "weekend del 23 gennaio",
 "x": "22ª giornata, weekend del 23 gennaio: giorno e orario vengono decisi più avanti. Tutta la Serie B è su DAZN. Anche su LaB Channel, canale a pagamento dentro Prime Video."
+},
+{
+"d": "2027-01-24",
+"t": "01:00",
+"s": "Tennis",
+"c": "Australian Open",
+"n": "Giornata 8 · Ottavi",
+"o": [
+"eurosport"
+],
+"who": [
+"Sinner",
+"Alcaraz",
+"Musetti",
+"Cobolli",
+"Paolini",
+"Italia"
+],
+"x": "A Melbourne si gioca dalla notte (ora italiana) fino alla tarda mattinata; la sessione serale inizia verso le 9:00. Tutto il torneo su HBO Max e discovery+; i match migliori su Eurosport 1 e 2, che si vedono anche con DAZN, Sky, NOW, TIMVISION e Prime Video Channels. Nessuna diretta in chiaro."
 },
 {
 "d": "2027-01-24",
@@ -3554,6 +3925,44 @@
 "x": "18ª giornata: giorno e orario vengono fissati qualche settimana prima. Tutta la Bundesliga è su Sky Sport e NOW."
 },
 {
+"d": "2027-01-25",
+"t": "01:00",
+"s": "Tennis",
+"c": "Australian Open",
+"n": "Giornata 9 · Ottavi",
+"o": [
+"eurosport"
+],
+"who": [
+"Sinner",
+"Alcaraz",
+"Musetti",
+"Cobolli",
+"Paolini",
+"Italia"
+],
+"x": "A Melbourne si gioca dalla notte (ora italiana) fino alla tarda mattinata; la sessione serale inizia verso le 9:00. Tutto il torneo su HBO Max e discovery+; i match migliori su Eurosport 1 e 2, che si vedono anche con DAZN, Sky, NOW, TIMVISION e Prime Video Channels. Nessuna diretta in chiaro."
+},
+{
+"d": "2027-01-26",
+"t": "01:00",
+"s": "Tennis",
+"c": "Australian Open",
+"n": "Giornata 10 · Quarti",
+"o": [
+"eurosport"
+],
+"who": [
+"Sinner",
+"Alcaraz",
+"Musetti",
+"Cobolli",
+"Paolini",
+"Italia"
+],
+"x": "A Melbourne si gioca dalla notte (ora italiana) fino alla tarda mattinata; la sessione serale inizia verso le 9:00. Tutto il torneo su HBO Max e discovery+; i match migliori su Eurosport 1 e 2, che si vedono anche con DAZN, Sky, NOW, TIMVISION e Prime Video Channels. Nessuna diretta in chiaro."
+},
+{
 "d": "2027-01-26",
 "t": "21:00",
 "s": "Calcio",
@@ -3564,6 +3973,25 @@
 "Mediaset"
 ],
 "x": "La Coppa Italia è in chiaro su Mediaset (Canale 5 o Italia 1) e in streaming gratis su Mediaset Infinity."
+},
+{
+"d": "2027-01-27",
+"t": "01:00",
+"s": "Tennis",
+"c": "Australian Open",
+"n": "Giornata 11 · Quarti",
+"o": [
+"eurosport"
+],
+"who": [
+"Sinner",
+"Alcaraz",
+"Musetti",
+"Cobolli",
+"Paolini",
+"Italia"
+],
+"x": "A Melbourne si gioca dalla notte (ora italiana) fino alla tarda mattinata; la sessione serale inizia verso le 9:00. Tutto il torneo su HBO Max e discovery+; i match migliori su Eurosport 1 e 2, che si vedono anche con DAZN, Sky, NOW, TIMVISION e Prime Video Channels. Nessuna diretta in chiaro."
 },
 {
 "d": "2027-01-27",
@@ -3615,6 +4043,25 @@
 },
 {
 "d": "2027-01-28",
+"t": "01:00",
+"s": "Tennis",
+"c": "Australian Open",
+"n": "Giornata 12 · Semifinali femminili",
+"o": [
+"eurosport"
+],
+"who": [
+"Sinner",
+"Alcaraz",
+"Musetti",
+"Cobolli",
+"Paolini",
+"Italia"
+],
+"x": "A Melbourne si gioca dalla notte (ora italiana) fino alla tarda mattinata; la sessione serale inizia verso le 9:00. Tutto il torneo su HBO Max e discovery+; i match migliori su Eurosport 1 e 2, che si vedono anche con DAZN, Sky, NOW, TIMVISION e Prime Video Channels. Nessuna diretta in chiaro."
+},
+{
+"d": "2027-01-28",
 "t": "20:30",
 "s": "Basket",
 "c": "EuroLeague",
@@ -3650,6 +4097,25 @@
 },
 {
 "d": "2027-01-29",
+"t": "01:00",
+"s": "Tennis",
+"c": "Australian Open",
+"n": "Giornata 13 · Semifinali maschili",
+"o": [
+"eurosport"
+],
+"who": [
+"Sinner",
+"Alcaraz",
+"Musetti",
+"Cobolli",
+"Paolini",
+"Italia"
+],
+"x": "A Melbourne si gioca dalla notte (ora italiana) fino alla tarda mattinata; la sessione serale inizia verso le 9:00. Tutto il torneo su HBO Max e discovery+; i match migliori su Eurosport 1 e 2, che si vedono anche con DAZN, Sky, NOW, TIMVISION e Prime Video Channels. Nessuna diretta in chiaro."
+},
+{
+"d": "2027-01-29",
 "t": "20:30",
 "s": "Basket",
 "c": "EuroLeague",
@@ -3658,6 +4124,20 @@
 "sky_sport",
 "now_sport"
 ]
+},
+{
+"d": "2027-01-30",
+"t": "09:30",
+"s": "Tennis",
+"c": "Australian Open · finale femminile",
+"n": "Finale femminile",
+"o": [
+"eurosport"
+],
+"who": [
+"Italia"
+],
+"x": "A Melbourne, alle 19:30 locali (orario indicativo). Tutto il torneo su HBO Max e discovery+; i match migliori su Eurosport 1 e 2, che si vedono anche con DAZN, Sky, NOW, TIMVISION e Prime Video Channels. Nessuna diretta in chiaro."
 },
 {
 "d": "2027-01-30",
@@ -3789,6 +4269,22 @@
 ],
 "w": "weekend del 30 gennaio",
 "x": "23ª giornata, weekend del 30 gennaio: giorno e orario vengono decisi più avanti. Tutta la Serie B è su DAZN. Anche su LaB Channel, canale a pagamento dentro Prime Video."
+},
+{
+"d": "2027-01-31",
+"t": "09:30",
+"s": "Tennis",
+"c": "Australian Open · finale maschile",
+"n": "Finale maschile",
+"o": [
+"eurosport"
+],
+"who": [
+"Sinner",
+"Alcaraz",
+"Italia"
+],
+"x": "A Melbourne, alle 19:30 locali (orario indicativo). Tutto il torneo su HBO Max e discovery+; i match migliori su Eurosport 1 e 2, che si vedono anche con DAZN, Sky, NOW, TIMVISION e Prime Video Channels. Nessuna diretta in chiaro."
 },
 {
 "s": "Calcio",
