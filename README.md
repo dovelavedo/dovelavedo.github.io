@@ -10,7 +10,7 @@ L'app legge tutto da `data/events.json`. Ogni evento ha questi campi:
 | --- | --- | --- |
 | `d` | data (AAAA-MM-GG) | `"2026-11-08"` |
 | `t` | ora italiana, vuota se non confermata | `"18:00"` |
-| `s` | sport: Calcio, Tennis, Motori, Basket, Pallavolo, Freccette | `"Calcio"` |
+| `s` | sport: Calcio, Tennis, Motori, Basket, Pallavolo, Rugby, Football americano, Freccette | `"Calcio"` |
 | `c` | competizione | `"Serie A"` |
 | `n` | evento, squadre separate da "–" | `"Inter–Como"` |
 | `o` | piattaforme a pagamento (codici sotto) | `["seriea_dazn","seriea_sky","seriea_now"]` |
@@ -42,7 +42,7 @@ Crea l'immagine con gli eventi principali del giorno (serve la libreria Pillow).
 
 ## Cosa copriamo
 
-Serie A (con le partite anche su Sky/NOW), Serie B, Premier League, LaLiga, Bundesliga, Ligue 1, Liga Portugal, Champions, Europa e Conference League delle italiane, Nazionale, Formula 1 e MotoGP (qualifiche, Sprint, gare), tennis (tornei principali e italiani, Coppa Davis, United Cup, Australian Open, grandi esibizioni come il Six Kings Slam su Netflix), EuroLeague di Milano e Virtus, Serie A basket, NBA, SuperLega.
+Serie A (con le partite anche su Sky/NOW), Serie B, Serie C (tre gironi, Sky e NOW; orari ufficiali a blocchi di giornate dalla Lega Pro, `w` finché non escono), Premier League, LaLiga, Bundesliga, Ligue 1, Liga Portugal, Champions, Europa e Conference League delle italiane, Nazionale, Formula 1 e MotoGP (qualifiche, Sprint, gare), tennis (tornei principali e italiani, Coppa Davis, United Cup, Australian Open, grandi esibizioni come il Six Kings Slam su Netflix), EuroLeague di Milano e Virtus, Serie A basket, NBA, SuperLega, rugby (Sei Nazioni, Benetton e Zebre in URC: Sky e NOW) e NFL (DAZN, voci per giornata/turno di playoff e Super Bowl).
 
 Se cambiano pacchetti, prezzi o codici, vanno aggiornati sia in `index.html` (PK, OFFERS, PLAT, MONTH) sia in `tools/common.py`.
 

@@ -166,7 +166,7 @@ def page(e, upd, others):
 
 def index(evs, upd):
     title = "Dove vedere lo sport in TV: tutte le partite dei prossimi giorni"
-    desc = "Calcio, tennis, Formula 1, MotoGP, basket e pallavolo: orari e canali di tutti gli eventi in programma, piattaforma per piattaforma."
+    desc = "Calcio, tennis, Formula 1, MotoGP, basket, pallavolo, rugby e NFL: orari e canali di tutti gli eventi in programma, piattaforma per piattaforma."
     h = HEAD.format(title=esc(title), desc=esc(desc), canon=f"{SITE}/dove-vedere/", site=SITE, css=CSS, extra="")
     h += '<p class="kicker">Tutti gli eventi in programma</p>\n<h1>Dove vedere lo sport in TV</h1>\n'
     h += f'<p class="note">Aggiornato il {dlabel(upd, True)}. Tocca un evento per vedere canali e abbonamenti.</p>\n'
@@ -199,6 +199,10 @@ COMPS = {
     "Bundesliga": ("bundesliga", "Tutta la Bundesliga è su Sky Sport e in streaming su NOW, in esclusiva fino al 2029. Nessuna partita in chiaro."),
     "Ligue 1": ("ligue-1", "In Italia la Ligue 1 non è su Sky né su DAZN: tutte le partite sono su Ligue 1+, la piattaforma della lega francese, con abbonamento a parte."),
     "Liga Portugal": ("liga-portugal", "In Italia la Liga Portugal è in esclusiva su DAZN fino al 2028, con le partite più importanti di ogni giornata (non tutte). Serve un piano DAZN Goal, Full o Family."),
+    "Serie C": ("serie-c", "Tutta la Serie C (tre gironi, 60 squadre) è su Sky Sport e in streaming su NOW. Una partita a settimana va anche in chiaro su Rai 2."),
+    "Sei Nazioni": ("sei-nazioni-rugby", "Il Sei Nazioni di rugby è su Sky Sport e in streaming su NOW (nel 2026 in esclusiva; diritti 2027 da confermare)."),
+    "United Rugby Championship": ("urc-rugby", "Benetton e Zebre nello United Rugby Championship si vedono su Sky Sport e in streaming su NOW."),
+    "NFL": ("nfl", "La NFL in Italia è su DAZN: tutte le partite con NFL Game Pass (a parte), alcune partite a settimana, i playoff e il Super Bowl anche con i piani DAZN Full e Family."),
     "Nations League": ("nations-league", "Le partite dell'Italia sono in chiaro su Rai 1 e in streaming gratuito su RaiPlay."),
     "Formula 1": ("formula-1", "Tutta la Formula 1 è in diretta su Sky e NOW. TV8 trasmette in chiaro le gare in differita e alcuni Gran Premi in diretta."),
     "MotoGP": ("motogp", "Tutta la MotoGP è in diretta su Sky e NOW. TV8 trasmette in chiaro alcune gare in diretta e le altre in differita."),
@@ -213,7 +217,7 @@ COMPS = {
     "SuperLega": ("superlega-volley", "Tutta la SuperLega è su VBTV. Alcune partite per giornata vanno anche in chiaro su Rai Sport o su DAZN."),
     "Mondiale di freccette": ("mondiale-freccette", "Il Mondiale di freccette PDC è in esclusiva su DAZN, con commento in italiano. Fino al 30 dicembre tutte le sessioni sono gratis su DAZN anche senza abbonamento; quarti, semifinali e finale sono per gli abbonati."),
 }
-TEAMSPORTS = {"Calcio": "calcio", "Basket": "basket", "Pallavolo": "volley"}
+TEAMSPORTS = {"Calcio": "calcio", "Basket": "basket", "Pallavolo": "volley", "Rugby": "rugby"}
 
 
 def comp_key(c):
@@ -296,7 +300,7 @@ def fixed_pages(evs, upd):
         intro = [f"Qui trovi le prossime partite di {r['n']} con orario, canale e abbonamento che serve."]
         intro += [COMPS[c][1] for c in r["c"] if c in COMPS]
         links = [(f"{c}: dove vederla", COMPS[c][0] + ".html") for c in r["c"] if c in COMPS]
-        sport = {"Calcio": "calcio", "Basket": "basket", "Pallavolo": "pallavolo"}[r["s"]]
+        sport = {"Calcio": "calcio", "Basket": "basket", "Pallavolo": "pallavolo", "Rugby": "rugby"}[r["s"]]
         page_ = fixed_page(ts + ".html", f"Dove vedere {r['n']} in TV e streaming: prossime partite e canali",
                            f"Le prossime partite di {r['n']} ({sport}): orari, canali TV e streaming, e quale abbonamento serve.",
                            f"Guida TV · {sport}", f"Dove vedere {r['n']}: prossime partite in TV e streaming", intro, te, links, upd)

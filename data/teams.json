@@ -20,6 +20,27 @@
 "n": "Alaves",
 "s": "Calcio"
 },
+"albinoleffe-calcio": {
+"c": [
+"Serie C"
+],
+"n": "Albinoleffe",
+"s": "Calcio"
+},
+"alcione-milano-calcio": {
+"c": [
+"Serie C"
+],
+"n": "Alcione Milano",
+"s": "Calcio"
+},
+"altamura-calcio": {
+"c": [
+"Serie C"
+],
+"n": "Altamura",
+"s": "Calcio"
+},
 "alverca-calcio": {
 "c": [
 "Liga Portugal"
@@ -76,6 +97,13 @@
 "n": "Arsenal",
 "s": "Calcio"
 },
+"arzignano-valchiampo-calcio": {
+"c": [
+"Serie C"
+],
+"n": "Arzignano Valchiampo",
+"s": "Calcio"
+},
 "ascoli-calcio": {
 "c": [
 "Serie B"
@@ -106,6 +134,13 @@
 "n": "Atalanta",
 "s": "Calcio"
 },
+"atalanta-u23-calcio": {
+"c": [
+"Serie C"
+],
+"n": "Atalanta U23",
+"s": "Calcio"
+},
 "athletic-bilbao-calcio": {
 "c": [
 "LaLiga"
@@ -125,6 +160,13 @@
 "LaLiga"
 ],
 "n": "Atletico Madrid",
+"s": "Calcio"
+},
+"audace-cerignola-calcio": {
+"c": [
+"Serie C"
+],
+"n": "Audace Cerignola",
 "s": "Calcio"
 },
 "augsburg-calcio": {
@@ -161,6 +203,20 @@
 "LaLiga"
 ],
 "n": "Barcellona",
+"s": "Calcio"
+},
+"bari-calcio": {
+"c": [
+"Serie C"
+],
+"n": "Bari",
+"s": "Calcio"
+},
+"barletta-calcio": {
+"c": [
+"Serie C"
+],
+"n": "Barletta",
 "s": "Calcio"
 },
 "baskonia-basket": {
@@ -204,6 +260,13 @@
 ],
 "n": "Belgio",
 "s": "Calcio"
+},
+"benetton-rugby": {
+"c": [
+"United Rugby Championship"
+],
+"n": "Benetton",
+"s": "Rugby"
 },
 "benevento-calcio": {
 "c": [
@@ -305,11 +368,25 @@
 "n": "Brighton",
 "s": "Calcio"
 },
+"bulls-rugby": {
+"c": [
+"United Rugby Championship"
+],
+"n": "Bulls",
+"s": "Rugby"
+},
 "cagliari-calcio": {
 "c": [
 "Serie A"
 ],
 "n": "Cagliari",
+"s": "Calcio"
+},
+"campobasso-calcio": {
+"c": [
+"Serie C"
+],
+"n": "Campobasso",
 "s": "Calcio"
 },
 "cantu-basket": {
@@ -318,6 +395,13 @@
 ],
 "n": "Cantù",
 "s": "Basket"
+},
+"carpi-calcio": {
+"c": [
+"Serie C"
+],
+"n": "Carpi",
+"s": "Calcio"
 },
 "carrarese-calcio": {
 "c": [
@@ -333,11 +417,39 @@
 "n": "Casa Pia",
 "s": "Calcio"
 },
+"casarano-calcio": {
+"c": [
+"Serie C"
+],
+"n": "Casarano",
+"s": "Calcio"
+},
+"casertana-calcio": {
+"c": [
+"Serie C"
+],
+"n": "Casertana",
+"s": "Calcio"
+},
+"catania-calcio": {
+"c": [
+"Serie C"
+],
+"n": "Catania",
+"s": "Calcio"
+},
 "catanzaro-calcio": {
 "c": [
 "Serie B"
 ],
 "n": "Catanzaro",
+"s": "Calcio"
+},
+"cavese-calcio": {
+"c": [
+"Serie C"
+],
+"n": "Cavese",
 "s": "Calcio"
 },
 "celta-vigo-calcio": {
@@ -367,6 +479,13 @@
 ],
 "n": "Cisterna",
 "s": "Pallavolo"
+},
+"cittadella-calcio": {
+"c": [
+"Serie C"
+],
+"n": "Cittadella",
+"s": "Calcio"
 },
 "civitanova-volley": {
 "c": [
@@ -405,6 +524,13 @@
 "n": "Como",
 "s": "Calcio"
 },
+"cosenza-calcio": {
+"c": [
+"Serie C"
+],
+"n": "Cosenza",
+"s": "Calcio"
+},
 "coventry-calcio": {
 "c": [
 "Premier League"
@@ -418,6 +544,13 @@
 "Coppa Italia"
 ],
 "n": "Cremonese",
+"s": "Calcio"
+},
+"crotone-calcio": {
+"c": [
+"Serie C"
+],
+"n": "Crotone",
 "s": "Calcio"
 },
 "crystal-palace-calcio": {
@@ -455,6 +588,13 @@
 "n": "Deportivo La Coruña",
 "s": "Calcio"
 },
+"desenzano-calcio": {
+"c": [
+"Serie C"
+],
+"n": "Desenzano",
+"s": "Calcio"
+},
 "detroit-pistons-basket": {
 "c": [
 "NBA"
@@ -462,12 +602,26 @@
 "n": "Detroit Pistons",
 "s": "Basket"
 },
+"dolomiti-bellunesi-calcio": {
+"c": [
+"Serie C"
+],
+"n": "Dolomiti Bellunesi",
+"s": "Calcio"
+},
 "dubai-basketball-basket": {
 "c": [
 "EuroLeague"
 ],
 "n": "Dubai Basketball",
 "s": "Basket"
+},
+"edinburgh-rugby": {
+"c": [
+"United Rugby Championship"
+],
+"n": "Edinburgh",
+"s": "Rugby"
 },
 "eintracht-francoforte-calcio": {
 "c": [
@@ -554,12 +708,40 @@
 "n": "Fiorentina",
 "s": "Calcio"
 },
+"foggia-calcio": {
+"c": [
+"Serie C"
+],
+"n": "Foggia",
+"s": "Calcio"
+},
+"folgore-caratese-calcio": {
+"c": [
+"Serie C"
+],
+"n": "Folgore Caratese",
+"s": "Calcio"
+},
+"forli-calcio": {
+"c": [
+"Serie C"
+],
+"n": "Forlì",
+"s": "Calcio"
+},
 "francia-calcio": {
 "c": [
 "Nations League"
 ],
 "n": "Francia",
 "s": "Calcio"
+},
+"francia-rugby": {
+"c": [
+"Sei Nazioni"
+],
+"n": "Francia",
+"s": "Rugby"
 },
 "friburgo-calcio": {
 "c": [
@@ -582,6 +764,13 @@
 "n": "Fulham",
 "s": "Calcio"
 },
+"galles-rugby": {
+"c": [
+"Sei Nazioni"
+],
+"n": "Galles",
+"s": "Rugby"
+},
 "genoa-calcio": {
 "c": [
 "Serie A",
@@ -597,11 +786,53 @@
 "n": "Getafe",
 "s": "Calcio"
 },
+"giana-erminio-calcio": {
+"c": [
+"Serie C"
+],
+"n": "Giana Erminio",
+"s": "Calcio"
+},
 "gil-vicente-calcio": {
 "c": [
 "Liga Portugal"
 ],
 "n": "Gil Vicente",
+"s": "Calcio"
+},
+"giugliano-calcio": {
+"c": [
+"Serie C"
+],
+"n": "Giugliano",
+"s": "Calcio"
+},
+"glasgow-warriors-rugby": {
+"c": [
+"United Rugby Championship"
+],
+"n": "Glasgow Warriors",
+"s": "Rugby"
+},
+"grosseto-calcio": {
+"c": [
+"Serie C"
+],
+"n": "Grosseto",
+"s": "Calcio"
+},
+"gubbio-calcio": {
+"c": [
+"Serie C"
+],
+"n": "Gubbio",
+"s": "Calcio"
+},
+"guidonia-montecelio-calcio": {
+"c": [
+"Serie C"
+],
+"n": "Guidonia Montecelio",
 "s": "Calcio"
 },
 "hapoel-beer-sheva-calcio": {
@@ -647,6 +878,13 @@
 "n": "Hull City",
 "s": "Calcio"
 },
+"inghilterra-rugby": {
+"c": [
+"Sei Nazioni"
+],
+"n": "Inghilterra",
+"s": "Rugby"
+},
 "inter-calcio": {
 "c": [
 "Serie A",
@@ -656,6 +894,13 @@
 "n": "Inter",
 "s": "Calcio"
 },
+"inter-u23-calcio": {
+"c": [
+"Serie C"
+],
+"n": "Inter U23",
+"s": "Calcio"
+},
 "ipswich-calcio": {
 "c": [
 "Premier League"
@@ -663,12 +908,26 @@
 "n": "Ipswich",
 "s": "Calcio"
 },
+"irlanda-rugby": {
+"c": [
+"Sei Nazioni"
+],
+"n": "Irlanda",
+"s": "Rugby"
+},
 "italia-calcio": {
 "c": [
 "Nations League"
 ],
 "n": "Italia",
 "s": "Calcio"
+},
+"italia-rugby": {
+"c": [
+"Sei Nazioni"
+],
+"n": "Italia",
+"s": "Rugby"
 },
 "juve-stabia-calcio": {
 "c": [
@@ -684,6 +943,20 @@
 "Coppa Italia"
 ],
 "n": "Juventus",
+"s": "Calcio"
+},
+"juventus-next-gen-calcio": {
+"c": [
+"Serie C"
+],
+"n": "Juventus Next Gen",
+"s": "Calcio"
+},
+"latina-calcio": {
+"c": [
+"Serie C"
+],
+"n": "Latina",
 "s": "Calcio"
 },
 "lazio-calcio": {
@@ -712,6 +985,13 @@
 "Serie A"
 ],
 "n": "Lecce",
+"s": "Calcio"
+},
+"lecco-calcio": {
+"c": [
+"Serie C"
+],
+"n": "Lecco",
 "s": "Calcio"
 },
 "leeds-calcio": {
@@ -757,6 +1037,13 @@
 "n": "Lione",
 "s": "Calcio"
 },
+"lions-rugby": {
+"c": [
+"United Rugby Championship"
+],
+"n": "Lions",
+"s": "Rugby"
+},
 "lipsia-calcio": {
 "c": [
 "Bundesliga"
@@ -772,6 +1059,13 @@
 "n": "Liverpool",
 "s": "Calcio"
 },
+"livorno-calcio": {
+"c": [
+"Serie C"
+],
+"n": "Livorno",
+"s": "Calcio"
+},
 "lorient-calcio": {
 "c": [
 "Ligue 1"
@@ -785,6 +1079,13 @@
 ],
 "n": "Los Angeles Lakers",
 "s": "Basket"
+},
+"lumezzane-calcio": {
+"c": [
+"Serie C"
+],
+"n": "Lumezzane",
+"s": "Calcio"
 },
 "maccabi-tel-aviv-basket": {
 "c": [
@@ -908,6 +1209,13 @@
 "n": "Monaco",
 "s": "Calcio"
 },
+"monopoli-calcio": {
+"c": [
+"Serie C"
+],
+"n": "Monopoli",
+"s": "Calcio"
+},
 "monza-calcio": {
 "c": [
 "Serie A",
@@ -988,6 +1296,13 @@
 "n": "Nottingham Forest",
 "s": "Calcio"
 },
+"novara-calcio": {
+"c": [
+"Serie C"
+],
+"n": "Novara",
+"s": "Calcio"
+},
 "oklahoma-city-thunder-basket": {
 "c": [
 "NBA"
@@ -1029,6 +1344,20 @@
 "LaLiga"
 ],
 "n": "Osasuna",
+"s": "Calcio"
+},
+"ospitaletto-calcio": {
+"c": [
+"Serie C"
+],
+"n": "Ospitaletto",
+"s": "Calcio"
+},
+"ostiamare-calcio": {
+"c": [
+"Serie C"
+],
+"n": "Ostiamare",
 "s": "Calcio"
 },
 "paderborn-calcio": {
@@ -1095,12 +1424,33 @@
 "n": "Partizan",
 "s": "Basket"
 },
+"pergolettese-calcio": {
+"c": [
+"Serie C"
+],
+"n": "Pergolettese",
+"s": "Calcio"
+},
+"perugia-calcio": {
+"c": [
+"Serie C"
+],
+"n": "Perugia",
+"s": "Calcio"
+},
 "perugia-volley": {
 "c": [
 "SuperLega"
 ],
 "n": "Perugia",
 "s": "Pallavolo"
+},
+"pescara-calcio": {
+"c": [
+"Serie C"
+],
+"n": "Pescara",
+"s": "Calcio"
 },
 "philadelphia-76ers-basket": {
 "c": [
@@ -1115,6 +1465,27 @@
 ],
 "n": "Piacenza",
 "s": "Pallavolo"
+},
+"pianese-calcio": {
+"c": [
+"Serie C"
+],
+"n": "Pianese",
+"s": "Calcio"
+},
+"picerno-calcio": {
+"c": [
+"Serie C"
+],
+"n": "Picerno",
+"s": "Calcio"
+},
+"pineto-calcio": {
+"c": [
+"Serie C"
+],
+"n": "Pineto",
+"s": "Calcio"
 },
 "pisa-calcio": {
 "c": [
@@ -1144,6 +1515,20 @@
 "n": "Porto",
 "s": "Calcio"
 },
+"potenza-calcio": {
+"c": [
+"Serie C"
+],
+"n": "Potenza",
+"s": "Calcio"
+},
+"pro-vercelli-calcio": {
+"c": [
+"Serie C"
+],
+"n": "Pro Vercelli",
+"s": "Calcio"
+},
 "psg-calcio": {
 "c": [
 "Champions League",
@@ -1157,6 +1542,13 @@
 "LaLiga"
 ],
 "n": "Racing Santander",
+"s": "Calcio"
+},
+"ravenna-calcio": {
+"c": [
+"Serie C"
+],
+"n": "Ravenna",
 "s": "Calcio"
 },
 "rayo-vallecano-calcio": {
@@ -1195,12 +1587,26 @@
 "n": "Real Sociedad",
 "s": "Calcio"
 },
+"reggiana-calcio": {
+"c": [
+"Serie C"
+],
+"n": "Reggiana",
+"s": "Calcio"
+},
 "reggio-emilia-basket": {
 "c": [
 "Serie A basket"
 ],
 "n": "Reggio Emilia",
 "s": "Basket"
+},
+"renate-calcio": {
+"c": [
+"Serie C"
+],
+"n": "Renate",
+"s": "Calcio"
 },
 "rennes-calcio": {
 "c": [
@@ -1239,6 +1645,20 @@
 "n": "Sabah",
 "s": "Calcio"
 },
+"salernitana-calcio": {
+"c": [
+"Serie C"
+],
+"n": "Salernitana",
+"s": "Calcio"
+},
+"sambenedettese-calcio": {
+"c": [
+"Serie C"
+],
+"n": "Sambenedettese",
+"s": "Calcio"
+},
 "sampdoria-calcio": {
 "c": [
 "Serie B"
@@ -1268,6 +1688,20 @@
 "n": "Sassuolo",
 "s": "Calcio"
 },
+"savoia-calcio": {
+"c": [
+"Serie C"
+],
+"n": "Savoia",
+"s": "Calcio"
+},
+"scafatese-calcio": {
+"c": [
+"Serie C"
+],
+"n": "Scafatese",
+"s": "Calcio"
+},
 "scafati-basket": {
 "c": [
 "Serie A basket"
@@ -1282,6 +1716,20 @@
 "n": "Schalke 04",
 "s": "Calcio"
 },
+"scozia-rugby": {
+"c": [
+"Sei Nazioni"
+],
+"n": "Scozia",
+"s": "Rugby"
+},
+"sharks-rugby": {
+"c": [
+"United Rugby Championship"
+],
+"n": "Sharks",
+"s": "Rugby"
+},
 "siviglia-calcio": {
 "c": [
 "LaLiga"
@@ -1294,6 +1742,20 @@
 "Champions League"
 ],
 "n": "Slovan Bratislava",
+"s": "Calcio"
+},
+"sorrento-calcio": {
+"c": [
+"Serie C"
+],
+"n": "Sorrento",
+"s": "Calcio"
+},
+"spezia-calcio": {
+"c": [
+"Serie C"
+],
+"n": "Spezia",
 "s": "Calcio"
 },
 "sporting-calcio": {
@@ -1324,6 +1786,13 @@
 ],
 "n": "Stoccarda",
 "s": "Calcio"
+},
+"stormers-rugby": {
+"c": [
+"United Rugby Championship"
+],
+"n": "Stormers",
+"s": "Rugby"
 },
 "strasburgo-calcio": {
 "c": [
@@ -1361,6 +1830,13 @@
 "n": "Torino",
 "s": "Calcio"
 },
+"torres-calcio": {
+"c": [
+"Serie C"
+],
+"n": "Torres",
+"s": "Calcio"
+},
 "tortona-basket": {
 "c": [
 "Serie A basket"
@@ -1389,12 +1865,26 @@
 "n": "Trento",
 "s": "Basket"
 },
+"trento-calcio": {
+"c": [
+"Serie C"
+],
+"n": "Trento",
+"s": "Calcio"
+},
 "treviso-basket": {
 "c": [
 "Serie A basket"
 ],
 "n": "Treviso",
 "s": "Basket"
+},
+"treviso-calcio": {
+"c": [
+"Serie C"
+],
+"n": "Treviso",
+"s": "Calcio"
 },
 "trieste-basket": {
 "c": [
@@ -1430,6 +1920,20 @@
 "Bundesliga"
 ],
 "n": "Union Berlino",
+"s": "Calcio"
+},
+"union-brescia-calcio": {
+"c": [
+"Serie C"
+],
+"n": "Union Brescia",
+"s": "Calcio"
+},
+"vado-calcio": {
+"c": [
+"Serie C"
+],
+"n": "Vado",
 "s": "Calcio"
 },
 "valencia-basket": {
@@ -1517,6 +2021,13 @@
 "n": "Virtus Entella",
 "s": "Calcio"
 },
+"vis-pesaro-calcio": {
+"c": [
+"Serie C"
+],
+"n": "Vis Pesaro",
+"s": "Calcio"
+},
 "vitoria-guimaraes-calcio": {
 "c": [
 "Liga Portugal"
@@ -1544,5 +2055,12 @@
 ],
 "n": "Zalgiris",
 "s": "Basket"
+},
+"zebre-rugby": {
+"c": [
+"United Rugby Championship"
+],
+"n": "Zebre",
+"s": "Rugby"
 }
 }

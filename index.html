@@ -60,6 +60,8 @@ header img{width:40px;height:40px;border-radius:10px;flex:0 0 auto}
 .day .dot{display:block;width:5px;height:5px;border-radius:50%;background:currentColor;margin:4px auto 0;opacity:.4}
 .day .dot.fav{background:var(--gold);opacity:1}
 .chips{display:flex;gap:6px;flex-wrap:wrap}
+.sportsel{display:flex;align-items:center;gap:8px;font-size:13.5px;font-weight:600;color:var(--muted)}
+.sportsel select{font:inherit;font-weight:600;color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:7px 34px 7px 12px;min-width:210px;appearance:none;-webkit-appearance:none;background-image:linear-gradient(45deg,transparent 50%,currentColor 50%),linear-gradient(135deg,currentColor 50%,transparent 50%);background-position:calc(100% - 17px) 50%,calc(100% - 12px) 50%;background-size:5px 5px;background-repeat:no-repeat;cursor:pointer}
 .chip{border:1px solid var(--line);background:transparent;color:var(--ink);border-radius:999px;padding:5px 12px;font:inherit;font-size:13.5px;font-weight:600;cursor:pointer}
 .chip[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .dayhead{display:flex;justify-content:space-between;align-items:baseline;gap:8px}
@@ -316,24 +318,27 @@ const OFFERS={
 };
 const SERIEA=["Atalanta","Bologna","Cagliari","Como","Fiorentina","Frosinone","Genoa","Inter","Juventus","Lazio","Lecce","Milan","Monza","Napoli","Parma","Roma","Sassuolo","Torino","Udinese","Venezia"];
 const FAVG=[
-  {s:"Calcio",l:"Calcio · Serie A",i:SERIEA},{s:"Calcio",l:"Calcio · Serie B",i:["Arezzo","Ascoli","Avellino","Benevento","Carrarese","Catanzaro","Cesena","Cremonese","Empoli","Hellas Verona","Juve Stabia","Mantova","Modena","Padova","Palermo","Pisa","Sampdoria","Sudtirol","Vicenza","Virtus Entella"]},{s:"Calcio",l:"Calcio · Nazionale",i:["Italia"]},
+  {s:"Calcio",l:"Calcio · Serie A",i:SERIEA},{s:"Calcio",l:"Calcio · Serie B",i:["Arezzo","Ascoli","Avellino","Benevento","Carrarese","Catanzaro","Cesena","Cremonese","Empoli","Hellas Verona","Juve Stabia","Mantova","Modena","Padova","Palermo","Pisa","Sampdoria","Sudtirol","Vicenza","Virtus Entella"]},{s:"Calcio",l:"Calcio · Serie C",i:["Albinoleffe", "Alcione Milano", "Altamura", "Arzignano Valchiampo", "Atalanta U23", "Audace Cerignola", "Bari", "Barletta", "Campobasso", "Carpi", "Casarano", "Casertana", "Catania", "Cavese", "Cittadella", "Cosenza", "Crotone", "Desenzano", "Dolomiti Bellunesi", "Foggia", "Folgore Caratese", "Forlì", "Giana Erminio", "Giugliano", "Grosseto", "Gubbio", "Guidonia Montecelio", "Inter U23", "Juventus Next Gen", "Latina", "Lecco", "Livorno", "Lumezzane", "Monopoli", "Novara", "Ospitaletto", "Ostiamare", "Pergolettese", "Perugia", "Pescara", "Pianese", "Picerno", "Pineto", "Potenza", "Pro Vercelli", "Ravenna", "Reggiana", "Renate", "Salernitana", "Sambenedettese", "Savoia", "Scafatese", "Sorrento", "Spezia", "Torres", "Trento", "Treviso", "Union Brescia", "Vado", "Vis Pesaro"]},{s:"Calcio",l:"Calcio · Nazionale",i:["Italia"]},
   {s:"Calcio",l:"Calcio · estero",i:["Real Madrid","Barcellona","Atletico Madrid","Bayern Monaco","Borussia Dortmund","Bayer Leverkusen","PSG","Marsiglia","Manchester City","Liverpool","Arsenal","Manchester United","Chelsea","Tottenham","Benfica","Porto","Sporting"]},
   {s:"Tennis",l:"Tennis",i:["Italia","Sinner","Cobolli","Musetti","Paolini","Alcaraz","Zverev","Djokovic","Shelton","Medvedev","Sabalenka"]},
   {s:"Motori",l:"Formula 1 · scuderie e piloti",i:["Ferrari","Mercedes","Leclerc","Hamilton","Antonelli"]},{s:"Motori",l:"MotoGP · moto e piloti",i:["Ducati","Aprilia","Bagnaia","Marquez","Bezzecchi"]},
   {s:"Basket",l:"Basket · Italia",i:["Olimpia Milano","Virtus Bologna"]},{s:"Basket",l:"Basket · NBA",i:["Atlanta Hawks", "Boston Celtics", "Brooklyn Nets", "Charlotte Hornets", "Chicago Bulls", "Cleveland Cavaliers", "Dallas Mavericks", "Denver Nuggets", "Detroit Pistons", "Golden State Warriors", "Houston Rockets", "Indiana Pacers", "Los Angeles Clippers", "Los Angeles Lakers", "Memphis Grizzlies", "Miami Heat", "Milwaukee Bucks", "Minnesota Timberwolves", "New Orleans Pelicans", "New York Knicks", "Oklahoma City Thunder", "Orlando Magic", "Philadelphia 76ers", "Phoenix Suns", "Portland Trail Blazers", "Sacramento Kings", "San Antonio Spurs", "Toronto Raptors", "Utah Jazz", "Washington Wizards"]},
   {s:"Pallavolo",l:"Pallavolo · SuperLega",i:["Cisterna","Civitanova","Cuneo","Milano","Modena","Monza","Padova","Perugia","Piacenza","Pordenone","Trentino","Verona"]},
+  {s:"Rugby",l:"Rugby",i:["Italia","Benetton","Zebre","Francia","Irlanda","Inghilterra","Scozia","Galles"]},
+  {s:"Football americano",l:"Football americano · NFL",i:["NFL"]},
   {s:"Freccette",l:"Freccette",i:["Littler","Humphries","van Gerwen","Price","van Veen","Aspinall","Cross","Wright","Bunting","Rock","van Barneveld","Sherrock"]}
 ];
-const SPORTS=["Calcio","Tennis","Motori","Basket","Pallavolo","Freccette"];
+const SPORTS=["Calcio","Tennis","Motori","Basket","Pallavolo","Rugby","Football americano","Freccette"];
 const CUPS={Inter:"CL",Roma:"CL",Napoli:"CL",Como:"CL",Juventus:"EL",Milan:"EL",Atalanta:"ECL"};
 // Costo mensile indicativo dei pacchetti, per il conto degli abbonamenti (LBA TV: 99 € a stagione divisi su 12 mesi)
 const MONTH={dazngoal:19.99,ligue1plus:9.99,netflix:7.99,daznfull:46.99,daznclub:29.99,skycalcio:14.90,skysport:24.99,nowsport:24.99,prime:4.99,lbatv:8.25,vbtv:0};
-const DUR={Calcio:115,Pallavolo:150,Motori:120,Tennis:180,Basket:120,Freccette:240};
+const DUR={Calcio:115,Pallavolo:150,Motori:120,Tennis:180,Basket:120,Freccette:240,Rugby:120,"Football americano":210};
 const WD=["Dom","Lun","Mar","Mer","Gio","Ven","Sab"],WDL=["Domenica","Lunedì","Martedì","Mercoledì","Giovedì","Venerdì","Sabato"],MO=["gennaio","febbraio","marzo","aprile","maggio","giugno","luglio","agosto","settembre","ottobre","novembre","dicembre"];
 
 /* ---------- Stato (salvato solo su questo telefono) ---------- */
-const st={subs:[],club:"Inter",sports:[...SPORTS],fav:[],sport:"Tutti",q:"",day:null,seen:false};
+const st={subs:[],club:"Inter",sports:[...SPORTS],fav:[],sport:(()=>{try{return localStorage.getItem("dlv_sport")||"Tutti"}catch(e){return "Tutti"}})(),q:"",day:null,seen:false};
 try{const s=JSON.parse(localStorage.getItem("dlv")||"null");if(s)["subs","club","sports","fav","seen"].forEach(k=>{if(s[k]!==undefined)st[k]=s[k]})}catch(e){}
+try{if(!localStorage.getItem("dlv_sp_rugbynfl")){["Rugby","Football americano"].forEach(x=>{if(!st.sports.includes(x))st.sports.push(x)});localStorage.setItem("dlv_sp_rugbynfl","1")}}catch(e){}
 try{if(!localStorage.getItem("dlv_sp_freccette")){if(!st.sports.includes("Freccette"))st.sports.push("Freccette");localStorage.setItem("dlv_sp_freccette","1")}}catch(e){}
 const save=()=>{try{localStorage.setItem("dlv",JSON.stringify({subs:st.subs,club:st.club,sports:st.sports,fav:st.fav,seen:st.seen}))}catch(e){}};
 let EV=[],DATES=[],UPDATED="";
@@ -384,11 +389,13 @@ function renderDays(){
   if(sel){const D=$("days"),l=sel.offsetLeft-D.offsetLeft;if(l<D.scrollLeft||l+sel.offsetWidth>D.scrollLeft+D.clientWidth)D.scrollLeft=l-D.clientWidth/2+sel.offsetWidth/2}
   arrows();
 }
+const SPIC={Calcio:"⚽",Tennis:"🎾",Motori:"🏎️",Basket:"🏀",Pallavolo:"🏐",Freccette:"🎯",Rugby:"🏉","Football americano":"🏈"};
+const SPLAB={"Tutti":"Tutti gli eventi","★ Le mie":"★ Chi seguo","Gratis":"Solo in chiaro (gratis)"};
 function renderChips(){
   const opts=["Tutti","★ Le mie","Gratis",...SPORTS.filter(s=>st.sports.includes(s))];
   if(!opts.includes(st.sport))st.sport="Tutti";
-  $("chips").innerHTML=opts.map(s=>`<button class="chip" type="button" data-s="${s}" aria-pressed="${s===st.sport}">${s}</button>`).join("");
-  $("chips").querySelectorAll(".chip").forEach(b=>b.onclick=()=>{st.sport=b.dataset.s;renderChips();renderList()});
+  $("chips").innerHTML=`<label class="sportsel"><span>Mostra</span><select id="sportsel" aria-label="Scegli cosa mostrare">${opts.map(s=>`<option value="${s}"${s===st.sport?" selected":""}>${SPLAB[s]||((SPIC[s]?SPIC[s]+" ":"")+s)}</option>`).join("")}</select></label>`;
+  $("sportsel").onchange=e=>{st.sport=e.target.value;try{localStorage.setItem("dlv_sport",st.sport)}catch(x){}renderList()};
 }
 function rowHTML(e,showDate){
   const a=access(e),x=dt(e.d),f=favOf(e),live=isLive(e),over=!live&&isOver(e);
@@ -401,11 +408,11 @@ function rowHTML(e,showDate){
     ${pill}</button>`;
 }
 const OPENG={};
-const GORDER=["Nations League","Champions League","Serie A","Coppa Italia","Europa League","Conference League","Formula 1","MotoGP","ATP Finals","Coppa Davis","Premier League","LaLiga","Bundesliga","Ligue 1","Liga Portugal","Serie B","EuroLeague","NBA","Serie A basket","SuperLega","Mondiale di freccette"];
+const GORDER=["Nations League","Champions League","Serie A","Coppa Italia","Europa League","Conference League","Formula 1","MotoGP","ATP Finals","Coppa Davis","Premier League","LaLiga","Bundesliga","Ligue 1","Liga Portugal","Serie B","Serie C","Sei Nazioni","United Rugby Championship","NFL","EuroLeague","NBA","Serie A basket","SuperLega","Mondiale di freccette"];
 const grpName=e=>e.c.split(" · ")[0];
 const gRank=g=>{const i=GORDER.indexOf(g);return i<0?99:i};
 const isOpen=(x,auto)=>x.g in OPENG?OPENG[x.g]:(auto||x.fav||x.live);
-const icon=e=>e.s==="Motori"?(/MotoGP/.test(e.c)?"🏍️":"🏎️"):({Calcio:"⚽",Tennis:"🎾",Basket:"🏀",Pallavolo:"🏐",Freccette:"🎯"}[e.s]||"•");
+const icon=e=>e.s==="Motori"?(/MotoGP/.test(e.c)?"🏍️":"🏎️"):({Calcio:"⚽",Tennis:"🎾",Basket:"🏀",Pallavolo:"🏐",Freccette:"🎯",Rugby:"🏉","Football americano":"🏈"}[e.s]||"•");
 function bindRows(root){root.querySelectorAll(".row").forEach(b=>b.onclick=()=>openSheet(EV.find(e=>key(e)===b.dataset.k)))}
 function filterEv(e){
   if(!st.sports.includes(e.s))return false;
@@ -713,7 +720,7 @@ $("mylink").onclick=()=>{
 };
 function load(data){
   UPDATED=data.updated||"";
-  EV=(data.events||[]).filter(e=>e&&e.d&&e.n&&e.s).map(e=>{if(!e.who&&(e.s==="Calcio"||e.s==="Pallavolo"||e.s==="Basket"))e.who=e.n.split("–").map(x=>x.trim());return e});
+  EV=(data.events||[]).filter(e=>e&&e.d&&e.n&&e.s).map(e=>{if(!e.who&&(e.s==="Calcio"||e.s==="Pallavolo"||e.s==="Basket"||e.s==="Rugby"))e.who=e.n.split("–").map(x=>x.trim());return e});
   const today=TODAY();
   DATES=[...new Set(EV.map(e=>e.d))].filter(d=>d>=today).sort();
   const age=UPDATED?Math.round((dt(today)-dt(UPDATED))/864e5):0;
