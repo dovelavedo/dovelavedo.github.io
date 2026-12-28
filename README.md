@@ -42,7 +42,7 @@ Crea l'immagine con gli eventi principali del giorno (serve la libreria Pillow).
 
 ## Cosa copriamo
 
-Serie A (con le partite anche su Sky/NOW), Serie B, Champions, Europa e Conference League delle italiane, Nazionale, Formula 1 e MotoGP (qualifiche, Sprint, gare), tennis (tornei principali e italiani, Coppa Davis, United Cup, Australian Open, grandi esibizioni come il Six Kings Slam su Netflix), EuroLeague di Milano e Virtus, Serie A basket, NBA, SuperLega.
+Serie A (con le partite anche su Sky/NOW), Serie B, Premier League, LaLiga, Bundesliga, Ligue 1, Liga Portugal, Champions, Europa e Conference League delle italiane, Nazionale, Formula 1 e MotoGP (qualifiche, Sprint, gare), tennis (tornei principali e italiani, Coppa Davis, United Cup, Australian Open, grandi esibizioni come il Six Kings Slam su Netflix), EuroLeague di Milano e Virtus, Serie A basket, NBA, SuperLega.
 
 Se cambiano pacchetti, prezzi o codici, vanno aggiornati sia in `index.html` (PK, OFFERS, PLAT, MONTH) sia in `tools/common.py`.
 
@@ -56,7 +56,7 @@ Serie A e Serie B fino all'ultima giornata, Champions/Europa/Conference fino all
 
 ## Campionati esteri
 
-Premier League (`sky_sport`, `now_sport`), LaLiga (`liga_dazn`: DAZN Full o DAZN Goal; Clásico e derby di Madrid anche gratis su Mediaset), Bundesliga (`sky_sport`, `now_sport`), Ligue 1 (`ligue1plus`: piattaforma Ligue 1+). I calendari completi vengono da openfootball (https://github.com/openfootball/football.json, cartella 2026-27): le giornate senza orari ufficiali sono messe con `w` (weekend) e vanno completate man mano, come la Serie A. Ogni giorno controlla gli orari ufficiali dei prossimi 7 giorni anche per questi campionati (Premier e Liga in particolare, che spalmano le partite tra venerdì e lunedì).
+Premier League (`sky_sport`, `now_sport`), LaLiga (`liga_dazn`: DAZN Full o DAZN Goal; Clásico e derby di Madrid anche gratis su Mediaset), Bundesliga (`sky_sport`, `now_sport`), Ligue 1 (`ligue1plus`: piattaforma Ligue 1+), Liga Portugal (`liga_dazn`: DAZN Goal, Full o Family, solo una selezione di partite per giornata; il file openfootball è `pt.1.json`). I calendari completi vengono da openfootball (https://github.com/openfootball/football.json, cartella 2026-27): le giornate senza orari ufficiali sono messe con `w` (weekend) e vanno completate man mano, come la Serie A. Ogni giorno controlla gli orari ufficiali dei prossimi 7 giorni anche per questi campionati (Premier e Liga in particolare, che spalmano le partite tra venerdì e lunedì).
 
 ## NBA
 

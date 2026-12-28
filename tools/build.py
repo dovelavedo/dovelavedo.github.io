@@ -198,6 +198,7 @@ COMPS = {
     "LaLiga": ("liga", "Tutta LaLiga è su DAZN, anche con il piano DAZN Goal dedicato al calcio estero. Sei big match (Clásico e derby di Madrid) vanno anche in chiaro su Mediaset, sul Canale 20."),
     "Bundesliga": ("bundesliga", "Tutta la Bundesliga è su Sky Sport e in streaming su NOW, in esclusiva fino al 2029. Nessuna partita in chiaro."),
     "Ligue 1": ("ligue-1", "In Italia la Ligue 1 non è su Sky né su DAZN: tutte le partite sono su Ligue 1+, la piattaforma della lega francese, con abbonamento a parte."),
+    "Liga Portugal": ("liga-portugal", "In Italia la Liga Portugal è in esclusiva su DAZN fino al 2028, con le partite più importanti di ogni giornata (non tutte). Serve un piano DAZN Goal, Full o Family."),
     "Nations League": ("nations-league", "Le partite dell'Italia sono in chiaro su Rai 1 e in streaming gratuito su RaiPlay."),
     "Formula 1": ("formula-1", "Tutta la Formula 1 è in diretta su Sky e NOW. TV8 trasmette in chiaro le gare in differita e alcuni Gran Premi in diretta."),
     "MotoGP": ("motogp", "Tutta la MotoGP è in diretta su Sky e NOW. TV8 trasmette in chiaro alcune gare in diretta e le altre in differita."),

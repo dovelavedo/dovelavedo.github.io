@@ -1,4 +1,11 @@
 {
+"academico-de-viseu-calcio": {
+"c": [
+"Liga Portugal"
+],
+"n": "Académico de Viseu",
+"s": "Calcio"
+},
 "aek-atene-calcio": {
 "c": [
 "Champions League"
@@ -11,6 +18,13 @@
 "LaLiga"
 ],
 "n": "Alaves",
+"s": "Calcio"
+},
+"alverca-calcio": {
+"c": [
+"Liga Portugal"
+],
+"n": "Alverca",
 "s": "Calcio"
 },
 "amburgo-calcio": {
@@ -46,6 +60,13 @@
 "Serie B"
 ],
 "n": "Arezzo",
+"s": "Calcio"
+},
+"arouca-calcio": {
+"c": [
+"Liga Portugal"
+],
+"n": "Arouca",
 "s": "Calcio"
 },
 "arsenal-calcio": {
@@ -191,6 +212,13 @@
 "n": "Benevento",
 "s": "Calcio"
 },
+"benfica-calcio": {
+"c": [
+"Liga Portugal"
+],
+"n": "Benfica",
+"s": "Calcio"
+},
 "besiktas-basket": {
 "c": [
 "EuroLeague"
@@ -249,6 +277,13 @@
 "n": "Bournemouth",
 "s": "Calcio"
 },
+"braga-calcio": {
+"c": [
+"Liga Portugal"
+],
+"n": "Braga",
+"s": "Calcio"
+},
 "brentford-calcio": {
 "c": [
 "Premier League"
@@ -289,6 +324,13 @@
 "Serie B"
 ],
 "n": "Carrarese",
+"s": "Calcio"
+},
+"casa-pia-calcio": {
+"c": [
+"Liga Portugal"
+],
+"n": "Casa Pia",
 "s": "Calcio"
 },
 "catanzaro-calcio": {
@@ -462,11 +504,32 @@
 "n": "Espanyol",
 "s": "Calcio"
 },
+"estoril-calcio": {
+"c": [
+"Liga Portugal"
+],
+"n": "Estoril",
+"s": "Calcio"
+},
+"estrela-da-amadora-calcio": {
+"c": [
+"Liga Portugal"
+],
+"n": "Estrela da Amadora",
+"s": "Calcio"
+},
 "everton-calcio": {
 "c": [
 "Premier League"
 ],
 "n": "Everton",
+"s": "Calcio"
+},
+"famalicao-calcio": {
+"c": [
+"Liga Portugal"
+],
+"n": "Famalicão",
 "s": "Calcio"
 },
 "fenerbahce-basket": {
@@ -532,6 +595,13 @@
 "LaLiga"
 ],
 "n": "Getafe",
+"s": "Calcio"
+},
+"gil-vicente-calcio": {
+"c": [
+"Liga Portugal"
+],
+"n": "Gil Vicente",
 "s": "Calcio"
 },
 "hapoel-beer-sheva-calcio": {
@@ -759,6 +829,13 @@
 "n": "Mantova",
 "s": "Calcio"
 },
+"maritimo-calcio": {
+"c": [
+"Liga Portugal"
+],
+"n": "Marítimo",
+"s": "Calcio"
+},
 "marsiglia-calcio": {
 "c": [
 "Ligue 1"
@@ -845,6 +922,20 @@
 ],
 "n": "Monza",
 "s": "Pallavolo"
+},
+"moreirense-calcio": {
+"c": [
+"Liga Portugal"
+],
+"n": "Moreirense",
+"s": "Calcio"
+},
+"nacional-calcio": {
+"c": [
+"Liga Portugal"
+],
+"n": "Nacional",
+"s": "Calcio"
 },
 "napoli-basket": {
 "c": [
@@ -1046,6 +1137,13 @@
 "n": "Portland Trail Blazers",
 "s": "Basket"
 },
+"porto-calcio": {
+"c": [
+"Liga Portugal"
+],
+"n": "Porto",
+"s": "Calcio"
+},
 "psg-calcio": {
 "c": [
 "Champions League",
@@ -1118,6 +1216,13 @@
 "n": "Riga",
 "s": "Calcio"
 },
+"rio-ave-calcio": {
+"c": [
+"Liga Portugal"
+],
+"n": "Rio Ave",
+"s": "Calcio"
+},
 "roma-calcio": {
 "c": [
 "Serie A",
@@ -1147,6 +1252,13 @@
 ],
 "n": "San Antonio Spurs",
 "s": "Basket"
+},
+"santa-clara-calcio": {
+"c": [
+"Liga Portugal"
+],
+"n": "Santa Clara",
+"s": "Calcio"
 },
 "sassuolo-calcio": {
 "c": [
@@ -1182,6 +1294,13 @@
 "Champions League"
 ],
 "n": "Slovan Bratislava",
+"s": "Calcio"
+},
+"sporting-calcio": {
+"c": [
+"Liga Portugal"
+],
+"n": "Sporting",
 "s": "Calcio"
 },
 "sporting-lisbona-calcio": {
@@ -1396,6 +1515,13 @@
 "Serie B"
 ],
 "n": "Virtus Entella",
+"s": "Calcio"
+},
+"vitoria-guimaraes-calcio": {
+"c": [
+"Liga Portugal"
+],
+"n": "Vitória Guimarães",
 "s": "Calcio"
 },
 "washington-wizards-basket": {
