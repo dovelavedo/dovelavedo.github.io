@@ -1,65 +1,6 @@
 {
-"updated": "2026-12-28",
+"updated": "2026-12-29",
 "events": [
-{
-"d": "2026-12-28",
-"t": "13:30",
-"s": "Freccette",
-"c": "Mondiale di freccette · 3° turno",
-"n": "3° turno · pomeriggio",
-"o": [
-"dazn"
-],
-"f": [
-"DAZN"
-],
-"x": "Ordine di gioco non ancora pubblicato. Gratis su DAZN anche senza abbonamento fino al 30 dicembre"
-},
-{
-"d": "2026-12-28",
-"t": "17:30",
-"s": "Tennis",
-"c": "Six Kings Slam · semifinale",
-"n": "Alcaraz–Musetti",
-"o": [
-"netflix"
-],
-"who": [
-"Musetti",
-"Alcaraz",
-"Italia"
-],
-"x": "Esibizione a Riad. Solo in streaming su Netflix (compreso in ogni abbonamento), nessuna diretta TV."
-},
-{
-"d": "2026-12-28",
-"t": "19:00",
-"s": "Tennis",
-"c": "Six Kings Slam · semifinale",
-"n": "Djokovic–Zverev",
-"o": [
-"netflix"
-],
-"who": [
-"Djokovic",
-"Zverev"
-],
-"x": "Non prima delle 19:00. Esibizione a Riad. Solo in streaming su Netflix (compreso in ogni abbonamento), nessuna diretta TV."
-},
-{
-"d": "2026-12-28",
-"t": "20:00",
-"s": "Freccette",
-"c": "Mondiale di freccette · 3° turno",
-"n": "3° turno · sera",
-"o": [
-"dazn"
-],
-"f": [
-"DAZN"
-],
-"x": "Ordine di gioco non ancora pubblicato. Gratis su DAZN anche senza abbonamento fino al 30 dicembre"
-},
 {
 "d": "2026-12-29",
 "t": "02:00",
