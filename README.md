@@ -64,3 +64,5 @@ Premier League (`sky_sport`, `now_sport`), LaLiga (`liga_dazn`: DAZN Full o DAZN
 - Sky: `["sky_sport","now_sport"]`. Sky pubblica ogni settimana l'elenco su https://sport.sky.it/nba/nba-2026-2027-partite-tv-streaming-sky-now: una volta a settimana aggiungi le partite della settimana successiva.
 - Prime Video: `["prime"]` (partite in prima serata italiana, annunciate a blocchi da Prime Video). Le partite gratis anche senza Prime vanno con `"o": []` e `"f": ["Prime Video"]`.
 - Nota fissa in `x`: "Tutte le partite NBA si vedono anche con NBA League Pass, abbonamento a parte."
+
+**Sfide singole (freccette, tennis, esibizioni):** appena esce l'ordine di gioco, ogni incontro diventa una voce a sé con i due nomi nel campo `n` (es. `"Littler–Cross"`) e i giocatori in `who`; l'ora è quella di inizio della sessione e in `x` si scrive il numero d'ordine nella sessione. Non lasciare la voce generica di sessione con gli sfidanti scritti solo in `x`: nella lista dell'app `x` non si vede. Sfidanti non ancora noti: `"Humphries/Wattimena–Gilding/Schindler"`.

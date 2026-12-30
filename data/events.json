@@ -30,14 +30,54 @@
 "t": "13:30",
 "s": "Freccette",
 "c": "Mondiale di freccette · 4° turno",
-"n": "4° turno · pomeriggio",
+"n": "Soutar–Crabtree",
 "o": [
 "dazn"
 ],
+"who": [
+"Soutar",
+"Crabtree"
+],
+"x": "Ottavi di finale, al meglio dei 7 set. 1° incontro della sessione del pomeriggio (inizio 13:30). Gratis su DAZN anche senza abbonamento fino al 30 dicembre.",
 "f": [
 "DAZN"
+]
+},
+{
+"d": "2026-12-30",
+"t": "13:30",
+"s": "Freccette",
+"c": "Mondiale di freccette · 4° turno",
+"n": "Gilding–Schindler",
+"o": [
+"dazn"
 ],
-"x": "Ordine di gioco non ancora pubblicato. Gratis su DAZN anche senza abbonamento fino al 30 dicembre"
+"who": [
+"Gilding",
+"Schindler"
+],
+"x": "Ottavi di finale, al meglio dei 7 set. 2° incontro della sessione del pomeriggio (inizio 13:30, poi a seguire). Gratis su DAZN anche senza abbonamento fino al 30 dicembre.",
+"f": [
+"DAZN"
+]
+},
+{
+"d": "2026-12-30",
+"t": "13:30",
+"s": "Freccette",
+"c": "Mondiale di freccette · 4° turno",
+"n": "Gurney–Anderson",
+"o": [
+"dazn"
+],
+"who": [
+"Gurney",
+"Anderson"
+],
+"x": "Ottavi di finale, al meglio dei 7 set. 3° incontro della sessione del pomeriggio (inizio 13:30, poi a seguire). Gratis su DAZN anche senza abbonamento fino al 30 dicembre.",
+"f": [
+"DAZN"
+]
 },
 {
 "d": "2026-12-30",
@@ -78,14 +118,54 @@
 "t": "20:00",
 "s": "Freccette",
 "c": "Mondiale di freccette · 4° turno",
-"n": "4° turno · sera",
+"n": "R. Smith–Bunting",
 "o": [
 "dazn"
 ],
+"who": [
+"R. Smith",
+"Bunting"
+],
+"x": "Ottavi di finale, al meglio dei 7 set. 1° incontro della sessione serale (inizio 20:00). Gratis su DAZN anche senza abbonamento fino al 30 dicembre.",
 "f": [
 "DAZN"
+]
+},
+{
+"d": "2026-12-30",
+"t": "20:00",
+"s": "Freccette",
+"c": "Mondiale di freccette · 4° turno",
+"n": "Humphries–Wattimena",
+"o": [
+"dazn"
 ],
-"x": "Ordine di gioco non ancora pubblicato. Gratis su DAZN anche senza abbonamento fino al 30 dicembre"
+"who": [
+"Humphries",
+"Wattimena"
+],
+"x": "Ottavi di finale, al meglio dei 7 set. 2° incontro della sessione serale (inizio 20:00, poi a seguire). Gratis su DAZN anche senza abbonamento fino al 30 dicembre.",
+"f": [
+"DAZN"
+]
+},
+{
+"d": "2026-12-30",
+"t": "20:00",
+"s": "Freccette",
+"c": "Mondiale di freccette · 4° turno",
+"n": "Joyce–Chisnall",
+"o": [
+"dazn"
+],
+"who": [
+"Joyce",
+"Chisnall"
+],
+"x": "Ottavi di finale, al meglio dei 7 set. 3° incontro della sessione serale (inizio 20:00, poi a seguire). Gratis su DAZN anche senza abbonamento fino al 30 dicembre.",
+"f": [
+"DAZN"
+]
 },
 {
 "s": "Calcio",
@@ -183,28 +263,6 @@
 "x": "Tutta la Premier League è su Sky Sport e NOW."
 },
 {
-"d": "2027-01-01",
-"t": "13:30",
-"s": "Freccette",
-"c": "Mondiale di freccette · Quarti di finale",
-"n": "Quarti di finale · pomeriggio",
-"o": [
-"dazn"
-],
-"x": "Ordine di gioco non ancora pubblicato"
-},
-{
-"d": "2027-01-01",
-"t": "20:00",
-"s": "Freccette",
-"c": "Mondiale di freccette · Quarti di finale",
-"n": "Quarti di finale · sera",
-"o": [
-"dazn"
-],
-"x": "Ordine di gioco non ancora pubblicato"
-},
-{
 "s": "Calcio",
 "c": "Premier League",
 "n": "Leeds–Everton",
@@ -215,6 +273,72 @@
 "d": "2027-01-01",
 "t": "21:00",
 "x": "Tutta la Premier League è su Sky Sport e NOW."
+},
+{
+"d": "2027-01-01",
+"t": "",
+"s": "Freccette",
+"c": "Mondiale di freccette · Quarti di finale",
+"n": "Littler–Cross",
+"o": [
+"dazn"
+],
+"who": [
+"Littler",
+"Cross"
+],
+"x": "Quarti di finale, al meglio dei 9 set. Sessioni alle 13:30 e alle 20:00: l'ordine di gioco esce dopo gli ottavi."
+},
+{
+"d": "2027-01-01",
+"t": "",
+"s": "Freccette",
+"c": "Mondiale di freccette · Quarti di finale",
+"n": "Humphries/Wattimena–Gilding/Schindler",
+"o": [
+"dazn"
+],
+"who": [
+"Humphries",
+"Wattimena",
+"Gilding",
+"Schindler"
+],
+"x": "Quarti di finale, al meglio dei 9 set. Sessioni alle 13:30 e alle 20:00: l'ordine di gioco esce dopo gli ottavi. Gli sfidanti dipendono dagli ottavi di oggi."
+},
+{
+"d": "2027-01-01",
+"t": "",
+"s": "Freccette",
+"c": "Mondiale di freccette · Quarti di finale",
+"n": "Gurney/Anderson–R. Smith/Bunting",
+"o": [
+"dazn"
+],
+"who": [
+"Gurney",
+"Anderson",
+"R. Smith",
+"Bunting"
+],
+"x": "Quarti di finale, al meglio dei 9 set. Sessioni alle 13:30 e alle 20:00: l'ordine di gioco esce dopo gli ottavi. Gli sfidanti dipendono dagli ottavi di oggi."
+},
+{
+"d": "2027-01-01",
+"t": "",
+"s": "Freccette",
+"c": "Mondiale di freccette · Quarti di finale",
+"n": "Soutar/Crabtree–Joyce/Chisnall",
+"o": [
+"dazn"
+],
+"who": [
+"Soutar",
+"Crabtree",
+"Joyce",
+"Chisnall"
+],
+"x": "Quarti di finale, al meglio dei 9 set. Sessioni alle 13:30 e alle 20:00: l'ordine di gioco esce dopo gli ottavi. Gli sfidanti dipendono dagli ottavi di oggi."
 },
 {
 "d": "2027-01-02",
