@@ -1,78 +1,6 @@
 {
-"updated": "2027-01-01",
+"updated": "2027-01-02",
 "events": [
-{
-"d": "2027-01-01",
-"t": "13:45",
-"s": "Freccette",
-"c": "Mondiale di freccette · Quarti di finale",
-"n": "Soutar–Joyce",
-"o": [
-"dazn"
-],
-"who": [
-"Soutar",
-"Joyce"
-],
-"x": "Quarti di finale, al meglio dei 9 set. Orario indicativo: dipende da quanto dura la partita prima."
-},
-{
-"d": "2027-01-01",
-"t": "15:30",
-"s": "Freccette",
-"c": "Mondiale di freccette · Quarti di finale",
-"n": "Anderson–R. Smith",
-"o": [
-"dazn"
-],
-"who": [
-"Anderson",
-"R. Smith"
-],
-"x": "Quarti di finale, al meglio dei 9 set. Orario indicativo: dipende da quanto dura la partita prima."
-},
-{
-"d": "2027-01-01",
-"t": "20:15",
-"s": "Freccette",
-"c": "Mondiale di freccette · Quarti di finale",
-"n": "Humphries–Gilding",
-"o": [
-"dazn"
-],
-"who": [
-"Humphries",
-"Gilding"
-],
-"x": "Quarti di finale, al meglio dei 9 set. Orario indicativo: dipende da quanto dura la partita prima."
-},
-{
-"s": "Calcio",
-"c": "Premier League",
-"n": "Leeds–Everton",
-"o": [
-"sky_sport",
-"now_sport"
-],
-"d": "2027-01-01",
-"t": "21:00",
-"x": "Tutta la Premier League è su Sky Sport e NOW."
-},
-{
-"d": "2027-01-01",
-"t": "22:00",
-"s": "Freccette",
-"c": "Mondiale di freccette · Quarti di finale",
-"n": "Littler–Cross",
-"o": [
-"dazn"
-],
-"who": [
-"Littler",
-"Cross"
-],
-"x": "Quarti di finale, al meglio dei 9 set. Orario indicativo: dipende da quanto dura la partita prima."
-},
 {
 "d": "2027-01-02",
 "t": "02:30",
@@ -420,11 +348,17 @@
 "t": "20:30",
 "s": "Freccette",
 "c": "Mondiale di freccette · Semifinali",
-"n": "Semifinali · sera",
+"n": "Semifinali: Littler–Humphries e Joyce–R. Smith",
 "o": [
 "dazn"
 ],
-"x": "Ordine di gioco non ancora pubblicato"
+"x": "In pedana: Littler–Humphries, Joyce–R. Smith (al meglio dei 11 set). Ordine delle due partite da confermare.",
+"who": [
+"Littler",
+"Humphries",
+"Joyce",
+"R. Smith"
+]
 },
 {
 "d": "2027-01-02",
@@ -888,7 +822,13 @@
 "o": [
 "dazn"
 ],
-"x": "Alexandra Palace, Londra"
+"x": "Alexandra Palace, Londra. Finale tra le vincitrici delle semifinali di sabato (Littler–Humphries e Joyce–R. Smith).",
+"who": [
+"Littler",
+"Humphries",
+"Joyce",
+"R. Smith"
+]
 },
 {
 "d": "2027-01-03",
